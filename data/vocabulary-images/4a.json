@@ -4283,6 +4283,1006 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
+      "unit": 6,
+      "title": "공연과 축제",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u6-standard-%ED%96%89%EC%82%AC%EC%97%90%20%EC%B0%B8%EC%97%AC%ED%95%98%EB%8B%A4",
+          "ko": "행사에 참여하다",
+          "en": "to take part in an event",
+          "key": "v-14f3e2e5c03b1b",
+          "src": "assets/vocabulary/4a/u6/v-14f3e2e5c03b1b.jpg",
+          "alt": "Illustration of 행사에 참여하다 — to take part in an event.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%ED%96%89%EC%82%AC%EB%A5%BC%20%EC%A7%84%ED%96%89%ED%95%98%EB%8B%A4",
+          "ko": "행사를 진행하다",
+          "en": "to emcee an event",
+          "key": "v-b2edc5943efa32",
+          "src": "assets/vocabulary/4a/u6/v-b2edc5943efa32.jpg",
+          "alt": "Illustration of 행사를 진행하다 — to emcee an event.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%B2%B4%ED%97%98%ED%95%98%EB%8B%A4",
+          "ko": "체험하다",
+          "en": "to experience",
+          "key": "v-1e8ccd7bc7f316",
+          "src": "assets/vocabulary/4a/u6/v-1e8ccd7bc7f316.jpg",
+          "alt": "Illustration of 체험하다 — to experience.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%B0%B8%EA%B0%80%EB%B9%84%EB%A5%BC%20%EB%82%B4%EB%8B%A4",
+          "ko": "참가비를 내다",
+          "en": "to pay a participation fee",
+          "key": "v-71162398bc6b38",
+          "src": "assets/vocabulary/4a/u6/v-71162398bc6b38.jpg",
+          "alt": "Illustration of 참가비를 내다 — to pay a participation fee.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EB%B9%84%EC%9A%A9%EC%9D%84%20%EB%A7%88%EB%A0%A8%ED%95%98%EB%8B%A4",
+          "ko": "비용을 마련하다",
+          "en": "to come up with the expenses",
+          "key": "v-9de1b13620636e",
+          "src": "assets/vocabulary/4a/u6/v-9de1b13620636e.jpg",
+          "alt": "Illustration of 비용을 마련하다 — to come up with the expenses.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%9E%A5%EC%86%8C%EB%A5%BC%20%EC%B0%BE%EB%8B%A4",
+          "ko": "장소를 찾다",
+          "en": "to find a venue",
+          "key": "v-a6731f52ffb6f2",
+          "src": "assets/vocabulary/4a/u6/v-a6731f52ffb6f2.jpg",
+          "alt": "Illustration of 장소를 찾다 — to find a venue.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%9D%BC%EC%A0%95%EC%9D%84%20%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "일정을 정하다",
+          "en": "to determine the schedule",
+          "key": "v-68adcafdb29a6f",
+          "src": "assets/vocabulary/4a/u6/v-68adcafdb29a6f.jpg",
+          "alt": "Illustration of 일정을 정하다 — to determine the schedule.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EB%82%A0%EC%94%A8%EB%A5%BC%20%EA%B3%A0%EB%A0%A4%ED%95%98%EB%8B%A4",
+          "ko": "날씨를 고려하다",
+          "en": "to take the weather into consideration",
+          "key": "v-62c497d955d625",
+          "src": "assets/vocabulary/4a/u6/v-62c497d955d625.jpg",
+          "alt": "Illustration of 날씨를 고려하다 — to take the weather into consideration.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EA%B5%AC%EA%B2%BD%EA%B1%B0%EB%A6%AC",
+          "ko": "구경거리",
+          "en": "attraction",
+          "key": "v-0a1d882c7130a0",
+          "src": "assets/vocabulary/4a/u6/v-0a1d882c7130a0.jpg",
+          "alt": "Illustration of 구경거리 — attraction.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EB%B3%BC%EA%B1%B0%EB%A6%AC",
+          "ko": "볼거리",
+          "en": "spectacle",
+          "key": "v-27d46141f7f7d4",
+          "src": "assets/vocabulary/4a/u6/v-27d46141f7f7d4.jpg",
+          "alt": "Illustration of 볼거리 — spectacle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%9D%BC%EA%B1%B0%EB%A6%AC",
+          "ko": "일거리",
+          "en": "things to do",
+          "key": "v-fd399cffb20433",
+          "src": "assets/vocabulary/4a/u6/v-fd399cffb20433.jpg",
+          "alt": "Illustration of 일거리 — things to do.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EB%A8%B9%EC%9D%84%EA%B1%B0%EB%A6%AC",
+          "ko": "먹을거리",
+          "en": "things to eat",
+          "key": "v-2211bec73266c2",
+          "src": "assets/vocabulary/4a/u6/v-2211bec73266c2.jpg",
+          "alt": "Illustration of 먹을거리 — things to eat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EA%B1%B1%EC%A0%95%EA%B1%B0%EB%A6%AC",
+          "ko": "걱정거리",
+          "en": "things to worry about",
+          "key": "v-511ac9c826af9c",
+          "src": "assets/vocabulary/4a/u6/v-511ac9c826af9c.jpg",
+          "alt": "Illustration of 걱정거리 — things to worry about.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EA%B4%80%EC%8B%AC%EA%B1%B0%EB%A6%AC",
+          "ko": "관심거리",
+          "en": "things of interest",
+          "key": "v-115d0d015d1db4",
+          "src": "assets/vocabulary/4a/u6/v-115d0d015d1db4.jpg",
+          "alt": "Illustration of 관심거리 — things of interest.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%9D%B4%EC%95%BC%EA%B9%83%EA%B1%B0%EB%A6%AC",
+          "ko": "이야깃거리",
+          "en": "things to talk about",
+          "key": "v-cba114d45b13dc",
+          "src": "assets/vocabulary/4a/u6/v-cba114d45b13dc.jpg",
+          "alt": "Illustration of 이야깃거리 — things to talk about.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%A0%84%EB%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "전달하다",
+          "en": "to relay",
+          "key": "v-c3bd3e2739d9f3",
+          "src": "assets/vocabulary/4a/u6/v-c3bd3e2739d9f3.jpg",
+          "alt": "Illustration of 전달하다 — to relay.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%A6%90%EA%B8%B8%20%EA%B1%B0%EB%A6%AC",
+          "ko": "즐길 거리",
+          "en": "things to have fun",
+          "key": "v-db8861e865a01e",
+          "src": "assets/vocabulary/4a/u6/v-db8861e865a01e.jpg",
+          "alt": "Illustration of 즐길 거리 — things to have fun.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%8A%A4%ED%83%A0%EB%93%9C",
+          "ko": "스탠드",
+          "en": "desk lamp",
+          "key": "v-8e9a1f0b4a16b8",
+          "src": "assets/vocabulary/4a/u6/v-8e9a1f0b4a16b8.jpg",
+          "alt": "Illustration of 스탠드 — desk lamp.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%AA%A8%EA%B5%AD%EC%96%B4",
+          "ko": "모국어",
+          "en": "mother tongue",
+          "key": "v-4c18c944c33c84",
+          "src": "assets/vocabulary/4a/u6/v-4c18c944c33c84.jpg",
+          "alt": "Illustration of 모국어 — mother tongue.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%84%A0%EB%B0%9C%ED%95%98%EB%8B%A4",
+          "ko": "선발하다",
+          "en": "to pick",
+          "key": "v-e7a1b3d8f1c110",
+          "src": "assets/vocabulary/4a/u6/v-e7a1b3d8f1c110.jpg",
+          "alt": "Illustration of 선발하다 — to pick.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%8F%84%EC%9A%B0%EB%AF%B8",
+          "ko": "도우미",
+          "en": "helper",
+          "key": "v-759772ff9228f8",
+          "src": "assets/vocabulary/4a/u6/v-759772ff9228f8.jpg",
+          "alt": "Illustration of 도우미 — helper.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%B9%88%EC%B9%B8",
+          "ko": "빈칸",
+          "en": "blank",
+          "key": "v-f20f53d3807ed0",
+          "src": "assets/vocabulary/4a/u6/v-f20f53d3807ed0.jpg",
+          "alt": "Illustration of 빈칸 — blank.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9E%90%EA%B2%A9",
+          "ko": "자격",
+          "en": "qualification",
+          "key": "v-c81c2947c1c6b1",
+          "src": "assets/vocabulary/4a/u6/v-c81c2947c1c6b1.jpg",
+          "alt": "Illustration of 자격 — qualification.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EA%B5%AD%EC%A0%81",
+          "ko": "국적",
+          "en": "nationality",
+          "key": "v-7722faf62ae407",
+          "src": "assets/vocabulary/4a/u6/v-7722faf62ae407.jpg",
+          "alt": "Illustration of 국적 — nationality.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%98%9C%ED%83%9D",
+          "ko": "혜택",
+          "en": "benefit",
+          "key": "v-847a5f5f1ee0f9",
+          "src": "assets/vocabulary/4a/u6/v-847a5f5f1ee0f9.jpg",
+          "alt": "Illustration of 혜택 — benefit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%B3%B8%EC%9D%B8",
+          "ko": "본인",
+          "en": "me/you/own/oneself",
+          "key": "v-c1469149a9ca6d",
+          "src": "assets/vocabulary/4a/u6/v-c1469149a9ca6d.jpg",
+          "alt": "Illustration of 본인 — me/you/own/oneself.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%A0%9C%EC%95%88%ED%95%98%EB%8B%A4",
+          "ko": "제안하다",
+          "en": "to suggest",
+          "key": "v-e8c9c25eb05311",
+          "src": "assets/vocabulary/4a/u6/v-e8c9c25eb05311.jpg",
+          "alt": "Illustration of 제안하다 — to suggest.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%BD%91%ED%9E%88%EB%8B%A4",
+          "ko": "뽑히다",
+          "en": "to be selected",
+          "key": "v-25f8f8af8425ae",
+          "src": "assets/vocabulary/4a/u6/v-25f8f8af8425ae.jpg",
+          "alt": "Illustration of 뽑히다 — to be selected.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%B0%AC%EC%84%B1",
+          "ko": "찬성",
+          "en": "approval",
+          "key": "v-7883fb46cb0859",
+          "src": "assets/vocabulary/4a/u6/v-7883fb46cb0859.jpg",
+          "alt": "Illustration of 찬성 — approval.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%A7%88%EA%B0%90%EC%9D%BC",
+          "ko": "마감일",
+          "en": "deadline",
+          "key": "v-5725ee5ca468fa",
+          "src": "assets/vocabulary/4a/u6/v-5725ee5ca468fa.jpg",
+          "alt": "Illustration of 마감일 — deadline.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%83%90%EB%9F%AC%EB%93%9C",
+          "ko": "샐러드",
+          "en": "salad",
+          "key": "v-2f4db4107ef1ae",
+          "src": "assets/vocabulary/4a/u6/v-2f4db4107ef1ae.jpg",
+          "alt": "Illustration of 샐러드 — salad.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%93%A8%EC%A0%84",
+          "ko": "퓨전",
+          "en": "fusion",
+          "key": "v-e77a13cc1a9ac9",
+          "src": "assets/vocabulary/4a/u6/v-e77a13cc1a9ac9.jpg",
+          "alt": "Illustration of 퓨전 — fusion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%88%AC%ED%91%9C",
+          "ko": "투표",
+          "en": "vote",
+          "key": "v-2074e038cc0f55",
+          "src": "assets/vocabulary/4a/u6/v-2074e038cc0f55.jpg",
+          "alt": "Illustration of 투표 — vote.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EA%B0%90%EB%8F%99%EC%A0%81%EC%9D%B4%EB%8B%A4",
+          "ko": "감동적이다",
+          "en": "to be moving",
+          "key": "v-7dad4ea17cc88c",
+          "src": "assets/vocabulary/4a/u6/v-7dad4ea17cc88c.jpg",
+          "alt": "Illustration of 감동적이다 — to be moving.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%88%98%EC%A4%80%EC%9D%B4%20%EB%86%92%EB%8B%A4",
+          "ko": "수준이 높다",
+          "en": "standard is high",
+          "key": "v-df21edd06a8fee",
+          "src": "assets/vocabulary/4a/u6/v-df21edd06a8fee.jpg",
+          "alt": "Illustration of 수준이 높다 — standard is high.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%88%98%EC%A4%80%EC%9D%B4%20%EB%82%AE%EB%8B%A4",
+          "ko": "수준이 낮다",
+          "en": "standard is low",
+          "key": "v-6ea6ad26ddb9ba",
+          "src": "assets/vocabulary/4a/u6/v-6ea6ad26ddb9ba.jpg",
+          "alt": "Illustration of 수준이 낮다 — standard is low.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EB%82%B4%EC%9A%A9%EC%9D%B4%20%EB%BB%94%ED%95%98%EB%8B%A4",
+          "ko": "내용이 뻔하다",
+          "en": "content is obvious",
+          "key": "v-83628c606efb41",
+          "src": "assets/vocabulary/4a/u6/v-83628c606efb41.jpg",
+          "alt": "Illustration of 내용이 뻔하다 — content is obvious.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EA%B8%B0%EB%8C%80%EB%A7%8C%20%EB%AA%BB%ED%95%98%EB%8B%A4",
+          "ko": "기대만 못하다",
+          "en": "to not meet expectations",
+          "key": "v-c4322269818067",
+          "src": "assets/vocabulary/4a/u6/v-c4322269818067.jpg",
+          "alt": "Illustration of 기대만 못하다 — to not meet expectations.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%97%B0%EC%B6%9C%EC%9D%B4%20%EB%9B%B0%EC%96%B4%EB%82%98%EB%8B%A4",
+          "ko": "연출이 뛰어나다",
+          "en": "directing is outstanding",
+          "key": "v-d074be2723e0de",
+          "src": "assets/vocabulary/4a/u6/v-d074be2723e0de.jpg",
+          "alt": "Illustration of 연출이 뛰어나다 — directing is outstanding.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EB%82%B4%EC%9A%A9%EC%9D%B4%20%EC%8B%A0%EC%84%A0%ED%95%98%EB%8B%A4",
+          "ko": "내용이 신선하다",
+          "en": "content is fresh",
+          "key": "v-8ac770a9e570f3",
+          "src": "assets/vocabulary/4a/u6/v-8ac770a9e570f3.jpg",
+          "alt": "Illustration of 내용이 신선하다 — content is fresh.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%97%B0%EA%B8%B0%EA%B0%80%20%ED%98%95%ED%8E%B8%EC%97%86%EB%8B%A4",
+          "ko": "연기가 형편없다",
+          "en": "acting is terrible",
+          "key": "v-91869f4bf76412",
+          "src": "assets/vocabulary/4a/u6/v-91869f4bf76412.jpg",
+          "alt": "Illustration of 연기가 형편없다 — acting is terrible.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%A2%8B%EC%9D%80%20%EB%B0%98%EC%9D%91%EC%9D%84%20%EC%96%BB%EB%8B%A4",
+          "ko": "좋은 반응을 얻다",
+          "en": "to receive a good response",
+          "key": "v-7d6be7fb09dd03",
+          "src": "assets/vocabulary/4a/u6/v-7d6be7fb09dd03.jpg",
+          "alt": "Illustration of 좋은 반응을 얻다 — to receive a good response.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EB%AA%A9%ED%91%9C%EB%A5%BC%20%EC%9D%B4%EB%A3%A8%EB%8B%A4",
+          "ko": "목표를 이루다",
+          "en": "to achieve a goal",
+          "key": "v-aa59b4bd78ac44",
+          "src": "assets/vocabulary/4a/u6/v-aa59b4bd78ac44.jpg",
+          "alt": "Illustration of 목표를 이루다 — to achieve a goal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%9E%88%EB%8B%A4",
+          "ko": "의미가 있다",
+          "en": "to be meaningful",
+          "key": "v-0579a25b88366f",
+          "src": "assets/vocabulary/4a/u6/v-0579a25b88366f.jpg",
+          "alt": "Illustration of 의미가 있다 — to be meaningful.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%ED%95%9C%EA%B3%84%EA%B0%80%20%EC%9E%88%EB%8B%A4",
+          "ko": "한계가 있다",
+          "en": "to have a limit",
+          "key": "v-c456d6e9708648",
+          "src": "assets/vocabulary/4a/u6/v-c456d6e9708648.jpg",
+          "alt": "Illustration of 한계가 있다 — to have a limit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%ED%99%8D%EB%B3%B4%EA%B0%80%20%EC%9E%98%EB%90%98%EB%8B%A4",
+          "ko": "홍보가 잘되다",
+          "en": "to be highly promoted",
+          "key": "v-64b42a1d64bfb0",
+          "src": "assets/vocabulary/4a/u6/v-64b42a1d64bfb0.jpg",
+          "alt": "Illustration of 홍보가 잘되다 — to be highly promoted.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-standard-%ED%99%8D%EB%B3%B4%EA%B0%80%20%EC%95%88%EB%90%98%EB%8B%A4",
+          "ko": "홍보가 안되다",
+          "en": "to not be highly promoted",
+          "key": "v-771fce3932f662",
+          "src": "assets/vocabulary/4a/u6/v-771fce3932f662.jpg",
+          "alt": "Illustration of 홍보가 안되다 — to not be highly promoted.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%A7%A4%EC%A7%84",
+          "ko": "매진",
+          "en": "sold out",
+          "key": "v-32eb3b8e4cb191",
+          "src": "assets/vocabulary/4a/u6/v-32eb3b8e4cb191.jpg",
+          "alt": "Illustration of 매진 — sold out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EA%B0%9C%EB%A7%89%ED%95%98%EB%8B%A4",
+          "ko": "개막하다",
+          "en": "to open",
+          "key": "v-31f983fd0d6010",
+          "src": "assets/vocabulary/4a/u6/v-31f983fd0d6010.jpg",
+          "alt": "Illustration of 개막하다 — to open.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%B6%9C%EC%97%B0",
+          "ko": "출연",
+          "en": "cast",
+          "key": "v-aac443f153f35e",
+          "src": "assets/vocabulary/4a/u6/v-aac443f153f35e.jpg",
+          "alt": "Illustration of 출연 — cast.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%97%AD(%ED%95%A0)",
+          "ko": "역(할)",
+          "en": "role",
+          "key": "v-1f062e48c482d2",
+          "src": "assets/vocabulary/4a/u6/v-1f062e48c482d2.jpg",
+          "alt": "Illustration of 역(할) — role.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%88%9C%EA%B0%84",
+          "ko": "순간",
+          "en": "moment",
+          "key": "v-9e14f4c1377c93",
+          "src": "assets/vocabulary/4a/u6/v-9e14f4c1377c93.jpg",
+          "alt": "Illustration of 순간 — moment.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%84%A0%EB%B3%B4%EC%9D%B4%EB%8B%A4",
+          "ko": "선보이다",
+          "en": "to present to the public",
+          "key": "v-6ca027ad60d8d9",
+          "src": "assets/vocabulary/4a/u6/v-6ca027ad60d8d9.jpg",
+          "alt": "Illustration of 선보이다 — to present to the public.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%98%84%EC%9E%A5",
+          "ko": "현장",
+          "en": "on-site",
+          "key": "v-72b644763ed668",
+          "src": "assets/vocabulary/4a/u6/v-72b644763ed668.jpg",
+          "alt": "Illustration of 현장 — on-site.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%A3%BC%EC%9E%AC%EC%9B%90",
+          "ko": "주재원",
+          "en": "expatriate employee",
+          "key": "v-3bc0512dc64266",
+          "src": "assets/vocabulary/4a/u6/v-3bc0512dc64266.jpg",
+          "alt": "Illustration of 주재원 — expatriate employee.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9E%90%EA%B5%AD",
+          "ko": "자국",
+          "en": "one's own country",
+          "key": "v-0ed47b6744d440",
+          "src": "assets/vocabulary/4a/u6/v-0ed47b6744d440-v2.jpg",
+          "alt": "Illustration of 자국 — one's own country.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9E%A5%EC%8B%9D%ED%92%88",
+          "ko": "장식품",
+          "en": "ornament",
+          "key": "v-887cfe0d016669",
+          "src": "assets/vocabulary/4a/u6/v-887cfe0d016669.jpg",
+          "alt": "Illustration of 장식품 — ornament.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%B3%B4%EC%99%84%ED%95%98%EB%8B%A4",
+          "ko": "보완하다",
+          "en": "to make up",
+          "key": "v-c07b07d8fee34f",
+          "src": "assets/vocabulary/4a/u6/v-c07b07d8fee34f.jpg",
+          "alt": "Illustration of 보완하다 — to make up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EA%B5%AC%EC%B2%B4%EC%A0%81",
+          "ko": "구체적",
+          "en": "detailed",
+          "key": "v-2b419993df27b2",
+          "src": "assets/vocabulary/4a/u6/v-2b419993df27b2.jpg",
+          "alt": "Illustration of 구체적 — detailed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9D%B8%EC%9B%90",
+          "ko": "인원",
+          "en": "number of people",
+          "key": "v-50fcc429f950b5",
+          "src": "assets/vocabulary/4a/u6/v-50fcc429f950b5.jpg",
+          "alt": "Illustration of 인원 — number of people.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EA%B3%B5%EC%9C%A0",
+          "ko": "공유",
+          "en": "sharing",
+          "key": "v-cf9fa319deea20",
+          "src": "assets/vocabulary/4a/u6/v-cf9fa319deea20.jpg",
+          "alt": "Illustration of 공유 — sharing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%A7%88%EC%B9%A8",
+          "ko": "마침",
+          "en": "just so happened to be",
+          "key": "v-d346e1f7cb2cce",
+          "src": "assets/vocabulary/4a/u6/v-d346e1f7cb2cce.jpg",
+          "alt": "Illustration of 마침 — just so happened to be.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9D%B8%EC%83%81%EC%97%90%20%EB%82%A8%EB%8B%A4",
+          "ko": "인상에 남다",
+          "en": "to be impressive",
+          "key": "v-00050d59f8060b",
+          "src": "assets/vocabulary/4a/u6/v-00050d59f8060b.jpg",
+          "alt": "Illustration of 인상에 남다 — to be impressive.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%83%81%ED%92%88%EA%B6%8C",
+          "ko": "상품권",
+          "en": "gift certificate",
+          "key": "v-70eb39af5815c2",
+          "src": "assets/vocabulary/4a/u6/v-70eb39af5815c2.jpg",
+          "alt": "Illustration of 상품권 — gift certificate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%B7%A8%ED%96%A5",
+          "ko": "취향",
+          "en": "preference",
+          "key": "v-1a6c46b4f6b2c4",
+          "src": "assets/vocabulary/4a/u6/v-1a6c46b4f6b2c4.jpg",
+          "alt": "Illustration of 취향 — preference.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%B6%A9%EC%A0%84%EA%B8%B0",
+          "ko": "충전기",
+          "en": "charger",
+          "key": "v-0a317dfc5d39d3",
+          "src": "assets/vocabulary/4a/u6/v-0a317dfc5d39d3.jpg",
+          "alt": "Illustration of 충전기 — charger.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%8F%84%EC%A0%80%ED%9E%88",
+          "ko": "도저히",
+          "en": "cannot possibly",
+          "key": "v-dd411df9b86ad5",
+          "src": "assets/vocabulary/4a/u6/v-dd411df9b86ad5.jpg",
+          "alt": "Illustration of 도저히 — cannot possibly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9A%94%EC%9D%B8",
+          "ko": "요인",
+          "en": "key factor",
+          "key": "v-3300bf4d4e1670",
+          "src": "assets/vocabulary/4a/u6/v-3300bf4d4e1670.jpg",
+          "alt": "Illustration of 요인 — key factor.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%8B%AC%EC%82%AC%EC%9C%84%EC%9B%90",
+          "ko": "심사위원",
+          "en": "judge",
+          "key": "v-fae5f600e62822",
+          "src": "assets/vocabulary/4a/u6/v-fae5f600e62822.jpg",
+          "alt": "Illustration of 심사위원 — judge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%A7%8C%EC%A0%90",
+          "ko": "만점",
+          "en": "perfect score",
+          "key": "v-4018c4ffec89bc",
+          "src": "assets/vocabulary/4a/u6/v-4018c4ffec89bc.jpg",
+          "alt": "Illustration of 만점 — perfect score.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-(%EB%82%A0%EC%94%A8%EA%B0%80)%20%EA%B6%82%EB%8B%A4",
+          "ko": "(날씨가) 궂다",
+          "en": "(weather) to be bad",
+          "key": "v-6506902ef033bb",
+          "src": "assets/vocabulary/4a/u6/v-6506902ef033bb.jpg",
+          "alt": "Illustration of (날씨가) 궂다 — (weather) to be bad.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EA%B2%B0%EB%A7%90",
+          "ko": "결말",
+          "en": "ending",
+          "key": "v-0618ae8b0feb41",
+          "src": "assets/vocabulary/4a/u6/v-0618ae8b0feb41.jpg",
+          "alt": "Illustration of 결말 — ending.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%86%8C%ED%92%88",
+          "ko": "소품",
+          "en": "prop",
+          "key": "v-7f67242e594f93",
+          "src": "assets/vocabulary/4a/u6/v-7f67242e594f93.jpg",
+          "alt": "Illustration of 소품 — prop.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%86%B5%ED%96%89",
+          "ko": "통행",
+          "en": "transit",
+          "key": "v-c6b80f9d9f9bbc",
+          "src": "assets/vocabulary/4a/u6/v-c6b80f9d9f9bbc.jpg",
+          "alt": "Illustration of 통행 — transit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%85%B8%EC%88%99%EC%9E%90",
+          "ko": "노숙자",
+          "en": "homeless person",
+          "key": "v-1b5e2e193170b4",
+          "src": "assets/vocabulary/4a/u6/v-1b5e2e193170b4.jpg",
+          "alt": "Illustration of 노숙자 — homeless person.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9E%AC%EC%82%B0",
+          "ko": "재산",
+          "en": "fortune",
+          "key": "v-fb42aaa74e0f36",
+          "src": "assets/vocabulary/4a/u6/v-fb42aaa74e0f36.jpg",
+          "alt": "Illustration of 재산 — fortune.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%8E%B8%EC%A7%91",
+          "ko": "편집",
+          "en": "editing",
+          "key": "v-d91cac2d9f91c1",
+          "src": "assets/vocabulary/4a/u6/v-d91cac2d9f91c1.jpg",
+          "alt": "Illustration of 편집 — editing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%B1%85%EC%9E%90",
+          "ko": "책자",
+          "en": "brochure",
+          "key": "v-fbe923785e06b5",
+          "src": "assets/vocabulary/4a/u6/v-fbe923785e06b5.jpg",
+          "alt": "Illustration of 책자 — brochure.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%97%B4%EB%8C%80%20%EA%B3%BC%EC%9D%BC",
+          "ko": "열대 과일",
+          "en": "tropical fruit",
+          "key": "v-a2d6fcefe7fd9d",
+          "src": "assets/vocabulary/4a/u6/v-a2d6fcefe7fd9d.jpg",
+          "alt": "Illustration of 열대 과일 — tropical fruit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%83%88%EC%B6%A4",
+          "ko": "탈춤",
+          "en": "mask dance",
+          "key": "v-8f8a81ad26010c",
+          "src": "assets/vocabulary/4a/u6/v-8f8a81ad26010c.jpg",
+          "alt": "Illustration of 탈춤 — mask dance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%A8%B8%EB%93%9C",
+          "ko": "머드",
+          "en": "mud",
+          "key": "v-6ccc44249fc12e",
+          "src": "assets/vocabulary/4a/u6/v-6ccc44249fc12e.jpg",
+          "alt": "Illustration of 머드 — mud.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%B0%A9%EC%8B%9D",
+          "ko": "방식",
+          "en": "method",
+          "key": "v-23a826a56fdbb0",
+          "src": "assets/vocabulary/4a/u6/v-23a826a56fdbb0.jpg",
+          "alt": "Illustration of 방식 — method.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%8A%B9%EC%82%B0%EB%AC%BC",
+          "ko": "특산물",
+          "en": "regional specialties",
+          "key": "v-5426d14130a6ea",
+          "src": "assets/vocabulary/4a/u6/v-5426d14130a6ea.jpg",
+          "alt": "Illustration of 특산물 — regional specialties.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%8C%80%ED%98%95",
+          "ko": "대형",
+          "en": "large",
+          "key": "v-9aa153615e185a",
+          "src": "assets/vocabulary/4a/u6/v-9aa153615e185a.jpg",
+          "alt": "Illustration of 대형 — large.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%95%B4%EC%83%81",
+          "ko": "해상",
+          "en": "maritime",
+          "key": "v-58fc2f04a7c992",
+          "src": "assets/vocabulary/4a/u6/v-58fc2f04a7c992.jpg",
+          "alt": "Illustration of 해상 — maritime.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%8B%B4%EC%9D%84%20%EC%8C%93%EB%8B%A4",
+          "ko": "담을 쌓다",
+          "en": "to build a wall",
+          "key": "v-708f9a726467fc",
+          "src": "assets/vocabulary/4a/u6/v-708f9a726467fc.jpg",
+          "alt": "Illustration of 담을 쌓다 — to build a wall.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%A7%80%EB%B6%95",
+          "ko": "지붕",
+          "en": "roof",
+          "key": "v-a0771dbf42024c",
+          "src": "assets/vocabulary/4a/u6/v-a0771dbf42024c.jpg",
+          "alt": "Illustration of 지붕 — roof.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%83%88%EB%81%BC%EC%A4%84",
+          "ko": "새끼줄",
+          "en": "straw rope",
+          "key": "v-caa5a810630a45",
+          "src": "assets/vocabulary/4a/u6/v-caa5a810630a45.jpg",
+          "alt": "Illustration of 새끼줄 — straw rope.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%AC%B4%EC%9D%8C",
+          "ko": "무음",
+          "en": "silent",
+          "key": "v-afbadc9a7bcd65",
+          "src": "assets/vocabulary/4a/u6/v-afbadc9a7bcd65.jpg",
+          "alt": "Illustration of 무음 — silent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%B2%B4%EC%98%A8",
+          "ko": "체온",
+          "en": "body temperature",
+          "key": "v-fd941b1c8c9047",
+          "src": "assets/vocabulary/4a/u6/v-fd941b1c8c9047.jpg",
+          "alt": "Illustration of 체온 — body temperature.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%9D%BC%EC%82%AC%EB%B3%91",
+          "ko": "일사병",
+          "en": "heat exhaustion after sun exposure",
+          "key": "v-b08b8248bb806f",
+          "src": "assets/vocabulary/4a/u6/v-b08b8248bb806f.jpg",
+          "alt": "Illustration of 일사병 — heat exhaustion after sun exposure.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%98%84%EC%A7%80",
+          "ko": "현지",
+          "en": "local",
+          "key": "v-a5a32b0d49fcfa",
+          "src": "assets/vocabulary/4a/u6/v-a5a32b0d49fcfa.jpg",
+          "alt": "Illustration of 현지 — local.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%84%A0%EC%A7%84%EA%B5%AD",
+          "ko": "선진국",
+          "en": "developed country",
+          "key": "v-5017d6997319ad",
+          "src": "assets/vocabulary/4a/u6/v-5017d6997319ad.jpg",
+          "alt": "Illustration of 선진국 — developed country.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%8B%A4%EA%B5%AD%EC%A0%81",
+          "ko": "다국적",
+          "en": "multinational",
+          "key": "v-ac9ac91fd866f3",
+          "src": "assets/vocabulary/4a/u6/v-ac9ac91fd866f3.jpg",
+          "alt": "Illustration of 다국적 — multinational.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%8A%B9%EC%83%89",
+          "ko": "특색",
+          "en": "distinct feature",
+          "key": "v-6ff8def79a98b7",
+          "src": "assets/vocabulary/4a/u6/v-6ff8def79a98b7.jpg",
+          "alt": "Illustration of 특색 — distinct feature.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EA%B0%80%EB%9D%BC%EC%95%89%EB%8B%A4",
+          "ko": "가라앉다",
+          "en": "to feel down (in mood)",
+          "key": "v-211dcc5b47dc96",
+          "src": "assets/vocabulary/4a/u6/v-211dcc5b47dc96.jpg",
+          "alt": "Illustration of 가라앉다 — to feel down (in mood).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EC%A7%80%ED%98%95",
+          "ko": "지형",
+          "en": "terrain; topography",
+          "key": "v-70c7558bee3cea",
+          "src": "assets/vocabulary/4a/u6/v-70c7558bee3cea.jpg",
+          "alt": "Illustration of 지형 — terrain; topography.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%ED%8C%90%EC%86%8C%EB%A6%AC",
+          "ko": "판소리",
+          "en": "Korean folk opera",
+          "key": "v-78b913a8dcf35d",
+          "src": "assets/vocabulary/4a/u6/v-78b913a8dcf35d.jpg",
+          "alt": "Illustration of 판소리 — Korean folk opera.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u6-hard-%EB%8F%99%EC%B0%BD%ED%9A%8C",
+          "ko": "동창회",
+          "en": "class reunion",
+          "key": "v-fdbe099ec4cdda",
+          "src": "assets/vocabulary/4a/u6/v-fdbe099ec4cdda.jpg",
+          "alt": "Illustration of 동창회 — class reunion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
