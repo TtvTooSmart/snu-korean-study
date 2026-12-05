@@ -1721,6 +1721,1046 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
+      "unit": 3,
+      "title": "선택과 변화",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u3-standard-%EB%A7%8C%EC%A1%B1%EC%8A%A4%EB%9F%BD%EB%8B%A4",
+          "ko": "만족스럽다",
+          "en": "to be satisfied",
+          "key": "v-179a883df94759",
+          "src": "assets/vocabulary/4a/u3/v-179a883df94759.jpg",
+          "alt": "Illustration of 만족스럽다 — to be satisfied.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%9E%90%EB%9E%91%EC%8A%A4%EB%9F%BD%EB%8B%A4",
+          "ko": "자랑스럽다",
+          "en": "to be proud",
+          "key": "v-0f4d96fb3846eb",
+          "src": "assets/vocabulary/4a/u3/v-0f4d96fb3846eb.jpg",
+          "alt": "Illustration of 자랑스럽다 — to be proud.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%A6%90%EA%B8%B0%EB%8B%A4",
+          "ko": "즐기다",
+          "en": "to enjoy",
+          "key": "v-6c3cc816cd0473",
+          "src": "assets/vocabulary/4a/u3/v-6c3cc816cd0473.jpg",
+          "alt": "Illustration of 즐기다 — to enjoy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B3%B4%EB%9E%8C%EC%9D%84%20%EB%8A%90%EB%81%BC%EB%8B%A4",
+          "ko": "보람을 느끼다",
+          "en": "to feel rewarded",
+          "key": "v-ec03ef0bd203f5",
+          "src": "assets/vocabulary/4a/u3/v-ec03ef0bd203f5.jpg",
+          "alt": "Illustration of 보람을 느끼다 — to feel rewarded.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B3%B4%EB%9E%8C%EC%9D%B4%20%EC%9E%88%EB%8B%A4",
+          "ko": "보람이 있다",
+          "en": "to be rewarded",
+          "key": "v-4407ca0cb32315",
+          "src": "assets/vocabulary/4a/u3/v-4407ca0cb32315.jpg",
+          "alt": "Illustration of 보람이 있다 — to be rewarded.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%B4%20%EC%83%9D%EA%B8%B0%EB%8B%A4",
+          "ko": "자신감이 생기다",
+          "en": "to gain confidence",
+          "key": "v-261796be49d2c1",
+          "src": "assets/vocabulary/4a/u3/v-261796be49d2c1.jpg",
+          "alt": "Illustration of 자신감이 생기다 — to gain confidence.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EA%B4%B4%EB%A1%AD%EB%8B%A4",
+          "ko": "괴롭다",
+          "en": "to be distressed",
+          "key": "v-eed12e10bbed2b",
+          "src": "assets/vocabulary/4a/u3/v-eed12e10bbed2b.jpg",
+          "alt": "Illustration of 괴롭다 — to be distressed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%8B%A4%EB%A7%9D%EC%8A%A4%EB%9F%BD%EB%8B%A4",
+          "ko": "실망스럽다",
+          "en": "to be disappointing",
+          "key": "v-6528eb8fecfe3c",
+          "src": "assets/vocabulary/4a/u3/v-6528eb8fecfe3c.jpg",
+          "alt": "Illustration of 실망스럽다 — to be disappointing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%95%84%EC%89%BD%EB%8B%A4",
+          "ko": "아쉽다",
+          "en": "to be a pity",
+          "key": "v-7d90e48b76069b",
+          "src": "assets/vocabulary/4a/u3/v-7d90e48b76069b.jpg",
+          "alt": "Illustration of 아쉽다 — to be a pity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%ED%9B%84%ED%9A%8C%EC%8A%A4%EB%9F%BD%EB%8B%A4",
+          "ko": "후회스럽다",
+          "en": "to be regretful",
+          "key": "v-a4ee7c3bfc4886",
+          "src": "assets/vocabulary/4a/u3/v-a4ee7c3bfc4886.jpg",
+          "alt": "Illustration of 후회스럽다 — to be regretful.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%97%89%EB%A7%9D%EC%9D%B4%EB%8B%A4",
+          "ko": "엉망이다",
+          "en": "to be a mess",
+          "key": "v-036248c05fa4dc",
+          "src": "assets/vocabulary/4a/u3/v-036248c05fa4dc.jpg",
+          "alt": "Illustration of 엉망이다 — to be a mess.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%97%89%EB%A7%9D%EC%9D%B4%20%EB%90%98%EB%8B%A4",
+          "ko": "엉망이 되다",
+          "en": "to be ruined",
+          "key": "v-2834a61a597945",
+          "src": "assets/vocabulary/4a/u3/v-2834a61a597945.jpg",
+          "alt": "Illustration of 엉망이 되다 — to be ruined.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%B4%89%EC%82%AC%ED%99%9C%EB%8F%99",
+          "ko": "봉사활동",
+          "en": "volunteer work",
+          "key": "v-538dc8ae4d47aa",
+          "src": "assets/vocabulary/4a/u3/v-538dc8ae4d47aa.jpg",
+          "alt": "Illustration of 봉사활동 — volunteer work.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%8B%A4%ED%96%89%EC%9D%B4%EB%8B%A4",
+          "ko": "다행이다",
+          "en": "to be a relief",
+          "key": "v-0b5ec0d8f94f77",
+          "src": "assets/vocabulary/4a/u3/v-0b5ec0d8f94f77.jpg",
+          "alt": "Illustration of 다행이다 — to be a relief.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%82%98%EC%95%84%EC%A7%80%EB%8B%A4",
+          "ko": "나아지다",
+          "en": "to become better",
+          "key": "v-0d607f1cfede00",
+          "src": "assets/vocabulary/4a/u3/v-0d607f1cfede00.jpg",
+          "alt": "Illustration of 나아지다 — to become better.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B7%B8%EB%9F%AC%EB%8B%A4%EA%B0%80",
+          "ko": "그러다가",
+          "en": "and then",
+          "key": "v-356007d6577fb2",
+          "src": "assets/vocabulary/4a/u3/v-356007d6577fb2.jpg",
+          "alt": "Illustration of 그러다가 — and then.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%96%BC%EB%A7%88%20%ED%9B%84%EC%97%90",
+          "ko": "얼마 후에",
+          "en": "before long",
+          "key": "v-f61f4949529221",
+          "src": "assets/vocabulary/4a/u3/v-f61f4949529221.jpg",
+          "alt": "Illustration of 얼마 후에 — before long.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B2%B0%EA%B5%AD",
+          "ko": "결국",
+          "en": "eventually",
+          "key": "v-fb703171b95921",
+          "src": "assets/vocabulary/4a/u3/v-fb703171b95921.jpg",
+          "alt": "Illustration of 결국 — eventually.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%8B%A0%EC%9D%B8",
+          "ko": "신인",
+          "en": "rookie",
+          "key": "v-e123318321688f",
+          "src": "assets/vocabulary/4a/u3/v-e123318321688f.jpg",
+          "alt": "Illustration of 신인 — rookie.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%B6%9C%EC%8B%A0",
+          "ko": "출신",
+          "en": "from (origin)",
+          "key": "v-03d6467c3df04a",
+          "src": "assets/vocabulary/4a/u3/v-03d6467c3df04a.jpg",
+          "alt": "Illustration of 출신 — from (origin).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%9A%95%EC%9D%84%20%EB%A8%B9%EB%8B%A4",
+          "ko": "욕을 먹다",
+          "en": "to be insulted",
+          "key": "v-a67e18cc122ffa",
+          "src": "assets/vocabulary/4a/u3/v-a67e18cc122ffa.jpg",
+          "alt": "Illustration of 욕을 먹다 — to be insulted.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%A7%9D%EC%84%A4%EC%9D%B4%EB%8B%A4",
+          "ko": "망설이다",
+          "en": "to hesitate",
+          "key": "v-4bc8c99bcefc14",
+          "src": "assets/vocabulary/4a/u3/v-4bc8c99bcefc14.jpg",
+          "alt": "Illustration of 망설이다 — to hesitate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%8F%89%EC%83%9D",
+          "ko": "평생",
+          "en": "lifetime",
+          "key": "v-d22884e218cbc2",
+          "src": "assets/vocabulary/4a/u3/v-d22884e218cbc2.jpg",
+          "alt": "Illustration of 평생 — lifetime.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B8%80%EC%94%A8",
+          "ko": "글씨",
+          "en": "handwriting",
+          "key": "v-b84cff4dd3acf9",
+          "src": "assets/vocabulary/4a/u3/v-b84cff4dd3acf9-v4.jpg",
+          "alt": "Illustration of 글씨 — handwriting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%8B%A0%EA%B2%BD%EC%9D%B4%20%EC%93%B0%EC%9D%B4%EB%8B%A4",
+          "ko": "신경이 쓰이다",
+          "en": "to be on one's mind",
+          "key": "v-d2100dfc41c163",
+          "src": "assets/vocabulary/4a/u3/v-d2100dfc41c163.jpg",
+          "alt": "Illustration of 신경이 쓰이다 — to be on one's mind.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B5%90%EB%B3%B8",
+          "ko": "교본",
+          "en": "textbook",
+          "key": "v-59a9979b7cbbd1",
+          "src": "assets/vocabulary/4a/u3/v-59a9979b7cbbd1.jpg",
+          "alt": "Illustration of 교본 — textbook.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%82%AC%EA%B1%B4",
+          "ko": "사건",
+          "en": "event",
+          "key": "v-03c2f1bdd5e313",
+          "src": "assets/vocabulary/4a/u3/v-03c2f1bdd5e313.jpg",
+          "alt": "Illustration of 사건 — event.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%9D%90%EB%A6%84",
+          "ko": "흐름",
+          "en": "flow; sequence of events",
+          "key": "v-3657dc5b3de387",
+          "src": "assets/vocabulary/4a/u3/v-3657dc5b3de387-v2.jpg",
+          "alt": "Illustration of 흐름 — flow; sequence of events.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B0%90%EC%A0%95",
+          "ko": "감정",
+          "en": "feeling",
+          "key": "v-f360dddb6e6057",
+          "src": "assets/vocabulary/4a/u3/v-f360dddb6e6057.jpg",
+          "alt": "Illustration of 감정 — feeling.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%98%B8%EA%B0%90",
+          "ko": "호감",
+          "en": "good feeling",
+          "key": "v-eb87c6ad8e1316",
+          "src": "assets/vocabulary/4a/u3/v-eb87c6ad8e1316.jpg",
+          "alt": "Illustration of 호감 — good feeling.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%B2%AB%EC%9D%B8%EC%83%81",
+          "ko": "첫인상",
+          "en": "first impression",
+          "key": "v-9e96eb6a240ce4",
+          "src": "assets/vocabulary/4a/u3/v-9e96eb6a240ce4.jpg",
+          "alt": "Illustration of 첫인상 — first impression.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%99%9C%EB%8F%99%EC%A0%81",
+          "ko": "활동적",
+          "en": "active",
+          "key": "v-0b9fbeff572bce",
+          "src": "assets/vocabulary/4a/u3/v-0b9fbeff572bce.jpg",
+          "alt": "Illustration of 활동적 — active.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%A7%88%EC%9D%8C%EC%9D%84%20%EC%A0%91%EB%8B%A4",
+          "ko": "마음을 접다",
+          "en": "to stop liking someone/something",
+          "key": "v-3777064ead4402",
+          "src": "assets/vocabulary/4a/u3/v-3777064ead4402.jpg",
+          "alt": "Illustration of 마음을 접다 — to stop liking someone/something.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B5%B0%EB%8C%80%EC%97%90%20%EA%B0%80%EB%8B%A4",
+          "ko": "군대에 가다",
+          "en": "to join the military",
+          "key": "v-c94c98d3bac1f3",
+          "src": "assets/vocabulary/4a/u3/v-c94c98d3bac1f3.jpg",
+          "alt": "Illustration of 군대에 가다 — to join the military.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%A7%88%EC%A3%BC%EC%B9%98%EB%8B%A4",
+          "ko": "마주치다",
+          "en": "to run into",
+          "key": "v-3f69039b47ad5d",
+          "src": "assets/vocabulary/4a/u3/v-3f69039b47ad5d.jpg",
+          "alt": "Illustration of 마주치다 — to run into.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%95%88%ED%83%80%EA%B9%9D%EB%8B%A4",
+          "ko": "안타깝다",
+          "en": "to be pitiful",
+          "key": "v-760c017ad77e20",
+          "src": "assets/vocabulary/4a/u3/v-760c017ad77e20.jpg",
+          "alt": "Illustration of 안타깝다 — to be pitiful.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%8B%A0%EC%B2%AD%EA%B3%A1",
+          "ko": "신청곡",
+          "en": "song request",
+          "key": "v-5cbade3918b845",
+          "src": "assets/vocabulary/4a/u3/v-5cbade3918b845.jpg",
+          "alt": "Illustration of 신청곡 — song request.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B3%BC%EC%A0%95",
+          "ko": "과정",
+          "en": "process",
+          "key": "v-370d4d1c67d059",
+          "src": "assets/vocabulary/4a/u3/v-370d4d1c67d059.jpg",
+          "alt": "Illustration of 과정 — process.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%83%9D%EA%B0%81%EC%9D%B4%20%EB%B0%98%EC%98%81%EB%90%98%EB%8B%A4",
+          "ko": "생각이 반영되다",
+          "en": "thoughts are reflected",
+          "key": "v-2b629816cf8a84",
+          "src": "assets/vocabulary/4a/u3/v-2b629816cf8a84.jpg",
+          "alt": "Illustration of 생각이 반영되다 — thoughts are reflected.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%82%AC%EA%B3%A0%EB%B0%A9%EC%8B%9D%EC%9D%B4%20%EB%B3%80%ED%99%94%ED%95%98%EB%8B%A4",
+          "ko": "사고방식이 변화하다",
+          "en": "mindset is changed",
+          "key": "v-aa53b27e7af4d7",
+          "src": "assets/vocabulary/4a/u3/v-aa53b27e7af4d7.jpg",
+          "alt": "Illustration of 사고방식이 변화하다 — mindset is changed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B0%94%ED%83%95%EC%9D%B4%20%EB%90%98%EB%8B%A4",
+          "ko": "바탕이 되다",
+          "en": "to serve as the basis for",
+          "key": "v-fd737f74b6c019",
+          "src": "assets/vocabulary/4a/u3/v-fd737f74b6c019.jpg",
+          "alt": "Illustration of 바탕이 되다 — to serve as the basis for.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%98%81%ED%96%A5%EC%9D%84%20%EC%A3%BC%EB%8B%A4",
+          "ko": "영향을 주다",
+          "en": "to affect",
+          "key": "v-948438602c1c3b",
+          "src": "assets/vocabulary/4a/u3/v-948438602c1c3b.jpg",
+          "alt": "Illustration of 영향을 주다 — to affect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%98%81%ED%96%A5%EC%9D%84%20%EB%81%BC%EC%B9%98%EB%8B%A4",
+          "ko": "영향을 끼치다",
+          "en": "to have an effect on",
+          "key": "v-026e36ae772d3d",
+          "src": "assets/vocabulary/4a/u3/v-026e36ae772d3d.jpg",
+          "alt": "Illustration of 영향을 끼치다 — to have an effect on.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EC%98%81%ED%96%A5%EC%9D%84%20%EB%B0%9B%EB%8B%A4",
+          "ko": "영향을 받다",
+          "en": "to be affected",
+          "key": "v-7376edea53cac7",
+          "src": "assets/vocabulary/4a/u3/v-7376edea53cac7.jpg",
+          "alt": "Illustration of 영향을 받다 — to be affected.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B9%84%EC%A0%95%EC%83%81(%EC%A0%81)",
+          "ko": "비정상(적)",
+          "en": "abnormal",
+          "key": "v-753979bda1f547",
+          "src": "assets/vocabulary/4a/u3/v-753979bda1f547.jpg",
+          "alt": "Illustration of 비정상(적) — abnormal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B9%84%EA%B3%B5%EA%B0%9C(%EC%A0%81)",
+          "ko": "비공개(적)",
+          "en": "private",
+          "key": "v-e9f386747368a9",
+          "src": "assets/vocabulary/4a/u3/v-e9f386747368a9.jpg",
+          "alt": "Illustration of 비공개(적) — private.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B9%84%ED%98%84%EC%8B%A4%EC%A0%81",
+          "ko": "비현실적",
+          "en": "unrealistic",
+          "key": "v-8e93b28952340e",
+          "src": "assets/vocabulary/4a/u3/v-8e93b28952340e.jpg",
+          "alt": "Illustration of 비현실적 — unrealistic.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B9%84%EC%A0%84%EB%AC%B8%EC%A0%81",
+          "ko": "비전문적",
+          "en": "unprofessional",
+          "key": "v-603d7363ea2283",
+          "src": "assets/vocabulary/4a/u3/v-603d7363ea2283.jpg",
+          "alt": "Illustration of 비전문적 — unprofessional.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-standard-%EB%B9%84%EB%8C%80%EB%A9%B4",
+          "ko": "비대면",
+          "en": "non face-to-face",
+          "key": "v-c575426ca78f0d",
+          "src": "assets/vocabulary/4a/u3/v-c575426ca78f0d.jpg",
+          "alt": "Illustration of 비대면 — non face-to-face.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%9A%94%EC%95%BD%ED%95%98%EB%8B%A4",
+          "ko": "요약하다",
+          "en": "to summarize",
+          "key": "v-f8ebdb636f4c66",
+          "src": "assets/vocabulary/4a/u3/v-f8ebdb636f4c66.jpg",
+          "alt": "Illustration of 요약하다 — to summarize.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%9D%91%EB%8B%B5%ED%95%98%EB%8B%A4",
+          "ko": "응답하다",
+          "en": "to respond",
+          "key": "v-1ef121a1c69fe5",
+          "src": "assets/vocabulary/4a/u3/v-1ef121a1c69fe5.jpg",
+          "alt": "Illustration of 응답하다 — to respond.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%9D%94%ED%9E%88",
+          "ko": "흔히",
+          "en": "commonly",
+          "key": "v-8819f1388d85ca",
+          "src": "assets/vocabulary/4a/u3/v-8819f1388d85ca.jpg",
+          "alt": "Illustration of 흔히 — commonly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%96%B4%EB%94%98%EA%B0%80",
+          "ko": "어딘가",
+          "en": "somewhere",
+          "key": "v-af3a9268dc1490",
+          "src": "assets/vocabulary/4a/u3/v-af3a9268dc1490.jpg",
+          "alt": "Illustration of 어딘가 — somewhere.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%8B%A4%EC%A0%9C%EB%A1%9C",
+          "ko": "실제로",
+          "en": "in reality",
+          "key": "v-b68242d5192627",
+          "src": "assets/vocabulary/4a/u3/v-b68242d5192627.jpg",
+          "alt": "Illustration of 실제로 — in reality.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%A6%9D%EA%B0%80%ED%95%98%EB%8B%A4",
+          "ko": "증가하다",
+          "en": "to increase",
+          "key": "v-6d8e7be1008a6a",
+          "src": "assets/vocabulary/4a/u3/v-6d8e7be1008a6a.jpg",
+          "alt": "Illustration of 증가하다 — to increase.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%A0%95%EC%83%81%EC%A0%81",
+          "ko": "정상적",
+          "en": "normal",
+          "key": "v-43ee6ae3475323",
+          "src": "assets/vocabulary/4a/u3/v-43ee6ae3475323.jpg",
+          "alt": "Illustration of 정상적 — normal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%82%B6",
+          "ko": "삶",
+          "en": "life",
+          "key": "v-f5fdc435d28a67",
+          "src": "assets/vocabulary/4a/u3/v-f5fdc435d28a67.jpg",
+          "alt": "Illustration of 삶 — life.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%84%A0%ED%98%B8%EB%90%98%EB%8B%A4",
+          "ko": "선호되다",
+          "en": "to be preferred",
+          "key": "v-5c209b03ee0591",
+          "src": "assets/vocabulary/4a/u3/v-5c209b03ee0591.jpg",
+          "alt": "Illustration of 선호되다 — to be preferred.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%95%84%EC%9A%94%EC%84%B1",
+          "ko": "필요성",
+          "en": "necessity",
+          "key": "v-281a1f743f7e52",
+          "src": "assets/vocabulary/4a/u3/v-281a1f743f7e52.jpg",
+          "alt": "Illustration of 필요성 — necessity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%A7%A4%EC%B2%B4",
+          "ko": "매체",
+          "en": "media",
+          "key": "v-1b170f91e8051c",
+          "src": "assets/vocabulary/4a/u3/v-1b170f91e8051c.jpg",
+          "alt": "Illustration of 매체 — media.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%86%90%EC%89%BD%EB%8B%A4",
+          "ko": "손쉽다",
+          "en": "to be easy",
+          "key": "v-cfcef4cf71d776",
+          "src": "assets/vocabulary/4a/u3/v-cfcef4cf71d776.jpg",
+          "alt": "Illustration of 손쉽다 — to be easy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%A7%80%EC%8B%9D",
+          "ko": "지식",
+          "en": "knowledge",
+          "key": "v-cd66468420d423",
+          "src": "assets/vocabulary/4a/u3/v-cd66468420d423.jpg",
+          "alt": "Illustration of 지식 — knowledge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B3%BC%EC%99%B8",
+          "ko": "과외",
+          "en": "private lesson",
+          "key": "v-6d77af5aed5e54",
+          "src": "assets/vocabulary/4a/u3/v-6d77af5aed5e54.jpg",
+          "alt": "Illustration of 과외 — private lesson.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%8B%A8%EC%88%9C%ED%9E%88",
+          "ko": "단순히",
+          "en": "simply",
+          "key": "v-fbc02b43cedc26",
+          "src": "assets/vocabulary/4a/u3/v-fbc02b43cedc26.jpg",
+          "alt": "Illustration of 단순히 — simply.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%9D%98%EC%82%AC%EC%86%8C%ED%86%B5%ED%95%98%EB%8B%A4",
+          "ko": "의사소통하다",
+          "en": "to communicate",
+          "key": "v-6c97b70846e49a",
+          "src": "assets/vocabulary/4a/u3/v-6c97b70846e49a.jpg",
+          "alt": "Illustration of 의사소통하다 — to communicate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%B6%80%EB%94%AA%ED%9E%88%EB%8B%A4",
+          "ko": "부딪히다",
+          "en": "to clash with others; to encounter friction",
+          "key": "v-88246b6bbe5d32",
+          "src": "assets/vocabulary/4a/u3/v-88246b6bbe5d32-v2.jpg",
+          "alt": "Illustration of 부딪히다 — to clash with others; to encounter friction.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%A7%BA%EB%8B%A4",
+          "ko": "맺다",
+          "en": "to form; to establish a relationship",
+          "key": "v-a555d5b86b542b",
+          "src": "assets/vocabulary/4a/u3/v-a555d5b86b542b-v2.jpg",
+          "alt": "Illustration of 맺다 — to form; to establish a relationship.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%88%98%EC%A4%80",
+          "ko": "수준",
+          "en": "level",
+          "key": "v-4582596a7cf438",
+          "src": "assets/vocabulary/4a/u3/v-4582596a7cf438.jpg",
+          "alt": "Illustration of 수준 — level.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%98%95%EC%84%B1",
+          "ko": "형성",
+          "en": "formation",
+          "key": "v-6d7ab0ff4fd83e",
+          "src": "assets/vocabulary/4a/u3/v-6d7ab0ff4fd83e-v2.jpg",
+          "alt": "Illustration of 형성 — formation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%95%9C%EA%B3%84",
+          "ko": "한계",
+          "en": "limit",
+          "key": "v-9faf923bcbd431",
+          "src": "assets/vocabulary/4a/u3/v-9faf923bcbd431.jpg",
+          "alt": "Illustration of 한계 — limit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%8B%B9%EC%97%B0%ED%95%98%EB%8B%A4",
+          "ko": "당연하다",
+          "en": "to be natural",
+          "key": "v-9812f004108804",
+          "src": "assets/vocabulary/4a/u3/v-9812f004108804.jpg",
+          "alt": "Illustration of 당연하다 — to be natural.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%97%B0%EC%86%8D",
+          "ko": "연속",
+          "en": "consecutive",
+          "key": "v-ca8d9d10dc9f34",
+          "src": "assets/vocabulary/4a/u3/v-ca8d9d10dc9f34.jpg",
+          "alt": "Illustration of 연속 — consecutive.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%88%98%EC%A0%95",
+          "ko": "수정",
+          "en": "correction",
+          "key": "v-1e6cd2904aea94",
+          "src": "assets/vocabulary/4a/u3/v-1e6cd2904aea94.jpg",
+          "alt": "Illustration of 수정 — correction.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%83%81%EC%8B%9D",
+          "ko": "상식",
+          "en": "general knowledge",
+          "key": "v-f3a40d494b1651",
+          "src": "assets/vocabulary/4a/u3/v-f3a40d494b1651.jpg",
+          "alt": "Illustration of 상식 — general knowledge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%92%8D%EB%B6%80%ED%95%B4%EC%A7%80%EB%8B%A4",
+          "ko": "풍부해지다",
+          "en": "to be enriched",
+          "key": "v-13692046b56e74",
+          "src": "assets/vocabulary/4a/u3/v-13692046b56e74.jpg",
+          "alt": "Illustration of 풍부해지다 — to be enriched.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%A0%95%EC%B1%85",
+          "ko": "정책",
+          "en": "policy",
+          "key": "v-fc97e505cac875",
+          "src": "assets/vocabulary/4a/u3/v-fc97e505cac875.jpg",
+          "alt": "Illustration of 정책 — policy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%8B%A0%EB%A2%B0",
+          "ko": "신뢰",
+          "en": "trust",
+          "key": "v-47281fff6cfc7c",
+          "src": "assets/vocabulary/4a/u3/v-47281fff6cfc7c.jpg",
+          "alt": "Illustration of 신뢰 — trust.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B8%B0%EB%B6%80%ED%95%98%EB%8B%A4",
+          "ko": "기부하다",
+          "en": "to donate",
+          "key": "v-5bfd2ddf70a8e8",
+          "src": "assets/vocabulary/4a/u3/v-5bfd2ddf70a8e8.jpg",
+          "alt": "Illustration of 기부하다 — to donate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%B0%94%EB%9E%8C%EC%A7%81%ED%95%98%EB%8B%A4",
+          "ko": "바람직하다",
+          "en": "to be desirable",
+          "key": "v-b2c6898112f153",
+          "src": "assets/vocabulary/4a/u3/v-b2c6898112f153.jpg",
+          "alt": "Illustration of 바람직하다 — to be desirable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%B0%B8%EC%97%AC%ED%95%98%EB%8B%A4",
+          "ko": "참여하다",
+          "en": "to participate",
+          "key": "v-ac3daaa70aa39c",
+          "src": "assets/vocabulary/4a/u3/v-ac3daaa70aa39c.jpg",
+          "alt": "Illustration of 참여하다 — to participate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B5%AD%EC%82%B0",
+          "ko": "국산",
+          "en": "domestic",
+          "key": "v-6394805816ed5e",
+          "src": "assets/vocabulary/4a/u3/v-6394805816ed5e.jpg",
+          "alt": "Illustration of 국산 — domestic.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%97%B7%EA%B0%88%EB%A6%AC%EB%8B%A4",
+          "ko": "헷갈리다",
+          "en": "to be confused",
+          "key": "v-cfec5d2feb9fbc",
+          "src": "assets/vocabulary/4a/u3/v-cfec5d2feb9fbc.jpg",
+          "alt": "Illustration of 헷갈리다 — to be confused.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%98%BC%EB%8F%99%ED%95%98%EB%8B%A4",
+          "ko": "혼동하다",
+          "en": "to mix up",
+          "key": "v-f139827f9628e6",
+          "src": "assets/vocabulary/4a/u3/v-f139827f9628e6.jpg",
+          "alt": "Illustration of 혼동하다 — to mix up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%B6%80%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "부정하다",
+          "en": "to deny",
+          "key": "v-a9e5dd4657fb8c",
+          "src": "assets/vocabulary/4a/u3/v-a9e5dd4657fb8c.jpg",
+          "alt": "Illustration of 부정하다 — to deny.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%B6%88%EB%A6%AC%EB%8B%A4",
+          "ko": "불리다",
+          "en": "to be known as; to be called by a name or title",
+          "key": "v-70b32f26173177",
+          "src": "assets/vocabulary/4a/u3/v-70b32f26173177-v2.jpg",
+          "alt": "Illustration of 불리다 — to be known as; to be called by a name or title.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%B6%84%EC%95%BC%EB%B3%84",
+          "ko": "분야별",
+          "en": "by sector",
+          "key": "v-fbc91b489c874c",
+          "src": "assets/vocabulary/4a/u3/v-fbc91b489c874c.jpg",
+          "alt": "Illustration of 분야별 — by sector.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%9C%84%EB%A1%9C",
+          "ko": "위로",
+          "en": "comfort",
+          "key": "v-31feee0aa4e14a",
+          "src": "assets/vocabulary/4a/u3/v-31feee0aa4e14a.jpg",
+          "alt": "Illustration of 위로 — comfort.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%A6%9D%ED%9B%84%EA%B5%B0",
+          "ko": "증후군",
+          "en": "syndrome",
+          "key": "v-3434d8430be5b0",
+          "src": "assets/vocabulary/4a/u3/v-3434d8430be5b0-v2.jpg",
+          "alt": "Illustration of 증후군 — syndrome.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%97%AC%EB%93%9C%EB%A6%84",
+          "ko": "여드름",
+          "en": "acne",
+          "key": "v-7feac838ef8c8b",
+          "src": "assets/vocabulary/4a/u3/v-7feac838ef8c8b.jpg",
+          "alt": "Illustration of 여드름 — acne.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%A0%84%EB%AC%B8%EC%A7%81",
+          "ko": "전문직",
+          "en": "profession",
+          "key": "v-bbda4ca92f8c11",
+          "src": "assets/vocabulary/4a/u3/v-bbda4ca92f8c11.jpg",
+          "alt": "Illustration of 전문직 — profession.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B0%9C%EB%B0%9C%EC%9E%90",
+          "ko": "개발자",
+          "en": "developer",
+          "key": "v-11cc90e7dac18e",
+          "src": "assets/vocabulary/4a/u3/v-11cc90e7dac18e.jpg",
+          "alt": "Illustration of 개발자 — developer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B8%89%EC%97%AC",
+          "ko": "급여",
+          "en": "salary",
+          "key": "v-1f976612579a95",
+          "src": "assets/vocabulary/4a/u3/v-1f976612579a95.jpg",
+          "alt": "Illustration of 급여 — salary.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B3%A1%EB%AC%BC",
+          "ko": "곡물",
+          "en": "grain",
+          "key": "v-222594d76bf81f",
+          "src": "assets/vocabulary/4a/u3/v-222594d76bf81f.jpg",
+          "alt": "Illustration of 곡물 — grain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%A0%9C%EC%82%AC%EB%A5%BC%20%EC%A7%80%EB%82%B4%EB%8B%A4",
+          "ko": "제사를 지내다",
+          "en": "to perform ancestral rites",
+          "key": "v-603c1875ad9de3",
+          "src": "assets/vocabulary/4a/u3/v-603c1875ad9de3.jpg",
+          "alt": "Illustration of 제사를 지내다 — to perform ancestral rites.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%ED%95%84%EC%88%98",
+          "ko": "필수",
+          "en": "a must",
+          "key": "v-4a1d78d035e042",
+          "src": "assets/vocabulary/4a/u3/v-4a1d78d035e042.jpg",
+          "alt": "Illustration of 필수 — a must.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%9E%AC%ED%98%BC",
+          "ko": "재혼",
+          "en": "remarriage",
+          "key": "v-3d04e3ca41a548",
+          "src": "assets/vocabulary/4a/u3/v-3d04e3ca41a548.jpg",
+          "alt": "Illustration of 재혼 — remarriage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%86%90%EB%AA%A9",
+          "ko": "손목",
+          "en": "wrist",
+          "key": "v-95ae373b8a64db",
+          "src": "assets/vocabulary/4a/u3/v-95ae373b8a64db.jpg",
+          "alt": "Illustration of 손목 — wrist.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%86%90%EB%AA%A9%20%ED%84%B0%EB%84%90%20%EC%A6%9D%ED%9B%84%EA%B5%B0",
+          "ko": "손목 터널 증후군",
+          "en": "carpal tunnel syndrome",
+          "key": "v-6fd3f1cb69343b",
+          "src": "assets/vocabulary/4a/u3/v-6fd3f1cb69343b.jpg",
+          "alt": "Illustration of 손목 터널 증후군 — carpal tunnel syndrome.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%86%8C%EB%B0%A9%EA%B4%80",
+          "ko": "소방관",
+          "en": "firefighter",
+          "key": "v-4b959981748f5a",
+          "src": "assets/vocabulary/4a/u3/v-4b959981748f5a.jpg",
+          "alt": "Illustration of 소방관 — firefighter.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EC%B6%9C%EB%8F%99%ED%95%98%EB%8B%A4",
+          "ko": "출동하다",
+          "en": "to go into action",
+          "key": "v-4fe35993a202a6",
+          "src": "assets/vocabulary/4a/u3/v-4fe35993a202a6.jpg",
+          "alt": "Illustration of 출동하다 — to go into action.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%B0%B1%EC%8B%A0",
+          "ko": "백신",
+          "en": "vaccine",
+          "key": "v-1309cd67a48dc0",
+          "src": "assets/vocabulary/4a/u3/v-1309cd67a48dc0.jpg",
+          "alt": "Illustration of 백신 — vaccine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EB%AA%85%EB%8B%A8",
+          "ko": "명단",
+          "en": "list",
+          "key": "v-73fe566cb3cd57",
+          "src": "assets/vocabulary/4a/u3/v-73fe566cb3cd57.jpg",
+          "alt": "Illustration of 명단 — list.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u3-hard-%EA%B0%81%EC%84%A4%ED%83%95",
+          "ko": "각설탕",
+          "en": "sugar cube",
+          "key": "v-a9e53c880672d1",
+          "src": "assets/vocabulary/4a/u3/v-a9e53c880672d1.jpg",
+          "alt": "Illustration of 각설탕 — sugar cube.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
