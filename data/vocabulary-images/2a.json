@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "book": "2a",
+  "chapters": [
+    {
+      "version": 1,
+      "book": "2a",
+      "unit": 1,
+      "title": "소개",
+      "cards": [
+        {
+          "id": "2a-u1-hard-%EC%95%84%EC%A3%BC",
+          "ko": "아주",
+          "en": "very",
+          "status": "ready",
+          "src": "assets/vocabulary/2a/u1/from-1a-u5-v-4ffc185a3aea0d.jpg",
+          "alt": "Illustration of 아주 — very.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u5-hard-%EC%95%84%EC%A3%BC",
+          "sourceAsset": "assets/vocabulary/1a/u5/v-4ffc185a3aea0d.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "2a",
+      "unit": 2,
+      "title": "취미",
+      "cards": [
+        {
+          "id": "2a-u2-hard-%EB%A7%A4%EC%9D%BC",
+          "ko": "매일",
+          "en": "every day",
+          "status": "ready",
+          "src": "assets/vocabulary/2a/u2/from-1a-u4-v-791adc91aeec5b.jpg",
+          "alt": "Illustration of 매일 — every day.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u4-hard-%EB%A7%A4%EC%9D%BC",
+          "sourceAsset": "assets/vocabulary/1a/u4/v-791adc91aeec5b.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "2a",
+      "unit": 3,
+      "title": "여행 경험",
+      "cards": [
+        {
+          "id": "2a-u3-hard-%EC%9A%B0%EC%82%B0",
+          "ko": "우산",
+          "en": "umbrella",
+          "status": "ready",
+          "src": "assets/vocabulary/2a/u3/from-1a-u2-v-e6dfdc39008288.jpg",
+          "alt": "Illustration of 우산 — umbrella.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u2-hard-%EC%9A%B0%EC%82%B0",
+          "sourceAsset": "assets/vocabulary/1a/u2/v-e6dfdc39008288.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "2a",
+      "unit": 8,
+      "title": "모임",
+      "cards": [
+        {
+          "id": "2a-u8-hard-%EB%82%A0%EC%A7%9C",
+          "ko": "날짜",
+          "en": "date",
+          "status": "ready",
+          "src": "assets/vocabulary/2a/u8/from-1a-u6-v-6f6b06abfa51ab.jpg",
+          "alt": "Illustration of 날짜 — date.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u6-hard-%EB%82%A0%EC%A7%9C",
+          "sourceAsset": "assets/vocabulary/1a/u6/v-6f6b06abfa51ab.jpg"
+        }
+      ]
+    }
+  ]
+}

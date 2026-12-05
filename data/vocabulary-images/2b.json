@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "book": "2b",
+  "chapters": [
+    {
+      "version": 1,
+      "book": "2b",
+      "unit": 11,
+      "title": "음식",
+      "cards": [
+        {
+          "id": "2b-u11-v10",
+          "ko": "고기",
+          "en": "meat",
+          "status": "ready",
+          "src": "assets/vocabulary/2b/u11/from-1a-u5-v-d6db99f3da1bed.jpg",
+          "alt": "Illustration of 고기 — meat.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u5-hard-%EA%B3%A0%EA%B8%B0",
+          "sourceAsset": "assets/vocabulary/1a/u5/v-d6db99f3da1bed.jpg"
+        },
+        {
+          "id": "2b-u11-v23",
+          "ko": "메뉴",
+          "en": "menu",
+          "status": "ready",
+          "src": "assets/vocabulary/2b/u11/from-1a-u3-v-40e56b80061c1e.jpg",
+          "alt": "Illustration of 메뉴 — menu.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u3-hard-%EB%A9%94%EB%89%B4",
+          "sourceAsset": "assets/vocabulary/1a/u3/v-40e56b80061c1e.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "2b",
+      "unit": 12,
+      "title": "외모와 성격",
+      "cards": [
+        {
+          "id": "2b-u12-v40",
+          "ko": "반",
+          "en": "class",
+          "status": "ready",
+          "src": "assets/vocabulary/2b/u12/from-1a-u4-v-72d4321f14bdd7.jpg",
+          "alt": "Illustration of 반 — class.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u4-hard-%EB%B0%98",
+          "sourceAsset": "assets/vocabulary/1a/u4/v-72d4321f14bdd7.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "2b",
+      "unit": 14,
+      "title": "인생",
+      "cards": [
+        {
+          "id": "2b-u14-v43",
+          "ko": "우산",
+          "en": "umbrella",
+          "status": "ready",
+          "src": "assets/vocabulary/2b/u14/from-1a-u2-v-e6dfdc39008288.jpg",
+          "alt": "Illustration of 우산 — umbrella.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u2-hard-%EC%9A%B0%EC%82%B0",
+          "sourceAsset": "assets/vocabulary/1a/u2/v-e6dfdc39008288.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "2b",
+      "unit": 15,
+      "title": "집",
+      "cards": [
+        {
+          "id": "2b-u15-v15",
+          "ko": "기숙사",
+          "en": "dorm(itory)",
+          "status": "ready",
+          "src": "assets/vocabulary/2b/u15/from-1a-u2-v-684aa72c6789a2.jpg",
+          "alt": "Illustration of 기숙사 — dorm(itory).",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u2-hard-%EA%B8%B0%EC%88%99%EC%82%AC",
+          "sourceAsset": "assets/vocabulary/1a/u2/v-684aa72c6789a2.jpg"
+        }
+      ]
+    }
+  ]
+}

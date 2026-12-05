@@ -572,3 +572,10 @@ The new announcement retains the user-approved 6A missing-workbook-page-42 notic
   synonyms are accepted without accepting the unrelated meaning of unwrapping.
 - Validation: 190 automated tests pass, including fresh and saved questions,
   plus independent code and language review. 4A illustrations remain in progress.
+
+## 2026-12-06 — partial vocabulary illustration expansion
+
+- Verified the current main branch already registers all 12 books. 1A has 447 reviewed illustration mappings to 417 distinct assets. The in-progress 4A assets are not in GitHub; the planned 4A generation batch remains pending.
+- Enabled optional image packs and safe local JPG paths for both A and B books. Non-string image paths are rejected. All existing textbook JSON, grammar and progress IDs remain unchanged.
+- Reused reviewed 1A assets only when the Korean word and canonical English meaning match exactly: 22 cards in 1B, 4 in 2A and 5 in 2B. Each destination asset references the identical Git blob and each manifest records its source card and asset. No new illustrations were generated; unmatched words remain text-only. No exact 1A matches were found in 4A.
+- Added three targeted loader tests and a repository integration test for exact meaning, unchanged card data and byte-identical assets. Three isolated loader tests passed. Full repository and browser tests were not run because the execution container cannot clone GitHub; the changes are kept on a separate review branch.

@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "book": "1b",
+  "chapters": [
+    {
+      "version": 1,
+      "book": "1b",
+      "unit": 9,
+      "title": "병원",
+      "cards": [
+        {
+          "id": "1b-u9-hard-%EC%9D%B4%ED%83%9C%EC%9B%90",
+          "ko": "이태원",
+          "en": "Itaewon",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u9/from-1a-u6-v-4ecfe35ae73493.jpg",
+          "alt": "Illustration of 이태원 — Itaewon.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u6-hard-%EC%9D%B4%ED%83%9C%EC%9B%90",
+          "sourceAsset": "assets/vocabulary/1a/u6/v-4ecfe35ae73493.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "1b",
+      "unit": 10,
+      "title": "한국 생활",
+      "cards": [
+        {
+          "id": "1b-u10-hard-%EC%9E%98",
+          "ko": "잘",
+          "en": "well",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u10/from-1a-u8-v-24bcbb0ba68c29.jpg",
+          "alt": "Illustration of 잘 — well.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u8-hard-%EC%9E%98",
+          "sourceAsset": "assets/vocabulary/1a/u8/v-24bcbb0ba68c29.jpg"
+        },
+        {
+          "id": "1b-u10-hard-%ED%99%94%EA%B0%80",
+          "ko": "화가",
+          "en": "painter",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u10/from-1a-u1-painter.jpg",
+          "alt": "Illustration of 화가 — painter.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u1-hard-%ED%99%94%EA%B0%80",
+          "sourceAsset": "assets/vocabulary/1a/u1/painter.jpg"
+        },
+        {
+          "id": "1b-u10-hard-%EA%B3%84%EC%86%8D",
+          "ko": "계속",
+          "en": "continuously",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u10/from-1a-u8-v-4ad589adbcc953.jpg",
+          "alt": "Illustration of 계속 — continuously.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u8-hard-%EA%B3%84%EC%86%8D",
+          "sourceAsset": "assets/vocabulary/1a/u8/v-4ad589adbcc953.jpg"
+        },
+        {
+          "id": "1b-u10-hard-%ED%95%9C%EB%B3%B5",
+          "ko": "한복",
+          "en": "hanbok",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u10/from-1a-u7-v-179aa2f5c537f9.jpg",
+          "alt": "Illustration of 한복 — hanbok.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u7-hard-%ED%95%9C%EB%B3%B5",
+          "sourceAsset": "assets/vocabulary/1a/u7/v-179aa2f5c537f9.jpg"
+        },
+        {
+          "id": "1b-u10-hard-%ED%95%AD%EC%83%81",
+          "ko": "항상",
+          "en": "always",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u10/from-1a-u6-v-77c5cfe33c321f.jpg",
+          "alt": "Illustration of 항상 — always.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u6-hard-%ED%95%AD%EC%83%81",
+          "sourceAsset": "assets/vocabulary/1a/u6/v-77c5cfe33c321f.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "1b",
+      "unit": 11,
+      "title": "교통",
+      "cards": [
+        {
+          "id": "1b-u11-hard-%EA%B7%BC%EC%B2%98",
+          "ko": "근처",
+          "en": "nearby",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u11/from-1a-u7-v-3a200aa2330982.jpg",
+          "alt": "Illustration of 근처 — nearby.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u7-hard-%EA%B7%BC%EC%B2%98",
+          "sourceAsset": "assets/vocabulary/1a/u7/v-3a200aa2330982.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "1b",
+      "unit": 13,
+      "title": "옷과 외모",
+      "cards": [
+        {
+          "id": "1b-u13-standard-%ED%95%9C%EB%B3%B5",
+          "ko": "한복",
+          "en": "hanbok",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u13/from-1a-u7-v-179aa2f5c537f9.jpg",
+          "alt": "Illustration of 한복 — hanbok.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u7-hard-%ED%95%9C%EB%B3%B5",
+          "sourceAsset": "assets/vocabulary/1a/u7/v-179aa2f5c537f9.jpg"
+        },
+        {
+          "id": "1b-u13-hard-%EB%82%A8%EC%82%B0",
+          "ko": "남산",
+          "en": "Namsan Mountain",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u13/from-1a-u3-v-1aa517f45e254c.jpg",
+          "alt": "Illustration of 남산 — Namsan Mountain.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u3-hard-%EB%82%A8%EC%82%B0",
+          "sourceAsset": "assets/vocabulary/1a/u3/v-1aa517f45e254c.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "1b",
+      "unit": 14,
+      "title": "초대와 약속",
+      "cards": [
+        {
+          "id": "1b-u14-standard-%EC%B6%95%ED%95%98%ED%95%98%EB%8B%A4",
+          "ko": "축하하다",
+          "en": "to congratulate",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u14/from-1a-u7-v-4caa602c52e505.jpg",
+          "alt": "Illustration of 축하하다 — to congratulate.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u7-hard-%EC%B6%95%ED%95%98%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/1a/u7/v-4caa602c52e505.jpg"
+        },
+        {
+          "id": "1b-u14-standard-%ED%98%BC%EC%9E%90",
+          "ko": "혼자",
+          "en": "alone",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u14/from-1a-u4-v-907c1a84463834.jpg",
+          "alt": "Illustration of 혼자 — alone.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u4-hard-%ED%98%BC%EC%9E%90",
+          "sourceAsset": "assets/vocabulary/1a/u4/v-907c1a84463834.jpg"
+        },
+        {
+          "id": "1b-u14-standard-%EA%B7%BC%EC%B2%98",
+          "ko": "근처",
+          "en": "nearby",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u14/from-1a-u7-v-3a200aa2330982.jpg",
+          "alt": "Illustration of 근처 — nearby.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u7-hard-%EA%B7%BC%EC%B2%98",
+          "sourceAsset": "assets/vocabulary/1a/u7/v-3a200aa2330982.jpg"
+        },
+        {
+          "id": "1b-u14-hard-%EB%B2%88",
+          "ko": "번",
+          "en": "time(s)",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u14/from-1a-u7-v-8ba00da9160f5d.jpg",
+          "alt": "Illustration of 번 — time(s).",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u7-hard-%EB%B2%88",
+          "sourceAsset": "assets/vocabulary/1a/u7/v-8ba00da9160f5d.jpg"
+        },
+        {
+          "id": "1b-u14-hard-%EB%85%B8%EB%9E%98%ED%95%98%EB%8B%A4",
+          "ko": "노래하다",
+          "en": "to sing",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u14/from-1a-u6-v-366d65a5e5549b.jpg",
+          "alt": "Illustration of 노래하다 — to sing.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u6-hard-%EB%85%B8%EB%9E%98%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/1a/u6/v-366d65a5e5549b.jpg"
+        },
+        {
+          "id": "1b-u14-hard-%EA%B1%B0%EC%9A%B8",
+          "ko": "거울",
+          "en": "mirror",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u14/from-1a-u2-v-0f49d9d80c4823.jpg",
+          "alt": "Illustration of 거울 — mirror.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u2-hard-%EA%B1%B0%EC%9A%B8",
+          "sourceAsset": "assets/vocabulary/1a/u2/v-0f49d9d80c4823.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "1b",
+      "unit": 15,
+      "title": "가족",
+      "cards": [
+        {
+          "id": "1b-u15-standard-%EC%A7%91",
+          "ko": "집",
+          "en": "house",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u15/from-1a-u2-v-37e3d22c0a9af6.jpg",
+          "alt": "Illustration of 집 — house.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u2-standard-%EC%A7%91",
+          "sourceAsset": "assets/vocabulary/1a/u2/v-37e3d22c0a9af6.jpg"
+        },
+        {
+          "id": "1b-u15-standard-%EC%9D%B4%EB%A6%84",
+          "ko": "이름",
+          "en": "name",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u15/from-1a-u1-name.jpg",
+          "alt": "Illustration of 이름 — name.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u1-hard-%EC%9D%B4%EB%A6%84",
+          "sourceAsset": "assets/vocabulary/1a/u1/name.jpg"
+        },
+        {
+          "id": "1b-u15-standard-%EB%A8%B9%EB%8B%A4",
+          "ko": "먹다",
+          "en": "to eat",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u15/from-1a-u4-v-fd7176e68d936d.jpg",
+          "alt": "Illustration of 먹다 — to eat.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u4-standard-%EB%A8%B9%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/1a/u4/v-fd7176e68d936d.jpg"
+        },
+        {
+          "id": "1b-u15-standard-%EB%A7%88%EC%8B%9C%EB%8B%A4",
+          "ko": "마시다",
+          "en": "to drink",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u15/from-1a-u4-v-e3a98e20005b42.jpg",
+          "alt": "Illustration of 마시다 — to drink.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u4-hard-%EB%A7%88%EC%8B%9C%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/1a/u4/v-e3a98e20005b42.jpg"
+        },
+        {
+          "id": "1b-u15-standard-%EC%9E%90%EB%8B%A4",
+          "ko": "자다",
+          "en": "to sleep",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u15/from-1a-u4-v-1fc049a1ed5f03.jpg",
+          "alt": "Illustration of 자다 — to sleep.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u4-hard-%EC%9E%90%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/1a/u4/v-1fc049a1ed5f03.jpg"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "1b",
+      "unit": 16,
+      "title": "여행",
+      "cards": [
+        {
+          "id": "1b-u16-hard-%EB%B9%8C%EB%A6%AC%EB%8B%A4",
+          "ko": "빌리다",
+          "en": "to rent",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u16/from-1a-u7-v-9172d3a9ecef30.jpg",
+          "alt": "Illustration of 빌리다 — to rent.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u7-hard-%EB%B9%8C%EB%A6%AC%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/1a/u7/v-9172d3a9ecef30.jpg"
+        },
+        {
+          "id": "1b-u16-hard-%EC%9A%B0%EC%82%B0",
+          "ko": "우산",
+          "en": "umbrella",
+          "status": "ready",
+          "src": "assets/vocabulary/1b/u16/from-1a-u2-v-e6dfdc39008288.jpg",
+          "alt": "Illustration of 우산 — umbrella.",
+          "generator": "reused reviewed 1A image",
+          "sourceCardId": "1a-u2-hard-%EC%9A%B0%EC%82%B0",
+          "sourceAsset": "assets/vocabulary/1a/u2/v-e6dfdc39008288.jpg"
+        }
+      ]
+    }
+  ]
+}
