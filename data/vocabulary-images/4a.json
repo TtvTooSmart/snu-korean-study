@@ -5283,6 +5283,980 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
+      "unit": 7,
+      "title": "숫자로 보는 세상",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u7-standard-%EB%8C%80%EC%83%81",
+          "ko": "대상",
+          "en": "target; subject of a survey",
+          "key": "v-2e46bca8f1eef0",
+          "src": "assets/vocabulary/4a/u7/v-2e46bca8f1eef0.jpg",
+          "alt": "Illustration of 대상 — target; subject of a survey.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%A1%B0%EC%82%AC%ED%95%98%EB%8B%A4",
+          "ko": "조사하다",
+          "en": "to survey",
+          "key": "v-f5ed8750e6616e",
+          "src": "assets/vocabulary/4a/u7/v-f5ed8750e6616e.jpg",
+          "alt": "Illustration of 조사하다 — to survey.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%B0%A8%EC%A7%80%ED%95%98%EB%8B%A4",
+          "ko": "차지하다",
+          "en": "to account for",
+          "key": "v-8a247422c08bee",
+          "src": "assets/vocabulary/4a/u7/v-8a247422c08bee.jpg",
+          "alt": "Illustration of 차지하다 — to account for.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%9D%91%EB%8B%B5%ED%95%98%EB%8B%A4",
+          "ko": "응답하다",
+          "en": "to answer",
+          "key": "v-c48c036b511c98",
+          "src": "assets/vocabulary/4a/u7/v-c48c036b511c98.jpg",
+          "alt": "Illustration of 응답하다 — to answer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%88%9C",
+          "ko": "순",
+          "en": "order",
+          "key": "v-fa20b1e5f69dd3",
+          "src": "assets/vocabulary/4a/u7/v-fa20b1e5f69dd3.jpg",
+          "alt": "Illustration of 순 — order.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EB%82%98%ED%83%80%EB%82%98%EB%8B%A4",
+          "ko": "나타나다",
+          "en": "to appear; to be shown",
+          "key": "v-cb108154a6cb71",
+          "src": "assets/vocabulary/4a/u7/v-cb108154a6cb71.jpg",
+          "alt": "Illustration of 나타나다 — to appear; to be shown.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EA%B3%BC%EB%B0%98%EC%88%98",
+          "ko": "과반수",
+          "en": "majority",
+          "key": "v-d3286704914a11",
+          "src": "assets/vocabulary/4a/u7/v-d3286704914a11.jpg",
+          "alt": "Illustration of 과반수 — majority.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EB%AF%B8%EB%A7%8C",
+          "ko": "미만",
+          "en": "under/below",
+          "key": "v-e2a0e9cd716d19",
+          "src": "assets/vocabulary/4a/u7/v-e2a0e9cd716d19.jpg",
+          "alt": "Illustration of 미만 — under/below.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%9D%B4%EC%83%81",
+          "ko": "이상",
+          "en": "and over",
+          "key": "v-dd64c4f42c3f9f",
+          "src": "assets/vocabulary/4a/u7/v-dd64c4f42c3f9f.jpg",
+          "alt": "Illustration of 이상 — and over.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%9D%B4%ED%95%98",
+          "ko": "이하",
+          "en": "and below",
+          "key": "v-04b4f3c87d4bff",
+          "src": "assets/vocabulary/4a/u7/v-04b4f3c87d4bff.jpg",
+          "alt": "Illustration of 이하 — and below.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%A0%88%EB%B0%98",
+          "ko": "절반",
+          "en": "half",
+          "key": "v-22765e082b52b3",
+          "src": "assets/vocabulary/4a/u7/v-22765e082b52b3.jpg",
+          "alt": "Illustration of 절반 — half.",
+          "status": "ready",
+          "reuseFrom": "4a-u4-hard-%EC%A0%88%EB%B0%98",
+          "sourceAsset": "assets/vocabulary/4a/u4/v-22765e082b52b3.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%82%BC%EB%B6%84%EC%9D%98%20%EC%9D%BC",
+          "ko": "삼분의 일",
+          "en": "one third",
+          "key": "v-097aae246b1d9a",
+          "src": "assets/vocabulary/4a/u7/v-097aae246b1d9a.jpg",
+          "alt": "Illustration of 삼분의 일 — one third.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%97%B0%EB%A0%B9",
+          "ko": "연령",
+          "en": "age",
+          "key": "v-63063701fd725f",
+          "src": "assets/vocabulary/4a/u7/v-63063701fd725f.jpg",
+          "alt": "Illustration of 연령 — age.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%B6%9C%EC%B2%98",
+          "ko": "출처",
+          "en": "source",
+          "key": "v-73acd01e0a4be8",
+          "src": "assets/vocabulary/4a/u7/v-73acd01e0a4be8.jpg",
+          "alt": "Illustration of 출처 — source.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%B0%9D%ED%9E%88%EB%8B%A4",
+          "ko": "밝히다",
+          "en": "to state; to make clear",
+          "key": "v-5de814d8cf50b0",
+          "src": "assets/vocabulary/4a/u7/v-5de814d8cf50b0.jpg",
+          "alt": "Illustration of 밝히다 — to state; to make clear.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%B2%AD%EC%86%8C%EB%85%84",
+          "ko": "청소년",
+          "en": "teenager",
+          "key": "v-d3745beabf8916",
+          "src": "assets/vocabulary/4a/u7/v-d3745beabf8916.jpg",
+          "alt": "Illustration of 청소년 — teenager.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%8F%89%EA%B7%A0",
+          "ko": "평균",
+          "en": "average",
+          "key": "v-bbb9d03db3a162",
+          "src": "assets/vocabulary/4a/u7/v-bbb9d03db3a162-v2.jpg",
+          "alt": "Illustration of 평균 — average.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%95%94",
+          "ko": "암",
+          "en": "cancer",
+          "key": "v-3386f77606f8dd",
+          "src": "assets/vocabulary/4a/u7/v-3386f77606f8dd.jpg",
+          "alt": "Illustration of 암 — cancer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%A0%95%EB%B6%80",
+          "ko": "정부",
+          "en": "government",
+          "key": "v-759ffe9a4b7372",
+          "src": "assets/vocabulary/4a/u7/v-759ffe9a4b7372-v2.jpg",
+          "alt": "Illustration of 정부 — government.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%98%88%EC%A0%95",
+          "ko": "예정",
+          "en": "plan",
+          "key": "v-040bba1fd18e4d",
+          "src": "assets/vocabulary/4a/u7/v-040bba1fd18e4d-v2.jpg",
+          "alt": "Illustration of 예정 — plan.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B8%B8%EA%B1%B0%EB%A6%AC",
+          "ko": "길거리",
+          "en": "street",
+          "key": "v-e831ca7e7d4d00",
+          "src": "assets/vocabulary/4a/u7/v-e831ca7e7d4d00.jpg",
+          "alt": "Illustration of 길거리 — street.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%84%A0%ED%98%B8%ED%95%98%EB%8B%A4",
+          "ko": "선호하다",
+          "en": "to prefer",
+          "key": "v-b26b40519f77d3",
+          "src": "assets/vocabulary/4a/u7/v-b26b40519f77d3.jpg",
+          "alt": "Illustration of 선호하다 — to prefer.",
+          "status": "ready",
+          "reuseFrom": "4a-u1-hard-%EC%84%A0%ED%98%B8%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u1/v-b26b40519f77d3.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B2%A8%EC%9A%B8%EC%B2%A0",
+          "ko": "겨울철",
+          "en": "wintertime",
+          "key": "v-461adaf07cb5c5",
+          "src": "assets/vocabulary/4a/u7/v-461adaf07cb5c5.jpg",
+          "alt": "Illustration of 겨울철 — wintertime.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%8B%9C%EC%B2%AD",
+          "ko": "시청",
+          "en": "watching",
+          "key": "v-4bf31c897819a4",
+          "src": "assets/vocabulary/4a/u7/v-4bf31c897819a4.jpg",
+          "alt": "Illustration of 시청 — watching.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%99%9C%EC%9A%A9%ED%95%98%EB%8B%A4",
+          "ko": "활용하다",
+          "en": "to utilize",
+          "key": "v-fa2d902bb1ce23",
+          "src": "assets/vocabulary/4a/u7/v-fa2d902bb1ce23.jpg",
+          "alt": "Illustration of 활용하다 — to utilize.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%86%8C%EB%B9%84",
+          "ko": "소비",
+          "en": "consumption",
+          "key": "v-887f51f7849f02",
+          "src": "assets/vocabulary/4a/u7/v-887f51f7849f02.jpg",
+          "alt": "Illustration of 소비 — consumption.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%9D%98%EB%A5%98",
+          "ko": "의류",
+          "en": "clothing",
+          "key": "v-18932e1c0faf24",
+          "src": "assets/vocabulary/4a/u7/v-18932e1c0faf24.jpg",
+          "alt": "Illustration of 의류 — clothing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B2%BD%ED%96%A5",
+          "ko": "경향",
+          "en": "tendency",
+          "key": "v-389f75bf0bedc6",
+          "src": "assets/vocabulary/4a/u7/v-389f75bf0bedc6.jpg",
+          "alt": "Illustration of 경향 — tendency.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%97%B0%EC%86%8D",
+          "ko": "연속",
+          "en": "consecutive",
+          "key": "v-ca8d9d10dc9f34",
+          "src": "assets/vocabulary/4a/u7/v-ca8d9d10dc9f34.jpg",
+          "alt": "Illustration of 연속 — consecutive.",
+          "status": "ready",
+          "reuseFrom": "4a-u3-hard-%EC%97%B0%EC%86%8D",
+          "sourceAsset": "assets/vocabulary/4a/u3/v-ca8d9d10dc9f34.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%97%B0%EA%B5%AC%EC%86%8C",
+          "ko": "연구소",
+          "en": "research institute",
+          "key": "v-0bbee27273b5db",
+          "src": "assets/vocabulary/4a/u7/v-0bbee27273b5db-v2.jpg",
+          "alt": "Illustration of 연구소 — research institute.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B0%81%EA%B0%81",
+          "ko": "각각",
+          "en": "each",
+          "key": "v-b670ba020635d7",
+          "src": "assets/vocabulary/4a/u7/v-b670ba020635d7.jpg",
+          "alt": "Illustration of 각각 — each.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%A7%8C%EC%A1%B1%EA%B0%90",
+          "ko": "만족감",
+          "en": "satisfaction",
+          "key": "v-a3a4e8ba1e8c6f",
+          "src": "assets/vocabulary/4a/u7/v-a3a4e8ba1e8c6f.jpg",
+          "alt": "Illustration of 만족감 — satisfaction.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%B6%84%EC%84%9D%ED%95%98%EB%8B%A4",
+          "ko": "분석하다",
+          "en": "to analyze",
+          "key": "v-a75f92538d2ad9",
+          "src": "assets/vocabulary/4a/u7/v-a75f92538d2ad9.jpg",
+          "alt": "Illustration of 분석하다 — to analyze.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%86%B5%EA%B3%84%EC%B2%AD",
+          "ko": "통계청",
+          "en": "Statistics Korea",
+          "key": "v-d8c9b0ae9c5168",
+          "src": "assets/vocabulary/4a/u7/v-d8c9b0ae9c5168.jpg",
+          "alt": "Illustration of 통계청 — Statistics Korea.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%83%81%EB%B0%98%EA%B8%B0",
+          "ko": "상반기",
+          "en": "first half of the year",
+          "key": "v-39597f0bf7677a",
+          "src": "assets/vocabulary/4a/u7/v-39597f0bf7677a.jpg",
+          "alt": "Illustration of 상반기 — first half of the year.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%81%BC%EB%8B%88",
+          "ko": "끼니",
+          "en": "meal",
+          "key": "v-bd0ffcb2b71772",
+          "src": "assets/vocabulary/4a/u7/v-bd0ffcb2b71772.jpg",
+          "alt": "Illustration of 끼니 — meal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EB%8A%98%EC%96%B4%EB%82%98%EB%8B%A4",
+          "ko": "늘어나다",
+          "en": "to grow",
+          "key": "v-d346c80deb518f",
+          "src": "assets/vocabulary/4a/u7/v-d346c80deb518f.jpg",
+          "alt": "Illustration of 늘어나다 — to grow.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%A6%9D%EA%B0%80%ED%95%98%EB%8B%A4",
+          "ko": "증가하다",
+          "en": "to increase",
+          "key": "v-6d8e7be1008a6a",
+          "src": "assets/vocabulary/4a/u7/v-6d8e7be1008a6a.jpg",
+          "alt": "Illustration of 증가하다 — to increase.",
+          "status": "ready",
+          "reuseFrom": "4a-u3-hard-%EC%A6%9D%EA%B0%80%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u3/v-6d8e7be1008a6a.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%98%A4%EB%A5%B4%EB%8B%A4",
+          "ko": "오르다",
+          "en": "to go up",
+          "key": "v-291c29a707a0d8",
+          "src": "assets/vocabulary/4a/u7/v-291c29a707a0d8.jpg",
+          "alt": "Illustration of 오르다 — to go up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%9D%B8%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "인상하다",
+          "en": "to raise",
+          "key": "v-6fbb4004f40772",
+          "src": "assets/vocabulary/4a/u7/v-6fbb4004f40772.jpg",
+          "alt": "Illustration of 인상하다 — to raise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EB%8A%98%EB%A6%AC%EB%8B%A4",
+          "ko": "늘리다",
+          "en": "to expand",
+          "key": "v-6348217a7865f0",
+          "src": "assets/vocabulary/4a/u7/v-6348217a7865f0.jpg",
+          "alt": "Illustration of 늘리다 — to expand.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%A4%84%EC%96%B4%EB%93%A4%EB%8B%A4",
+          "ko": "줄어들다",
+          "en": "to shrink",
+          "key": "v-0f5a727e7487fc",
+          "src": "assets/vocabulary/4a/u7/v-0f5a727e7487fc.jpg",
+          "alt": "Illustration of 줄어들다 — to shrink.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EA%B0%90%EC%86%8C%ED%95%98%EB%8B%A4",
+          "ko": "감소하다",
+          "en": "to decrease",
+          "key": "v-35a957916d6bd8",
+          "src": "assets/vocabulary/4a/u7/v-35a957916d6bd8.jpg",
+          "alt": "Illustration of 감소하다 — to decrease.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EB%82%B4%EB%A6%AC%EB%8B%A4",
+          "ko": "내리다",
+          "en": "to bring down",
+          "key": "v-f63980b78e2996",
+          "src": "assets/vocabulary/4a/u7/v-f63980b78e2996.jpg",
+          "alt": "Illustration of 내리다 — to bring down.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%9D%B8%ED%95%98%ED%95%98%EB%8B%A4",
+          "ko": "인하하다",
+          "en": "to lower",
+          "key": "v-3e2aa0f39e6510",
+          "src": "assets/vocabulary/4a/u7/v-3e2aa0f39e6510.jpg",
+          "alt": "Illustration of 인하하다 — to lower.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%A4%84%EC%9D%B4%EB%8B%A4",
+          "ko": "줄이다",
+          "en": "to reduce",
+          "key": "v-275301c848bbab",
+          "src": "assets/vocabulary/4a/u7/v-275301c848bbab.jpg",
+          "alt": "Illustration of 줄이다 — to reduce.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EA%B2%BD%EC%9F%81%EB%A5%A0",
+          "ko": "경쟁률",
+          "en": "number of applicants per place",
+          "key": "v-52aa3955468064",
+          "src": "assets/vocabulary/4a/u7/v-52aa3955468064.jpg",
+          "alt": "Illustration of 경쟁률 — number of applicants per place.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EB%B9%84%EC%9C%A8",
+          "ko": "비율",
+          "en": "ratio",
+          "key": "v-b6412aa73c36e7",
+          "src": "assets/vocabulary/4a/u7/v-b6412aa73c36e7.jpg",
+          "alt": "Illustration of 비율 — ratio.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%EC%B7%A8%EC%97%85%EB%A5%A0",
+          "ko": "취업률",
+          "en": "employment rate",
+          "key": "v-475e7a92adb8e6",
+          "src": "assets/vocabulary/4a/u7/v-475e7a92adb8e6.jpg",
+          "alt": "Illustration of 취업률 — employment rate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%ED%99%95%EB%A5%A0",
+          "ko": "확률",
+          "en": "probability",
+          "key": "v-b02b0aaf8466f6",
+          "src": "assets/vocabulary/4a/u7/v-b02b0aaf8466f6.jpg",
+          "alt": "Illustration of 확률 — probability.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-standard-%ED%99%98%EC%9C%A8",
+          "ko": "환율",
+          "en": "exchange rate",
+          "key": "v-1d944b21f4718e",
+          "src": "assets/vocabulary/4a/u7/v-1d944b21f4718e.jpg",
+          "alt": "Illustration of 환율 — exchange rate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-1%EC%9D%B8%EB%8B%B9",
+          "ko": "1인당",
+          "en": "per person",
+          "key": "v-f73390cb11139d",
+          "src": "assets/vocabulary/4a/u7/v-f73390cb11139d.jpg",
+          "alt": "Illustration of 1인당 — per person.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B5%AC%EB%A7%A4%EB%9F%89",
+          "ko": "구매량",
+          "en": "purchase quantity",
+          "key": "v-c537548cd890e5",
+          "src": "assets/vocabulary/4a/u7/v-c537548cd890e5.jpg",
+          "alt": "Illustration of 구매량 — purchase quantity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%AC%B8%ED%95%AD",
+          "ko": "문항",
+          "en": "question",
+          "key": "v-f48352fbff089b",
+          "src": "assets/vocabulary/4a/u7/v-f48352fbff089b.jpg",
+          "alt": "Illustration of 문항 — question.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B3%BC%EC%A0%95",
+          "ko": "과정",
+          "en": "process",
+          "key": "v-370d4d1c67d059",
+          "src": "assets/vocabulary/4a/u7/v-370d4d1c67d059.jpg",
+          "alt": "Illustration of 과정 — process.",
+          "status": "ready",
+          "reuseFrom": "4a-u3-hard-%EA%B3%BC%EC%A0%95",
+          "sourceAsset": "assets/vocabulary/4a/u3/v-370d4d1c67d059.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%B0%B8%EA%B3%A0%ED%95%98%EB%8B%A4",
+          "ko": "참고하다",
+          "en": "to refer",
+          "key": "v-4e430820a41623",
+          "src": "assets/vocabulary/4a/u7/v-4e430820a41623.jpg",
+          "alt": "Illustration of 참고하다 — to refer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%AA%85%ED%99%95%ED%95%98%EB%8B%A4",
+          "ko": "명확하다",
+          "en": "to be clear",
+          "key": "v-c39e3f2eb07545",
+          "src": "assets/vocabulary/4a/u7/v-c39e3f2eb07545.jpg",
+          "alt": "Illustration of 명확하다 — to be clear.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%8B%B5%ED%95%AD",
+          "ko": "답항",
+          "en": "response option",
+          "key": "v-f74cbf34135a9e",
+          "src": "assets/vocabulary/4a/u7/v-f74cbf34135a9e.jpg",
+          "alt": "Illustration of 답항 — response option.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B5%AC%EC%84%B1%ED%95%98%EB%8B%A4",
+          "ko": "구성하다",
+          "en": "to compose",
+          "key": "v-12a3cd3abea471",
+          "src": "assets/vocabulary/4a/u7/v-12a3cd3abea471-v2.jpg",
+          "alt": "Illustration of 구성하다 — to compose.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%9D%91%EB%8B%B5%EC%9E%90",
+          "ko": "응답자",
+          "en": "respondent",
+          "key": "v-cfbafb29118698",
+          "src": "assets/vocabulary/4a/u7/v-cfbafb29118698.jpg",
+          "alt": "Illustration of 응답자 — respondent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%A3%BC%EA%B4%80%EC%8B%9D",
+          "ko": "주관식",
+          "en": "open-ended question",
+          "key": "v-fd06262e476069",
+          "src": "assets/vocabulary/4a/u7/v-fd06262e476069.jpg",
+          "alt": "Illustration of 주관식 — open-ended question.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%97%B0%EA%B0%84",
+          "ko": "연간",
+          "en": "yearly",
+          "key": "v-c5d0fac53cfc2a",
+          "src": "assets/vocabulary/4a/u7/v-c5d0fac53cfc2a.jpg",
+          "alt": "Illustration of 연간 — yearly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%A0%90%EC%B0%A8",
+          "ko": "점차",
+          "en": "gradually",
+          "key": "v-c0b632ca456848",
+          "src": "assets/vocabulary/4a/u7/v-c0b632ca456848.jpg",
+          "alt": "Illustration of 점차 — gradually.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%86%8C%EB%B9%84%EB%9F%89",
+          "ko": "소비량",
+          "en": "consumption amount",
+          "key": "v-026e684102c1f6",
+          "src": "assets/vocabulary/4a/u7/v-026e684102c1f6.jpg",
+          "alt": "Illustration of 소비량 — consumption amount.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B0%80%EA%B3%B5%EC%9A%A9",
+          "ko": "가공용",
+          "en": "processing purpose",
+          "key": "v-99b55a7234e7a8",
+          "src": "assets/vocabulary/4a/u7/v-99b55a7234e7a8.jpg",
+          "alt": "Illustration of 가공용 — processing purpose.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%B6%94%EC%84%B8",
+          "ko": "추세",
+          "en": "trend",
+          "key": "v-2a5e4b7192e5ab",
+          "src": "assets/vocabulary/4a/u7/v-2a5e4b7192e5ab.jpg",
+          "alt": "Illustration of 추세 — trend.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%A0%91%ED%95%98%EB%8B%A4",
+          "ko": "접하다",
+          "en": "to encounter",
+          "key": "v-e4d8b45a7bac0d",
+          "src": "assets/vocabulary/4a/u7/v-e4d8b45a7bac0d.jpg",
+          "alt": "Illustration of 접하다 — to encounter.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%8B%A4%EC%86%8C",
+          "ko": "다소",
+          "en": "somewhat",
+          "key": "v-17c18e5607383b",
+          "src": "assets/vocabulary/4a/u7/v-17c18e5607383b.jpg",
+          "alt": "Illustration of 다소 — somewhat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%9D%B4%EC%B2%98%EB%9F%BC",
+          "ko": "이처럼",
+          "en": "in this way",
+          "key": "v-6b79700f4aaaf7",
+          "src": "assets/vocabulary/4a/u7/v-6b79700f4aaaf7.jpg",
+          "alt": "Illustration of 이처럼 — in this way.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%AF%BC%EA%B0%90%ED%95%B4%EC%A7%80%EB%8B%A4",
+          "ko": "민감해지다",
+          "en": "to become sensitive",
+          "key": "v-68fd161c8a55b5",
+          "src": "assets/vocabulary/4a/u7/v-68fd161c8a55b5.jpg",
+          "alt": "Illustration of 민감해지다 — to become sensitive.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%9E%A0%EC%9E%90%EB%A6%AC",
+          "ko": "잠자리",
+          "en": "dragonfly",
+          "key": "v-dd81ce5984d4b6",
+          "src": "assets/vocabulary/4a/u7/v-dd81ce5984d4b6.jpg",
+          "alt": "Illustration of 잠자리 — dragonfly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B3%A4%EC%B6%A9",
+          "ko": "곤충",
+          "en": "insect",
+          "key": "v-70659ee564e3eb",
+          "src": "assets/vocabulary/4a/u7/v-70659ee564e3eb.jpg",
+          "alt": "Illustration of 곤충 — insect.",
+          "status": "ready",
+          "reuseFrom": "4a-u2-hard-%EA%B3%A4%EC%B6%A9",
+          "sourceAsset": "assets/vocabulary/4a/u2/v-70659ee564e3eb.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%83%89%EB%8F%99",
+          "ko": "냉동",
+          "en": "frozen",
+          "key": "v-2052ff0fccc3e9",
+          "src": "assets/vocabulary/4a/u7/v-2052ff0fccc3e9.jpg",
+          "alt": "Illustration of 냉동 — frozen.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%83%9D%EA%B3%A0%EA%B8%B0",
+          "ko": "생고기",
+          "en": "fresh, unfrozen meat",
+          "key": "v-2825bf751369a4",
+          "src": "assets/vocabulary/4a/u7/v-2825bf751369a4.jpg",
+          "alt": "Illustration of 생고기 — fresh, unfrozen meat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%90%98%EB%8F%84%EB%A1%9D",
+          "ko": "되도록",
+          "en": "if possible",
+          "key": "v-454d88c0ceb694",
+          "src": "assets/vocabulary/4a/u7/v-454d88c0ceb694.jpg",
+          "alt": "Illustration of 되도록 — if possible.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%95%84%EB%AC%B4%EB%9E%98%EB%8F%84",
+          "ko": "아무래도",
+          "en": "it seems/most likely",
+          "key": "v-966e73bd3d380c",
+          "src": "assets/vocabulary/4a/u7/v-966e73bd3d380c.jpg",
+          "alt": "Illustration of 아무래도 — it seems/most likely.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%9A%8C%EA%B3%84%EC%82%AC",
+          "ko": "회계사",
+          "en": "accountant",
+          "key": "v-f97f1457f68aa8",
+          "src": "assets/vocabulary/4a/u7/v-f97f1457f68aa8.jpg",
+          "alt": "Illustration of 회계사 — accountant.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%B2%AD%EC%B2%A9%EC%9E%A5",
+          "ko": "청첩장",
+          "en": "wedding invitation",
+          "key": "v-24020dc7eeaf0c",
+          "src": "assets/vocabulary/4a/u7/v-24020dc7eeaf0c.jpg",
+          "alt": "Illustration of 청첩장 — wedding invitation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%94%BC%EB%A1%9C%20%ED%9A%8C%EB%B3%B5",
+          "ko": "피로 회복",
+          "en": "fatigue recovery",
+          "key": "v-1c8af0799b87d2",
+          "src": "assets/vocabulary/4a/u7/v-1c8af0799b87d2.jpg",
+          "alt": "Illustration of 피로 회복 — fatigue recovery.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%97%AC%EA%B0%80%20%EC%8B%9C%EA%B0%84",
+          "ko": "여가 시간",
+          "en": "spare time",
+          "key": "v-f2268842597517",
+          "src": "assets/vocabulary/4a/u7/v-f2268842597517-v2.jpg",
+          "alt": "Illustration of 여가 시간 — spare time.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%B9%BC%EC%8A%98",
+          "ko": "칼슘",
+          "en": "calcium",
+          "key": "v-58eca0e4d1ebf9",
+          "src": "assets/vocabulary/4a/u7/v-58eca0e4d1ebf9.jpg",
+          "alt": "Illustration of 칼슘 — calcium.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%8A%BC%ED%8A%BC%ED%95%98%EB%8B%A4",
+          "ko": "튼튼하다",
+          "en": "to be strong",
+          "key": "v-1cc95a7906f2cf",
+          "src": "assets/vocabulary/4a/u7/v-1cc95a7906f2cf.jpg",
+          "alt": "Illustration of 튼튼하다 — to be strong.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%97%88%EB%A6%AC%EB%91%98%EB%A0%88",
+          "ko": "허리둘레",
+          "en": "waist size",
+          "key": "v-d8109f9b17dc13",
+          "src": "assets/vocabulary/4a/u7/v-d8109f9b17dc13.jpg",
+          "alt": "Illustration of 허리둘레 — waist size.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%B3%B5%EB%B6%80%20%EB%B9%84%EB%A7%8C",
+          "ko": "복부 비만",
+          "en": "abdominal obesity",
+          "key": "v-53e64ff87b4e91",
+          "src": "assets/vocabulary/4a/u7/v-53e64ff87b4e91.jpg",
+          "alt": "Illustration of 복부 비만 — abdominal obesity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%9C%A0%EC%82%B0%EC%86%8C",
+          "ko": "유산소",
+          "en": "cardio",
+          "key": "v-2ecf33022c382a",
+          "src": "assets/vocabulary/4a/u7/v-2ecf33022c382a.jpg",
+          "alt": "Illustration of 유산소 — cardio.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%95%B4%EC%97%B4%EC%A0%9C",
+          "ko": "해열제",
+          "en": "antipyretic (drug)",
+          "key": "v-81b75dccd0a962",
+          "src": "assets/vocabulary/4a/u7/v-81b75dccd0a962.jpg",
+          "alt": "Illustration of 해열제 — antipyretic (drug).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%BE%B8%EB%AF%B8%EB%8B%A4",
+          "ko": "꾸미다",
+          "en": "to decorate",
+          "key": "v-9edb1933ad33f6",
+          "src": "assets/vocabulary/4a/u7/v-9edb1933ad33f6.jpg",
+          "alt": "Illustration of 꾸미다 — to decorate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EA%B2%BD%EC%9F%81%EC%9D%B4%20%EC%B9%98%EC%97%B4%ED%95%98%EB%8B%A4",
+          "ko": "경쟁이 치열하다",
+          "en": "competition is fierce",
+          "key": "v-038f1db16d408b",
+          "src": "assets/vocabulary/4a/u7/v-038f1db16d408b.jpg",
+          "alt": "Illustration of 경쟁이 치열하다 — competition is fierce.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%9A%B0%EC%A3%BC",
+          "ko": "우주",
+          "en": "space",
+          "key": "v-0e3674bd68e4e6",
+          "src": "assets/vocabulary/4a/u7/v-0e3674bd68e4e6.jpg",
+          "alt": "Illustration of 우주 — space.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%83%9D%EB%AA%85%EC%B2%B4",
+          "ko": "생명체",
+          "en": "organism",
+          "key": "v-fd0d7fc527d887",
+          "src": "assets/vocabulary/4a/u7/v-fd0d7fc527d887.jpg",
+          "alt": "Illustration of 생명체 — organism.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%88%AC%ED%91%9C",
+          "ko": "투표",
+          "en": "vote",
+          "key": "v-2074e038cc0f55",
+          "src": "assets/vocabulary/4a/u7/v-2074e038cc0f55.jpg",
+          "alt": "Illustration of 투표 — vote.",
+          "status": "ready",
+          "reuseFrom": "4a-u6-hard-%ED%88%AC%ED%91%9C",
+          "sourceAsset": "assets/vocabulary/4a/u6/v-2074e038cc0f55.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%ED%98%84%EC%83%81",
+          "ko": "현상",
+          "en": "phenomena",
+          "key": "v-e7e2385a55bbb1",
+          "src": "assets/vocabulary/4a/u7/v-e7e2385a55bbb1.jpg",
+          "alt": "Illustration of 현상 — phenomena.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EB%8C%80%EC%A4%91",
+          "ko": "대중",
+          "en": "public",
+          "key": "v-3093be59c88cd3",
+          "src": "assets/vocabulary/4a/u7/v-3093be59c88cd3.jpg",
+          "alt": "Illustration of 대중 — public.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%88%98%EC%A7%91%ED%95%98%EB%8B%A4",
+          "ko": "수집하다",
+          "en": "to collect",
+          "key": "v-fa41e07e483fc2",
+          "src": "assets/vocabulary/4a/u7/v-fa41e07e483fc2.jpg",
+          "alt": "Illustration of 수집하다 — to collect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u7-hard-%EC%82%AC%EA%B3%A0%EB%A0%A5",
+          "ko": "사고력",
+          "en": "thinking skills",
+          "key": "v-ea44847b39002b",
+          "src": "assets/vocabulary/4a/u7/v-ea44847b39002b.jpg",
+          "alt": "Illustration of 사고력 — thinking skills.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
