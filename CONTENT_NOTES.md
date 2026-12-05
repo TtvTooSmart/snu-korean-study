@@ -599,3 +599,8 @@ Added 103 reviewed card illustrations from the interrupted local image work. Exa
 ### 4A chapter 5 illustrations — 2026-12-06
 
 Added 76 reviewed card illustrations from the interrupted local image work. Exact Korean/English senses and original card IDs are preserved. Images contain no written labels; the existing centered image layout is used. Prompts and review records are stored alongside the image pack. Other 4A chapters remain in progress.
+
+
+### 4A chapter 4 illustrations — 2026-12-06
+
+Added 74 reviewed card illustrations from the interrupted local image work. Exact Korean/English senses and original card IDs are preserved. Images contain no written labels; the existing centered image layout is used. Prompts and review records are stored alongside the image pack. Other 4A chapters remain in progress.

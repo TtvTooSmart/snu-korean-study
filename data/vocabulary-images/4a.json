@@ -2765,6 +2765,756 @@
     {
       "version": 1,
       "book": "4a",
+      "unit": 4,
+      "title": "기후와 문화",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u4-standard-%EC%8C%80%EC%8C%80%ED%95%98%EB%8B%A4",
+          "ko": "쌀쌀하다",
+          "en": "to be chilly",
+          "key": "v-9c55a08e3d5321",
+          "src": "assets/vocabulary/4a/u4/v-9c55a08e3d5321.jpg",
+          "alt": "Illustration of 쌀쌀하다 — to be chilly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%ED%8F%AC%EA%B7%BC%ED%95%98%EB%8B%A4",
+          "ko": "포근하다",
+          "en": "to be warm",
+          "key": "v-c5f8af209afe0d",
+          "src": "assets/vocabulary/4a/u4/v-c5f8af209afe0d.jpg",
+          "alt": "Illustration of 포근하다 — to be warm.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EB%82%A0%EC%94%A8%EA%B0%80%20%EB%B3%80%EB%8D%95%EC%8A%A4%EB%9F%BD%EB%8B%A4",
+          "ko": "날씨가 변덕스럽다",
+          "en": "weather is unpredictable",
+          "key": "v-82ceadd761f2b9",
+          "src": "assets/vocabulary/4a/u4/v-82ceadd761f2b9.jpg",
+          "alt": "Illustration of 날씨가 변덕스럽다 — weather is unpredictable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EB%B9%84%EB%B0%94%EB%9E%8C%EC%9D%B4%20%EB%B6%88%EB%8B%A4",
+          "ko": "비바람이 불다",
+          "en": "rain and wind are blowing",
+          "key": "v-232df9a1e2c33c",
+          "src": "assets/vocabulary/4a/u4/v-232df9a1e2c33c.jpg",
+          "alt": "Illustration of 비바람이 불다 — rain and wind are blowing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%9D%BC%EA%B5%90%EC%B0%A8%EA%B0%80%20%ED%81%AC%EB%8B%A4",
+          "ko": "일교차가 크다",
+          "en": "to have a large daily temperature range",
+          "key": "v-aaef6542ca96bb",
+          "src": "assets/vocabulary/4a/u4/v-aaef6542ca96bb.jpg",
+          "alt": "Illustration of 일교차가 크다 — to have a large daily temperature range.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%ED%96%87%EB%B3%95%EC%9D%B4%20%EB%9C%A8%EA%B2%81%EB%8B%A4",
+          "ko": "햇볕이 뜨겁다",
+          "en": "sunshine is hot",
+          "key": "v-cfcc572117da8a",
+          "src": "assets/vocabulary/4a/u4/v-cfcc572117da8a.jpg",
+          "alt": "Illustration of 햇볕이 뜨겁다 — sunshine is hot.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%ED%8F%AD%EC%84%A4%EC%9D%B4%20%EC%8F%9F%EC%95%84%EC%A7%80%EB%8B%A4",
+          "ko": "폭설이 쏟아지다",
+          "en": "snowing heavily",
+          "key": "v-050b11e4b822ce",
+          "src": "assets/vocabulary/4a/u4/v-050b11e4b822ce.jpg",
+          "alt": "Illustration of 폭설이 쏟아지다 — snowing heavily.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%ED%8F%AD%EC%9A%B0%EA%B0%80%20%EB%82%B4%EB%A6%AC%EB%8B%A4",
+          "ko": "폭우가 내리다",
+          "en": "raining heavily",
+          "key": "v-fa26e477575ecc",
+          "src": "assets/vocabulary/4a/u4/v-fa26e477575ecc.jpg",
+          "alt": "Illustration of 폭우가 내리다 — raining heavily.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%ED%8F%AD%EC%97%BC%EC%9D%B4%20%EA%B3%84%EC%86%8D%EB%90%98%EB%8B%A4",
+          "ko": "폭염이 계속되다",
+          "en": "heatwave continues",
+          "key": "v-2dcb31610f2c8d",
+          "src": "assets/vocabulary/4a/u4/v-2dcb31610f2c8d.jpg",
+          "alt": "Illustration of 폭염이 계속되다 — heatwave continues.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%ED%8F%AD%ED%92%8D%EC%9D%B4%20%EB%B6%88%EB%8B%A4",
+          "ko": "폭풍이 불다",
+          "en": "storm blows",
+          "key": "v-cc91786d523fd3",
+          "src": "assets/vocabulary/4a/u4/v-cc91786d523fd3.jpg",
+          "alt": "Illustration of 폭풍이 불다 — storm blows.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%ED%8F%AD%ED%92%8D%EC%9A%B0%EA%B0%80%20%EC%B9%98%EB%8B%A4",
+          "ko": "폭풍우가 치다",
+          "en": "rainstorm is hitting",
+          "key": "v-79a8266c07e279",
+          "src": "assets/vocabulary/4a/u4/v-79a8266c07e279.jpg",
+          "alt": "Illustration of 폭풍우가 치다 — rainstorm is hitting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%84%A0%EA%B8%80%EB%9D%BC%EC%8A%A4",
+          "ko": "선글라스",
+          "en": "sunglasses",
+          "key": "v-064962b3453d30",
+          "src": "assets/vocabulary/4a/u4/v-064962b3453d30.jpg",
+          "alt": "Illustration of 선글라스 — sunglasses.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B3%84%EB%8B%A8",
+          "ko": "계단",
+          "en": "stairs",
+          "key": "v-36bc7e0b56d85b",
+          "src": "assets/vocabulary/4a/u4/v-36bc7e0b56d85b.jpg",
+          "alt": "Illustration of 계단 — stairs.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%B6%84%EC%8B%A4%EB%AC%BC%20%EC%84%BC%ED%84%B0",
+          "ko": "분실물 센터",
+          "en": "Lost and Found Center",
+          "key": "v-319d44e6c491c3",
+          "src": "assets/vocabulary/4a/u4/v-319d44e6c491c3.jpg",
+          "alt": "Illustration of 분실물 센터 — Lost and Found Center.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B3%A4%EB%9E%80%ED%95%98%EB%8B%A4",
+          "ko": "곤란하다",
+          "en": "to be difficult",
+          "key": "v-abf6ecdf8e17c5",
+          "src": "assets/vocabulary/4a/u4/v-abf6ecdf8e17c5.jpg",
+          "alt": "Illustration of 곤란하다 — to be difficult.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%ED%8F%89%EB%85%84",
+          "ko": "평년",
+          "en": "the long-term average for the time of year",
+          "key": "v-d8d6b44014e5e7",
+          "src": "assets/vocabulary/4a/u4/v-d8d6b44014e5e7.jpg",
+          "alt": "Illustration of 평년 — the long-term average for the time of year.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%9D%BC%EA%B5%90%EC%B0%A8%EA%B0%80%20%EB%B2%8C%EC%96%B4%EC%A7%80%EB%8B%A4",
+          "ko": "일교차가 벌어지다",
+          "en": "the daily temperature range widens",
+          "key": "v-c32f1dab39da19",
+          "src": "assets/vocabulary/4a/u4/v-c32f1dab39da19.jpg",
+          "alt": "Illustration of 일교차가 벌어지다 — the daily temperature range widens.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%8C%80%EB%B9%84%ED%95%98%EB%8B%A4",
+          "ko": "대비하다",
+          "en": "to prepare",
+          "key": "v-aa97a70fd918c7",
+          "src": "assets/vocabulary/4a/u4/v-aa97a70fd918c7.jpg",
+          "alt": "Illustration of 대비하다 — to prepare.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%8C%80%EC%B2%B4%EB%A1%9C",
+          "ko": "대체로",
+          "en": "mostly",
+          "key": "v-f8195edcd11658",
+          "src": "assets/vocabulary/4a/u4/v-f8195edcd11658.jpg",
+          "alt": "Illustration of 대체로 — mostly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B8%B0%ED%9B%84",
+          "ko": "기후",
+          "en": "climate",
+          "key": "v-009d43dfbc9453",
+          "src": "assets/vocabulary/4a/u4/v-009d43dfbc9453.jpg",
+          "alt": "Illustration of 기후 — climate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%ED%98%84%EC%83%81",
+          "ko": "현상",
+          "en": "phenomenon",
+          "key": "v-d213216607c676",
+          "src": "assets/vocabulary/4a/u4/v-d213216607c676.jpg",
+          "alt": "Illustration of 현상 — phenomenon.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%9E%A0%EA%B8%B0%EB%8B%A4",
+          "ko": "잠기다",
+          "en": "to be submerged",
+          "key": "v-1a6e80d135c385",
+          "src": "assets/vocabulary/4a/u4/v-1a6e80d135c385.jpg",
+          "alt": "Illustration of 잠기다 — to be submerged.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%B2%8C%EC%96%B4%EC%A7%80%EB%8B%A4",
+          "ko": "벌어지다",
+          "en": "to happen",
+          "key": "v-8a4d502bdea0fd",
+          "src": "assets/vocabulary/4a/u4/v-8a4d502bdea0fd.jpg",
+          "alt": "Illustration of 벌어지다 — to happen.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%98%88%EC%B8%A1%ED%95%98%EB%8B%A4",
+          "ko": "예측하다",
+          "en": "to predict",
+          "key": "v-b18001d41f5e50",
+          "src": "assets/vocabulary/4a/u4/v-b18001d41f5e50.jpg",
+          "alt": "Illustration of 예측하다 — to predict.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B0%91%EC%9E%91%EC%8A%A4%EB%9F%BD%EB%8B%A4",
+          "ko": "갑작스럽다",
+          "en": "to be unexpected",
+          "key": "v-9051598d911f00",
+          "src": "assets/vocabulary/4a/u4/v-9051598d911f00.jpg",
+          "alt": "Illustration of 갑작스럽다 — to be unexpected.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%9D%BC%EB%B6%80",
+          "ko": "일부",
+          "en": "some",
+          "key": "v-79b8ee0f03dfe4",
+          "src": "assets/vocabulary/4a/u4/v-79b8ee0f03dfe4.jpg",
+          "alt": "Illustration of 일부 — some.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B7%B9%EB%8B%A8%EC%A0%81%EC%9D%B4%EB%8B%A4",
+          "ko": "극단적이다",
+          "en": "to be extreme",
+          "key": "v-13dd99a218b5e5",
+          "src": "assets/vocabulary/4a/u4/v-13dd99a218b5e5.jpg",
+          "alt": "Illustration of 극단적이다 — to be extreme.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%A0%84%EB%AC%B8%EA%B0%80",
+          "ko": "전문가",
+          "en": "expert",
+          "key": "v-6fb776aad27e5e",
+          "src": "assets/vocabulary/4a/u4/v-6fb776aad27e5e.jpg",
+          "alt": "Illustration of 전문가 — expert.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%A0%88%EB%B0%98",
+          "ko": "절반",
+          "en": "half",
+          "key": "v-22765e082b52b3",
+          "src": "assets/vocabulary/4a/u4/v-22765e082b52b3.jpg",
+          "alt": "Illustration of 절반 — half.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B0%80%EB%AD%84",
+          "ko": "가뭄",
+          "en": "drought",
+          "key": "v-5c68e9130862c2",
+          "src": "assets/vocabulary/4a/u4/v-5c68e9130862c2.jpg",
+          "alt": "Illustration of 가뭄 — drought.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%ED%94%BC%ED%95%B4",
+          "ko": "피해",
+          "en": "damage",
+          "key": "v-6468c48d2ccad5",
+          "src": "assets/vocabulary/4a/u4/v-6468c48d2ccad5.jpg",
+          "alt": "Illustration of 피해 — damage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%ED%99%8D%EC%88%98",
+          "ko": "홍수",
+          "en": "flood",
+          "key": "v-13876399ffb721",
+          "src": "assets/vocabulary/4a/u4/v-13876399ffb721.jpg",
+          "alt": "Illustration of 홍수 — flood.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%ED%8F%90%EC%87%84%EB%90%98%EB%8B%A4",
+          "ko": "폐쇄되다",
+          "en": "to be shut down",
+          "key": "v-484c93f4cdbbaf",
+          "src": "assets/vocabulary/4a/u4/v-484c93f4cdbbaf.jpg",
+          "alt": "Illustration of 폐쇄되다 — to be shut down.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%B6%88%ED%8E%B8%EC%9D%84%20%EA%B2%AA%EB%8B%A4",
+          "ko": "불편을 겪다",
+          "en": "to experience inconvenience",
+          "key": "v-f147a9d4ba79e5",
+          "src": "assets/vocabulary/4a/u4/v-f147a9d4ba79e5.jpg",
+          "alt": "Illustration of 불편을 겪다 — to experience inconvenience.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EA%B1%B4%EC%A1%B0%ED%95%98%EB%8B%A4",
+          "ko": "건조하다",
+          "en": "to be dry",
+          "key": "v-6f482bfc2a97c8",
+          "src": "assets/vocabulary/4a/u4/v-6f482bfc2a97c8.jpg",
+          "alt": "Illustration of 건조하다 — to be dry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EA%B0%95%EC%88%98%EB%9F%89%EC%9D%B4%20%EB%A7%8E%EB%8B%A4",
+          "ko": "강수량이 많다",
+          "en": "precipitation is high",
+          "key": "v-dff8a09414e131",
+          "src": "assets/vocabulary/4a/u4/v-dff8a09414e131.jpg",
+          "alt": "Illustration of 강수량이 많다 — precipitation is high.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EA%B0%95%EC%88%98%EB%9F%89%EC%9D%B4%20%EC%A0%81%EB%8B%A4",
+          "ko": "강수량이 적다",
+          "en": "precipitation is low",
+          "key": "v-5e40f543b1e55b",
+          "src": "assets/vocabulary/4a/u4/v-5e40f543b1e55b.jpg",
+          "alt": "Illustration of 강수량이 적다 — precipitation is low.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%8A%B5%EB%8F%84%EA%B0%80%20%EB%86%92%EB%8B%A4",
+          "ko": "습도가 높다",
+          "en": "humidity is high",
+          "key": "v-3c0aff98084fe9",
+          "src": "assets/vocabulary/4a/u4/v-3c0aff98084fe9.jpg",
+          "alt": "Illustration of 습도가 높다 — humidity is high.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%84%9C%EB%8A%98%ED%95%98%EB%8B%A4",
+          "ko": "서늘하다",
+          "en": "to be cool",
+          "key": "v-da3874f6d480fa",
+          "src": "assets/vocabulary/4a/u4/v-da3874f6d480fa.jpg",
+          "alt": "Illustration of 서늘하다 — to be cool.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EB%8D%94%EC%9C%84%EA%B0%80%20%EC%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "더위가 심하다",
+          "en": "heat is severe",
+          "key": "v-de2f9dbe4fbc46",
+          "src": "assets/vocabulary/4a/u4/v-de2f9dbe4fbc46.jpg",
+          "alt": "Illustration of 더위가 심하다 — heat is severe.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%B6%94%EC%9C%84%EA%B0%80%20%EC%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "추위가 심하다",
+          "en": "cold is severe",
+          "key": "v-2ee40bbe9f309a",
+          "src": "assets/vocabulary/4a/u4/v-2ee40bbe9f309a.jpg",
+          "alt": "Illustration of 추위가 심하다 — cold is severe.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%82%AC%EA%B3%84%EC%A0%88%EC%9D%B4%20%EB%9A%9C%EB%A0%B7%ED%95%98%EB%8B%A4",
+          "ko": "사계절이 뚜렷하다",
+          "en": "four seasons are distinct",
+          "key": "v-10bcbe20d2dfa7",
+          "src": "assets/vocabulary/4a/u4/v-10bcbe20d2dfa7.jpg",
+          "alt": "Illustration of 사계절이 뚜렷하다 — four seasons are distinct.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%83%9D%EC%86%8C%ED%95%98%EB%8B%A4",
+          "ko": "생소하다",
+          "en": "to be unfamiliar",
+          "key": "v-257552bc13e020",
+          "src": "assets/vocabulary/4a/u4/v-257552bc13e020.jpg",
+          "alt": "Illustration of 생소하다 — to be unfamiliar.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EB%8F%85%ED%8A%B9%ED%95%98%EB%8B%A4",
+          "ko": "독특하다",
+          "en": "to be unique",
+          "key": "v-c9082b172b17d1",
+          "src": "assets/vocabulary/4a/u4/v-c9082b172b17d1.jpg",
+          "alt": "Illustration of 독특하다 — to be unique.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%B9%9C%EC%88%99%ED%95%98%EB%8B%A4",
+          "ko": "친숙하다",
+          "en": "to be familiar",
+          "key": "v-66335c0acd7d4f",
+          "src": "assets/vocabulary/4a/u4/v-66335c0acd7d4f.jpg",
+          "alt": "Illustration of 친숙하다 — to be familiar.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EC%B0%A8%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8B%A4",
+          "ko": "차이가 있다",
+          "en": "to have a difference",
+          "key": "v-12a1c335c52630",
+          "src": "assets/vocabulary/4a/u4/v-12a1c335c52630.jpg",
+          "alt": "Illustration of 차이가 있다 — to have a difference.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-standard-%EA%B3%B5%ED%86%B5%EC%A0%90%EC%9D%B4%20%EC%9E%88%EB%8B%A4",
+          "ko": "공통점이 있다",
+          "en": "to have common ground",
+          "key": "v-94cc3185d4c476",
+          "src": "assets/vocabulary/4a/u4/v-94cc3185d4c476.jpg",
+          "alt": "Illustration of 공통점이 있다 — to have common ground.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B5%AC%EC%A1%B0",
+          "ko": "구조",
+          "en": "structure",
+          "key": "v-12d70186758891",
+          "src": "assets/vocabulary/4a/u4/v-12d70186758891.jpg",
+          "alt": "Illustration of 구조 — structure.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%B6%81%EB%B6%80",
+          "ko": "북부",
+          "en": "northern",
+          "key": "v-48aca59fa915f5",
+          "src": "assets/vocabulary/4a/u4/v-48aca59fa915f5.jpg",
+          "alt": "Illustration of 북부 — northern.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%8C%80%EC%B2%AD",
+          "ko": "대청",
+          "en": "central wooden-floored hall in a traditional Korean house",
+          "key": "v-7be9c13af6134f",
+          "src": "assets/vocabulary/4a/u4/v-7be9c13af6134f.jpg",
+          "alt": "Illustration of 대청 — central wooden-floored hall in a traditional Korean house.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%99%B8%EC%96%91%EA%B0%84",
+          "ko": "외양간",
+          "en": "cowshed",
+          "key": "v-60ea32891ecbe8",
+          "src": "assets/vocabulary/4a/u4/v-60ea32891ecbe8.jpg",
+          "alt": "Illustration of 외양간 — cowshed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%A4%91%EB%B6%80",
+          "ko": "중부",
+          "en": "central",
+          "key": "v-80984cd8c860d2",
+          "src": "assets/vocabulary/4a/u4/v-80984cd8c860d2.jpg",
+          "alt": "Illustration of 중부 — central.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B1%B4%EB%84%8C%EB%B0%A9",
+          "ko": "건넌방",
+          "en": "opposite room",
+          "key": "v-7321018eb237eb",
+          "src": "assets/vocabulary/4a/u4/v-7321018eb237eb.jpg",
+          "alt": "Illustration of 건넌방 — opposite room.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%B0%BD%EA%B3%A0",
+          "ko": "창고",
+          "en": "storage",
+          "key": "v-b83b486d8f75da",
+          "src": "assets/vocabulary/4a/u4/v-b83b486d8f75da.jpg",
+          "alt": "Illustration of 창고 — storage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%82%A8%EB%B6%80",
+          "ko": "남부",
+          "en": "southern",
+          "key": "v-bef0fa31f086cf",
+          "src": "assets/vocabulary/4a/u4/v-bef0fa31f086cf.jpg",
+          "alt": "Illustration of 남부 — southern.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%9E%AC%EB%B0%B0%EC%A7%80",
+          "ko": "재배지",
+          "en": "cultivation area",
+          "key": "v-4a78460f72fddf",
+          "src": "assets/vocabulary/4a/u4/v-4a78460f72fddf.jpg",
+          "alt": "Illustration of 재배지 — cultivation area.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%9E%AC%EB%B0%B0%ED%95%98%EB%8B%A4",
+          "ko": "재배하다",
+          "en": "to cultivate",
+          "key": "v-280338eaaa8d5e",
+          "src": "assets/vocabulary/4a/u4/v-280338eaaa8d5e.jpg",
+          "alt": "Illustration of 재배하다 — to cultivate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%88%98%EC%B6%9C%ED%95%98%EB%8B%A4",
+          "ko": "수출하다",
+          "en": "to export",
+          "key": "v-14807638a3f78e",
+          "src": "assets/vocabulary/4a/u4/v-14807638a3f78e.jpg",
+          "alt": "Illustration of 수출하다 — to export.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%84%A4%EB%AA%85%EB%AC%B8",
+          "ko": "설명문",
+          "en": "expository writing",
+          "key": "v-1c38d905844eea",
+          "src": "assets/vocabulary/4a/u4/v-1c38d905844eea.jpg",
+          "alt": "Illustration of 설명문 — expository writing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%A6%89",
+          "ko": "즉",
+          "en": "in other words",
+          "key": "v-7eb0bd35c1ebc3",
+          "src": "assets/vocabulary/4a/u4/v-7eb0bd35c1ebc3.jpg",
+          "alt": "Illustration of 즉 — in other words.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%82%B0%EA%B0%84",
+          "ko": "산간",
+          "en": "mountainous area",
+          "key": "v-998b70a3e50f68",
+          "src": "assets/vocabulary/4a/u4/v-998b70a3e50f68.jpg",
+          "alt": "Illustration of 산간 — mountainous area.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B3%A0%EC%B6%A7%EA%B0%80%EB%A3%A8",
+          "ko": "고춧가루",
+          "en": "red pepper powder",
+          "key": "v-5bd7f6a3ae10c6",
+          "src": "assets/vocabulary/4a/u4/v-5bd7f6a3ae10c6.jpg",
+          "alt": "Illustration of 고춧가루 — red pepper powder.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%84%89%EB%84%89%ED%95%98%EB%8B%A4",
+          "ko": "넉넉하다",
+          "en": "to be abundant",
+          "key": "v-da3531459d1065",
+          "src": "assets/vocabulary/4a/u4/v-da3531459d1065.jpg",
+          "alt": "Illustration of 넉넉하다 — to be abundant.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B4%80%EB%A0%A8%EC%84%B1",
+          "ko": "관련성",
+          "en": "relation",
+          "key": "v-b48562b9152761",
+          "src": "assets/vocabulary/4a/u4/v-b48562b9152761.jpg",
+          "alt": "Illustration of 관련성 — relation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%B0%80",
+          "ko": "밀",
+          "en": "wheat",
+          "key": "v-c6ef0adeae4500",
+          "src": "assets/vocabulary/4a/u4/v-c6ef0adeae4500.jpg",
+          "alt": "Illustration of 밀 — wheat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%B3%B4%EB%A6%AC",
+          "ko": "보리",
+          "en": "barley",
+          "key": "v-28f27d3cac0554",
+          "src": "assets/vocabulary/4a/u4/v-28f27d3cac0554.jpg",
+          "alt": "Illustration of 보리 — barley.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%A3%BC%EC%8B%9D",
+          "ko": "주식",
+          "en": "staple (food)",
+          "key": "v-063fe081bf0290",
+          "src": "assets/vocabulary/4a/u4/v-063fe081bf0290.jpg",
+          "alt": "Illustration of 주식 — staple (food).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EB%AC%B5%EB%8B%A4",
+          "ko": "묵다",
+          "en": "to stay",
+          "key": "v-2249b169fbd38a",
+          "src": "assets/vocabulary/4a/u4/v-2249b169fbd38a.jpg",
+          "alt": "Illustration of 묵다 — to stay.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-1%EC%9D%B8%20%EA%B0%80%EA%B5%AC",
+          "ko": "1인 가구",
+          "en": "single-person household",
+          "key": "v-2494ff1d1fb4e6",
+          "src": "assets/vocabulary/4a/u4/v-2494ff1d1fb4e6.jpg",
+          "alt": "Illustration of 1인 가구 — single-person household.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%ED%94%BC%ED%95%B4%EB%A5%BC%20%EC%9E%85%EB%8B%A4",
+          "ko": "피해를 입다",
+          "en": "to suffer damage",
+          "key": "v-d2a330257f4720",
+          "src": "assets/vocabulary/4a/u4/v-d2a330257f4720.jpg",
+          "alt": "Illustration of 피해를 입다 — to suffer damage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EC%A7%91%EC%A4%91%EC%A0%81%EC%9C%BC%EB%A1%9C",
+          "ko": "집중적으로",
+          "en": "in a concentrated period",
+          "key": "v-d043f7046ef073",
+          "src": "assets/vocabulary/4a/u4/v-d043f7046ef073.jpg",
+          "alt": "Illustration of 집중적으로 — in a concentrated period.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B3%B0%ED%8C%A1%EC%9D%B4",
+          "ko": "곰팡이",
+          "en": "mold",
+          "key": "v-92ee46ba38a0d2",
+          "src": "assets/vocabulary/4a/u4/v-92ee46ba38a0d2.jpg",
+          "alt": "Illustration of 곰팡이 — mold.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%ED%8A%B9%EC%82%B0%ED%92%88",
+          "ko": "특산품",
+          "en": "regional product",
+          "key": "v-e5c6190bedbe82",
+          "src": "assets/vocabulary/4a/u4/v-e5c6190bedbe82.jpg",
+          "alt": "Illustration of 특산품 — regional product.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u4-hard-%EA%B8%B0%EC%88%A0%ED%92%88",
+          "ko": "기술품",
+          "en": "tech product",
+          "key": "v-e09858fa1aa894",
+          "src": "assets/vocabulary/4a/u4/v-e09858fa1aa894.jpg",
+          "alt": "Illustration of 기술품 — tech product.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
       "unit": 5,
       "title": "여행의 즐거움",
       "scope": "Reviewed vocabulary illustrations",
