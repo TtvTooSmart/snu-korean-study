@@ -6257,6 +6257,730 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
+      "unit": 8,
+      "title": "대중문화",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u8-standard-%EA%BF%88%EB%A7%8C%20%EA%B0%99%EB%8B%A4",
+          "ko": "꿈만 같다",
+          "en": "to be like a dream",
+          "key": "v-c7628eb5d8f3d0",
+          "src": "assets/vocabulary/4a/u8/v-c7628eb5d8f3d0.jpg",
+          "alt": "Illustration of 꿈만 같다 — to be like a dream.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%88%A8%EC%9D%B4%20%EB%A9%8E%EB%8B%A4",
+          "ko": "숨이 멎다",
+          "en": "to have one's breath taken away by awe or surprise",
+          "key": "v-b0886fc03b52bb",
+          "src": "assets/vocabulary/4a/u8/v-b0886fc03b52bb.jpg",
+          "alt": "Illustration of 숨이 멎다 — to have one's breath taken away by awe or surprise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%8B%AC%EC%9E%A5%EC%9D%B4%20%ED%84%B0%EC%A7%88%20%EA%B2%83%20%EA%B0%99%EB%8B%A4",
+          "ko": "심장이 터질 것 같다",
+          "en": "one's heart feels like it might burst from nerves or excitement",
+          "key": "v-48dcc6591f2d01",
+          "src": "assets/vocabulary/4a/u8/v-48dcc6591f2d01.jpg",
+          "alt": "Illustration of 심장이 터질 것 같다 — one's heart feels like it might burst from nerves or excitement.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%9D%B8%EA%B8%B0%EB%A5%BC%20%EB%81%8C%EB%8B%A4",
+          "ko": "인기를 끌다",
+          "en": "to gain popularity",
+          "key": "v-cec27cb5e91510",
+          "src": "assets/vocabulary/4a/u8/v-cec27cb5e91510.jpg",
+          "alt": "Illustration of 인기를 끌다 — to gain popularity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EB%AC%B4%EB%8C%80%EC%97%90%20%EC%84%9C%EB%8B%A4",
+          "ko": "무대에 서다",
+          "en": "to go on stage",
+          "key": "v-5b4e59b3d4996c",
+          "src": "assets/vocabulary/4a/u8/v-5b4e59b3d4996c.jpg",
+          "alt": "Illustration of 무대에 서다 — to go on stage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%97%AD%ED%95%A0%EC%9D%84%20%EB%A7%A1%EB%8B%A4",
+          "ko": "역할을 맡다",
+          "en": "to take on a role",
+          "key": "v-ab44363e0971f3",
+          "src": "assets/vocabulary/4a/u8/v-ab44363e0971f3.jpg",
+          "alt": "Illustration of 역할을 맡다 — to take on a role.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%83%88%20%EC%95%A8%EB%B2%94%EC%9D%84%20%EB%82%B4%EB%8B%A4",
+          "ko": "새 앨범을 내다",
+          "en": "to release a new album",
+          "key": "v-f87ec7b50a6604",
+          "src": "assets/vocabulary/4a/u8/v-f87ec7b50a6604-v2.jpg",
+          "alt": "Illustration of 새 앨범을 내다 — to release a new album.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EB%AF%BF%EA%B8%B0%EC%A7%80%20%EC%95%8A%EB%8B%A4",
+          "ko": "믿기지 않다",
+          "en": "to be unbelievable",
+          "key": "v-6de47677a4aa0e",
+          "src": "assets/vocabulary/4a/u8/v-6de47677a4aa0e.jpg",
+          "alt": "Illustration of 믿기지 않다 — to be unbelievable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%8B%A4%EA%B0%90%EC%9D%B4%20%EC%95%88%20%EB%82%98%EB%8B%A4",
+          "ko": "실감이 안 나다",
+          "en": "to not sink in",
+          "key": "v-dca8b30524b191",
+          "src": "assets/vocabulary/4a/u8/v-dca8b30524b191.jpg",
+          "alt": "Illustration of 실감이 안 나다 — to not sink in.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%8B%A4%EA%B0%90%20%EB%82%98%EB%8B%A4",
+          "ko": "실감 나다",
+          "en": "to sink in",
+          "key": "v-f1589b4cccb51d",
+          "src": "assets/vocabulary/4a/u8/v-f1589b4cccb51d.jpg",
+          "alt": "Illustration of 실감 나다 — to sink in.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%88%98%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "수상하다",
+          "en": "to be awarded",
+          "key": "v-9085fa74866f3b",
+          "src": "assets/vocabulary/4a/u8/v-9085fa74866f3b.jpg",
+          "alt": "Illustration of 수상하다 — to be awarded.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%A3%BC%EB%AA%A9%EC%9D%84%20%EB%B0%9B%EB%8B%A4",
+          "ko": "주목을 받다",
+          "en": "to be in the limelight",
+          "key": "v-abe5cbf6d18403",
+          "src": "assets/vocabulary/4a/u8/v-abe5cbf6d18403.jpg",
+          "alt": "Illustration of 주목을 받다 — to be in the limelight.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%9E%91%ED%92%88%EC%97%90%20%EC%B6%9C%EC%97%B0%ED%95%98%EB%8B%A4",
+          "ko": "작품에 출연하다",
+          "en": "to appear in a movie/drama",
+          "key": "v-1ee49de0fb1e1d",
+          "src": "assets/vocabulary/4a/u8/v-1ee49de0fb1e1d.jpg",
+          "alt": "Illustration of 작품에 출연하다 — to appear in a movie/drama.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%ED%8C%80%EC%9D%84%20%EC%98%AE%EA%B8%B0%EB%8B%A4",
+          "ko": "팀을 옮기다",
+          "en": "to change teams",
+          "key": "v-d626f0acae4c6f",
+          "src": "assets/vocabulary/4a/u8/v-d626f0acae4c6f.jpg",
+          "alt": "Illustration of 팀을 옮기다 — to change teams.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B0%80%EB%8A%A5%EC%84%B1",
+          "ko": "가능성",
+          "en": "possibility",
+          "key": "v-287f6b5fff34f6",
+          "src": "assets/vocabulary/4a/u8/v-287f6b5fff34f6.jpg",
+          "alt": "Illustration of 가능성 — possibility.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%ED%99%95%EC%8B%A0%ED%95%98%EB%8B%A4",
+          "ko": "확신하다",
+          "en": "to be certain",
+          "key": "v-224af87a88d727",
+          "src": "assets/vocabulary/4a/u8/v-224af87a88d727.jpg",
+          "alt": "Illustration of 확신하다 — to be certain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%8B%A4%EB%AC%BC",
+          "ko": "실물",
+          "en": "in person",
+          "key": "v-395dc53a9f0faf",
+          "src": "assets/vocabulary/4a/u8/v-395dc53a9f0faf.jpg",
+          "alt": "Illustration of 실물 — in person.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B3%B5%EA%B0%9C%ED%95%98%EB%8B%A4",
+          "ko": "공개하다",
+          "en": "to release/make public",
+          "key": "v-5e74442d63c48c",
+          "src": "assets/vocabulary/4a/u8/v-5e74442d63c48c.jpg",
+          "alt": "Illustration of 공개하다 — to release/make public.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B8%B4%EC%9E%A5%ED%95%98%EB%8B%A4",
+          "ko": "긴장하다",
+          "en": "to be nervous",
+          "key": "v-2f26d0e6a1d58c",
+          "src": "assets/vocabulary/4a/u8/v-2f26d0e6a1d58c.jpg",
+          "alt": "Illustration of 긴장하다 — to be nervous.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%AA%BD%EC%A7%80",
+          "ko": "쪽지",
+          "en": "note",
+          "key": "v-ab43c6da66ebb2",
+          "src": "assets/vocabulary/4a/u8/v-ab43c6da66ebb2.jpg",
+          "alt": "Illustration of 쪽지 — note.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%95%85%EC%88%98%ED%95%98%EB%8B%A4",
+          "ko": "악수하다",
+          "en": "to shake hands",
+          "key": "v-3f8435445d75cc",
+          "src": "assets/vocabulary/4a/u8/v-3f8435445d75cc.jpg",
+          "alt": "Illustration of 악수하다 — to shake hands.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%98%88%EC%A0%84",
+          "ko": "예전",
+          "en": "former",
+          "key": "v-cc3b072d17bc7c",
+          "src": "assets/vocabulary/4a/u8/v-cc3b072d17bc7c.jpg",
+          "alt": "Illustration of 예전 — former.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%9D%80%ED%87%B4%ED%95%98%EB%8B%A4",
+          "ko": "은퇴하다",
+          "en": "to retire",
+          "key": "v-558b054e110f4c",
+          "src": "assets/vocabulary/4a/u8/v-558b054e110f4c.jpg",
+          "alt": "Illustration of 은퇴하다 — to retire.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B7%BC%ED%99%A9",
+          "ko": "근황",
+          "en": "current situation",
+          "key": "v-1586f96905c4bd",
+          "src": "assets/vocabulary/4a/u8/v-1586f96905c4bd.jpg",
+          "alt": "Illustration of 근황 — current situation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%B6%80%EB%AC%B8",
+          "ko": "부문",
+          "en": "category",
+          "key": "v-d4df5867b90f1f",
+          "src": "assets/vocabulary/4a/u8/v-d4df5867b90f1f.jpg",
+          "alt": "Illustration of 부문 — category.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%9B%90%EC%9E%91",
+          "ko": "원작",
+          "en": "original work",
+          "key": "v-9affadec0f80b2",
+          "src": "assets/vocabulary/4a/u8/v-9affadec0f80b2.jpg",
+          "alt": "Illustration of 원작 — original work.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%BC%BD%ED%9E%88%EB%8B%A4",
+          "ko": "꼽히다",
+          "en": "to be counted among",
+          "key": "v-dcc7919fb0075b",
+          "src": "assets/vocabulary/4a/u8/v-dcc7919fb0075b.jpg",
+          "alt": "Illustration of 꼽히다 — to be counted among.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%97%AC%EC%9A%B0%EC%A3%BC%EC%97%B0%EC%83%81",
+          "ko": "여우주연상",
+          "en": "best actress award",
+          "key": "v-901510c5b45f85",
+          "src": "assets/vocabulary/4a/u8/v-901510c5b45f85.jpg",
+          "alt": "Illustration of 여우주연상 — best actress award.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%9E%85%EC%86%8C%EB%AC%B8%EC%9D%84%20%ED%83%80%EB%8B%A4",
+          "ko": "입소문을 타다",
+          "en": "to spread through word of mouth",
+          "key": "v-d166e84ca7a669",
+          "src": "assets/vocabulary/4a/u8/v-d166e84ca7a669.jpg",
+          "alt": "Illustration of 입소문을 타다 — to spread through word of mouth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B4%80%EA%B3%84%EC%9E%90",
+          "ko": "관계자",
+          "en": "person involved",
+          "key": "v-f0bef02b01ec0f",
+          "src": "assets/vocabulary/4a/u8/v-f0bef02b01ec0f.jpg",
+          "alt": "Illustration of 관계자 — person involved.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%8B%A4%EC%88%98",
+          "ko": "다수",
+          "en": "majority",
+          "key": "v-78203d15ff9be2",
+          "src": "assets/vocabulary/4a/u8/v-78203d15ff9be2.jpg",
+          "alt": "Illustration of 다수 — majority.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%98%88%EC%83%81%EC%9D%84%20%EA%B9%A8%EB%8B%A4",
+          "ko": "예상을 깨다",
+          "en": "to break expectations",
+          "key": "v-0a3d4cffd84b1d",
+          "src": "assets/vocabulary/4a/u8/v-0a3d4cffd84b1d.jpg",
+          "alt": "Illustration of 예상을 깨다 — to break expectations.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%9D%98%EC%83%81",
+          "ko": "의상",
+          "en": "costume",
+          "key": "v-f6bbe6472409cb",
+          "src": "assets/vocabulary/4a/u8/v-f6bbe6472409cb-v2.jpg",
+          "alt": "Illustration of 의상 — costume.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%ED%9B%84%EB%B3%B4",
+          "ko": "후보",
+          "en": "candidate",
+          "key": "v-465d3663f02333",
+          "src": "assets/vocabulary/4a/u8/v-465d3663f02333.jpg",
+          "alt": "Illustration of 후보 — candidate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%9B%8C%EB%82%99",
+          "ko": "워낙",
+          "en": "so",
+          "key": "v-490a5f6f7509ec",
+          "src": "assets/vocabulary/4a/u8/v-490a5f6f7509ec.jpg",
+          "alt": "Illustration of 워낙 — so.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%AA%B8%20%EB%91%98%20%EB%B0%94%EB%A5%BC%20%EB%AA%A8%EB%A5%B4%EB%8B%A4",
+          "ko": "몸 둘 바를 모르다",
+          "en": "to not know how to react",
+          "key": "v-c630a96f979e39",
+          "src": "assets/vocabulary/4a/u8/v-c630a96f979e39.jpg",
+          "alt": "Illustration of 몸 둘 바를 모르다 — to not know how to react.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B2%B8%EC%86%90%ED%95%98%EB%8B%A4",
+          "ko": "겸손하다",
+          "en": "to be humble",
+          "key": "v-0dd420690eef43",
+          "src": "assets/vocabulary/4a/u8/v-0dd420690eef43.jpg",
+          "alt": "Illustration of 겸손하다 — to be humble.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%9C%84%EB%A1%9C%EB%A5%BC%20%EB%B0%9B%EB%8B%A4",
+          "ko": "위로를 받다",
+          "en": "to be comforted",
+          "key": "v-67f41357511453",
+          "src": "assets/vocabulary/4a/u8/v-67f41357511453.jpg",
+          "alt": "Illustration of 위로를 받다 — to be comforted.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%98%81%ED%96%A5%EB%A0%A5%EC%9D%B4%20%EC%BB%A4%EC%A7%80%EB%8B%A4",
+          "ko": "영향력이 커지다",
+          "en": "to become more influential",
+          "key": "v-27ab74afa3cefd",
+          "src": "assets/vocabulary/4a/u8/v-27ab74afa3cefd.jpg",
+          "alt": "Illustration of 영향력이 커지다 — to become more influential.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EB%AC%B4%EC%86%8C%EC%8B%9D",
+          "ko": "무소식",
+          "en": "no news",
+          "key": "v-00488ca4d2e6fa",
+          "src": "assets/vocabulary/4a/u8/v-00488ca4d2e6fa-v2.jpg",
+          "alt": "Illustration of 무소식 — no news.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EB%AC%B4%EC%9D%98%EB%AF%B8%ED%95%98%EB%8B%A4",
+          "ko": "무의미하다",
+          "en": "to be meaningless",
+          "key": "v-21deabb41107b3",
+          "src": "assets/vocabulary/4a/u8/v-21deabb41107b3.jpg",
+          "alt": "Illustration of 무의미하다 — to be meaningless.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%9A%A9%EA%B8%B0%EB%A5%BC%20%EC%96%BB%EB%8B%A4",
+          "ko": "용기를 얻다",
+          "en": "to gain courage",
+          "key": "v-6db3d7d9d9ee3c",
+          "src": "assets/vocabulary/4a/u8/v-6db3d7d9d9ee3c.jpg",
+          "alt": "Illustration of 용기를 얻다 — to gain courage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EA%B4%80%EC%8B%AC%EC%9D%84%20%EB%81%8C%EB%8B%A4",
+          "ko": "관심을 끌다",
+          "en": "to attract attention",
+          "key": "v-a7b0816eb8b1f2",
+          "src": "assets/vocabulary/4a/u8/v-a7b0816eb8b1f2.jpg",
+          "alt": "Illustration of 관심을 끌다 — to attract attention.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EB%AC%B4%EC%A1%B0%EA%B1%B4",
+          "ko": "무조건",
+          "en": "unconditionally",
+          "key": "v-c7dd9e6ad8eef9",
+          "src": "assets/vocabulary/4a/u8/v-c7dd9e6ad8eef9.jpg",
+          "alt": "Illustration of 무조건 — unconditionally.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EB%AC%B4%EC%B1%85%EC%9E%84%ED%95%98%EB%8B%A4",
+          "ko": "무책임하다",
+          "en": "to be irresponsible",
+          "key": "v-d75ece09d8fe3c",
+          "src": "assets/vocabulary/4a/u8/v-d75ece09d8fe3c.jpg",
+          "alt": "Illustration of 무책임하다 — to be irresponsible.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%A6%90%EA%B1%B0%EC%9B%80%EC%9D%84%20%EC%96%BB%EB%8B%A4",
+          "ko": "즐거움을 얻다",
+          "en": "to get pleasure",
+          "key": "v-123fde0c683623",
+          "src": "assets/vocabulary/4a/u8/v-123fde0c683623.jpg",
+          "alt": "Illustration of 즐거움을 얻다 — to get pleasure.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EC%9C%A0%ED%96%89%EC%9D%84%20%EC%9D%B4%EB%81%8C%EB%8B%A4",
+          "ko": "유행을 이끌다",
+          "en": "to lead trends",
+          "key": "v-744873d801d1c0",
+          "src": "assets/vocabulary/4a/u8/v-744873d801d1c0.jpg",
+          "alt": "Illustration of 유행을 이끌다 — to lead trends.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-standard-%EB%AC%B4%EA%B4%80%EC%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "무관심하다",
+          "en": "to be indifferent",
+          "key": "v-7dd3239b3bffa8",
+          "src": "assets/vocabulary/4a/u8/v-7dd3239b3bffa8.jpg",
+          "alt": "Illustration of 무관심하다 — to be indifferent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%8C%93%EA%B8%80",
+          "ko": "댓글",
+          "en": "comment",
+          "key": "v-0a8e69b79e06b9",
+          "src": "assets/vocabulary/4a/u8/v-0a8e69b79e06b9.jpg",
+          "alt": "Illustration of 댓글 — comment.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B8%B0%EB%B6%80%ED%95%98%EB%8B%A4",
+          "ko": "기부하다",
+          "en": "to donate",
+          "key": "v-5bfd2ddf70a8e8",
+          "src": "assets/vocabulary/4a/u8/v-5bfd2ddf70a8e8.jpg",
+          "alt": "Illustration of 기부하다 — to donate.",
+          "status": "ready",
+          "reuseFrom": "4a-u3-hard-%EA%B8%B0%EB%B6%80%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u3/v-5bfd2ddf70a8e8.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%ED%99%94%ED%99%98",
+          "ko": "화환",
+          "en": "wreath",
+          "key": "v-7b65118f37a9f1",
+          "src": "assets/vocabulary/4a/u8/v-7b65118f37a9f1.jpg",
+          "alt": "Illustration of 화환 — wreath.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%ED%8F%AC%EC%A6%88%EB%A5%BC%20%EC%B7%A8%ED%95%98%EB%8B%A4",
+          "ko": "포즈를 취하다",
+          "en": "to strike a pose",
+          "key": "v-a5e08515c6d39d",
+          "src": "assets/vocabulary/4a/u8/v-a5e08515c6d39d.jpg",
+          "alt": "Illustration of 포즈를 취하다 — to strike a pose.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%8B%9C%EB%93%A4%EB%8B%A4",
+          "ko": "시들다",
+          "en": "to wilt",
+          "key": "v-776e0d60c7d50e",
+          "src": "assets/vocabulary/4a/u8/v-776e0d60c7d50e.jpg",
+          "alt": "Illustration of 시들다 — to wilt.",
+          "status": "ready",
+          "reuseFrom": "4a-u5-hard-%EC%8B%9C%EB%93%A4%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u5/v-776e0d60c7d50e.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%82%AD%EB%B9%84",
+          "ko": "낭비",
+          "en": "waste",
+          "key": "v-72fc4666059c56",
+          "src": "assets/vocabulary/4a/u8/v-72fc4666059c56.jpg",
+          "alt": "Illustration of 낭비 — waste.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%9D%B4%EB%AF%B8%EC%A7%80",
+          "ko": "이미지",
+          "en": "image",
+          "key": "v-687f78516eba80",
+          "src": "assets/vocabulary/4a/u8/v-687f78516eba80.jpg",
+          "alt": "Illustration of 이미지 — image.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%84%B1%EA%B3%BC",
+          "ko": "성과",
+          "en": "outcome",
+          "key": "v-808c3b135b90e8",
+          "src": "assets/vocabulary/4a/u8/v-808c3b135b90e8.jpg",
+          "alt": "Illustration of 성과 — outcome.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%BC%AC%EB%A6%AC%ED%91%9C",
+          "ko": "꼬리표",
+          "en": "tag",
+          "key": "v-3e863d14540452",
+          "src": "assets/vocabulary/4a/u8/v-3e863d14540452.jpg",
+          "alt": "Illustration of 꼬리표 — tag.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%8B%B9%EC%8B%9C",
+          "ko": "당시",
+          "en": "at that time",
+          "key": "v-55b3bfa8e8600d",
+          "src": "assets/vocabulary/4a/u8/v-55b3bfa8e8600d.jpg",
+          "alt": "Illustration of 당시 — at that time.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%8B%A4%EA%B0%90%ED%95%98%EB%8B%A4",
+          "ko": "실감하다",
+          "en": "to actually feel",
+          "key": "v-a701810d13d999",
+          "src": "assets/vocabulary/4a/u8/v-a701810d13d999.jpg",
+          "alt": "Illustration of 실감하다 — to actually feel.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B8%B0%EC%A1%B4",
+          "ko": "기존",
+          "en": "existing",
+          "key": "v-7ba988b841922d",
+          "src": "assets/vocabulary/4a/u8/v-7ba988b841922d.jpg",
+          "alt": "Illustration of 기존 — existing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%B0%9C%EC%A0%84%EC%A0%81%EC%9D%B4%EB%8B%A4",
+          "ko": "발전적이다",
+          "en": "to be developmental",
+          "key": "v-599e4590e609a4",
+          "src": "assets/vocabulary/4a/u8/v-599e4590e609a4.jpg",
+          "alt": "Illustration of 발전적이다 — to be developmental.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%82%A8%EB%AA%B0%EB%9E%98",
+          "ko": "남몰래",
+          "en": "secretly",
+          "key": "v-878129f1dbb443",
+          "src": "assets/vocabulary/4a/u8/v-878129f1dbb443.jpg",
+          "alt": "Illustration of 남몰래 — secretly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%9E%90%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "자상하다",
+          "en": "to be thoughtful",
+          "key": "v-b651387ddf07f1",
+          "src": "assets/vocabulary/4a/u8/v-b651387ddf07f1.jpg",
+          "alt": "Illustration of 자상하다 — to be thoughtful.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%AC%B4%ED%8C%A8",
+          "ko": "무패",
+          "en": "undefeated",
+          "key": "v-4a407c22b48379",
+          "src": "assets/vocabulary/4a/u8/v-4a407c22b48379.jpg",
+          "alt": "Illustration of 무패 — undefeated.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%82%AC%EA%B8%B0%EA%BE%BC",
+          "ko": "사기꾼",
+          "en": "con artist",
+          "key": "v-02d324215c1a25",
+          "src": "assets/vocabulary/4a/u8/v-02d324215c1a25.jpg",
+          "alt": "Illustration of 사기꾼 — con artist.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%B0%BD%EC%9E%91%EC%9E%90",
+          "ko": "창작자",
+          "en": "creator",
+          "key": "v-043a6be9774cb7",
+          "src": "assets/vocabulary/4a/u8/v-043a6be9774cb7.jpg",
+          "alt": "Illustration of 창작자 — creator.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B0%9C%EC%84%A0%ED%95%98%EB%8B%A4",
+          "ko": "개선하다",
+          "en": "to improve",
+          "key": "v-e18e66dbc276b2",
+          "src": "assets/vocabulary/4a/u8/v-e18e66dbc276b2.jpg",
+          "alt": "Illustration of 개선하다 — to improve.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%8C%93%EA%B8%80%EC%9D%84%20%EB%8B%AC%EB%8B%A4",
+          "ko": "댓글을 달다",
+          "en": "to leave a comment",
+          "key": "v-1b896250691f93",
+          "src": "assets/vocabulary/4a/u8/v-1b896250691f93.jpg",
+          "alt": "Illustration of 댓글을 달다 — to leave a comment.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EA%B5%AD%ED%9A%8C%20%EC%9D%98%EC%9B%90%20%EC%84%A0%EA%B1%B0",
+          "ko": "국회 의원 선거",
+          "en": "parliamentary election",
+          "key": "v-55beb4ab58deba",
+          "src": "assets/vocabulary/4a/u8/v-55beb4ab58deba.jpg",
+          "alt": "Illustration of 국회 의원 선거 — parliamentary election.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EC%B1%85%EC%9E%84%EC%9D%84%20%EB%AC%BB%EB%8B%A4",
+          "ko": "책임을 묻다",
+          "en": "to hold somebody accountable",
+          "key": "v-a07f40cc56c617",
+          "src": "assets/vocabulary/4a/u8/v-a07f40cc56c617.jpg",
+          "alt": "Illustration of 책임을 묻다 — to hold somebody accountable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u8-hard-%EB%94%B0%EC%A7%80%EB%8B%A4",
+          "ko": "따지다",
+          "en": "to determine",
+          "key": "v-c5248c1305a8d8",
+          "src": "assets/vocabulary/4a/u8/v-c5248c1305a8d8.jpg",
+          "alt": "Illustration of 따지다 — to determine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
