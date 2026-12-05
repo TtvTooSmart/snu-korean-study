@@ -781,6 +781,946 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
+      "unit": 2,
+      "title": "건강한 삶",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u2-standard-%EA%B0%80%EC%8A%A4%EA%B0%80%20%EC%B0%A8%EB%8B%A4",
+          "ko": "가스가 차다",
+          "en": "to be gassy",
+          "key": "v-aeb4565e12093c",
+          "src": "assets/vocabulary/4a/u2/v-aeb4565e12093c.jpg",
+          "alt": "Illustration of 가스가 차다 — to be gassy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%ED%94%BC%EB%B6%80%EA%B0%80%20%EA%B0%80%EB%A0%B5%EB%8B%A4",
+          "ko": "피부가 가렵다",
+          "en": "skin is itchy",
+          "key": "v-18defe118b478f",
+          "src": "assets/vocabulary/4a/u2/v-18defe118b478f.jpg",
+          "alt": "Illustration of 피부가 가렵다 — skin is itchy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%9E%AC%EC%B1%84%EA%B8%B0%EB%A5%BC%20%ED%95%98%EB%8B%A4",
+          "ko": "재채기를 하다",
+          "en": "to sneeze",
+          "key": "v-fa246c7b6072f5",
+          "src": "assets/vocabulary/4a/u2/v-fa246c7b6072f5.jpg",
+          "alt": "Illustration of 재채기를 하다 — to sneeze.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%91%90%EB%93%9C%EB%9F%AC%EA%B8%B0%EA%B0%80%20%EB%82%98%EB%8B%A4",
+          "ko": "두드러기가 나다",
+          "en": "to have a rash",
+          "key": "v-6f5223e6628e0c",
+          "src": "assets/vocabulary/4a/u2/v-6f5223e6628e0c.jpg",
+          "alt": "Illustration of 두드러기가 나다 — to have a rash.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%96%BC%EA%B5%B4%EC%97%90%20%EB%AD%90%EA%B0%80%20%EB%82%98%EB%8B%A4",
+          "ko": "얼굴에 뭐가 나다",
+          "en": "to have a facial breakout",
+          "key": "v-b55fea0a33128e",
+          "src": "assets/vocabulary/4a/u2/v-b55fea0a33128e.jpg",
+          "alt": "Illustration of 얼굴에 뭐가 나다 — to have a facial breakout.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%88%88%EC%9D%B4%20%EA%B1%B4%EC%A1%B0%ED%95%98%EB%8B%A4",
+          "ko": "눈이 건조하다",
+          "en": "eyes are dry",
+          "key": "v-0589c19885cdbf",
+          "src": "assets/vocabulary/4a/u2/v-0589c19885cdbf.jpg",
+          "alt": "Illustration of 눈이 건조하다 — eyes are dry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%88%88%EC%9D%B4%20%EC%B6%A9%ED%98%88%EB%90%98%EB%8B%A4",
+          "ko": "눈이 충혈되다",
+          "en": "eyes are bloodshot",
+          "key": "v-ffcbc500804eb5",
+          "src": "assets/vocabulary/4a/u2/v-ffcbc500804eb5.jpg",
+          "alt": "Illustration of 눈이 충혈되다 — eyes are bloodshot.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%96%B4%EA%B9%A8%EA%B0%80%20%EB%BB%A3%EB%BB%A3%ED%95%98%EB%8B%A4",
+          "ko": "어깨가 뻣뻣하다",
+          "en": "to have stiff shoulders",
+          "key": "v-61fe296dacea66",
+          "src": "assets/vocabulary/4a/u2/v-61fe296dacea66.jpg",
+          "alt": "Illustration of 어깨가 뻣뻣하다 — to have stiff shoulders.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%AA%A9%EC%9D%B4%20%EB%BB%A3%EB%BB%A3%ED%95%98%EB%8B%A4",
+          "ko": "목이 뻣뻣하다",
+          "en": "to have a stiff neck",
+          "key": "v-eb06b15f0d6ac9",
+          "src": "assets/vocabulary/4a/u2/v-eb06b15f0d6ac9.jpg",
+          "alt": "Illustration of 목이 뻣뻣하다 — to have a stiff neck.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%88%88%EC%9D%B4%20%EB%B9%A0%EC%A7%80%EB%8B%A4",
+          "ko": "눈이 빠지다",
+          "en": "one's eyes ache from strain",
+          "key": "v-682efdcb9f4178",
+          "src": "assets/vocabulary/4a/u2/v-682efdcb9f4178.jpg",
+          "alt": "Illustration of 눈이 빠지다 — one's eyes ache from strain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%A8%B8%EB%A6%AC%EA%B0%80%20%EA%B9%A8%EC%A7%80%EB%8B%A4",
+          "ko": "머리가 깨지다",
+          "en": "to have a splitting headache",
+          "key": "v-87c8f3984356eb",
+          "src": "assets/vocabulary/4a/u2/v-87c8f3984356eb.jpg",
+          "alt": "Illustration of 머리가 깨지다 — to have a splitting headache.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%B0%B0%EA%B0%80%20%ED%84%B0%EC%A7%80%EB%8B%A4",
+          "ko": "배가 터지다",
+          "en": "to be full to bursting",
+          "key": "v-8d223f9ac7488c",
+          "src": "assets/vocabulary/4a/u2/v-8d223f9ac7488c.jpg",
+          "alt": "Illustration of 배가 터지다 — to be full to bursting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%ED%8C%94%EC%9D%B4%20%EB%B9%A0%EC%A7%80%EB%8B%A4",
+          "ko": "팔이 빠지다",
+          "en": "one's arms feel like they're falling off",
+          "key": "v-a41a1339432296",
+          "src": "assets/vocabulary/4a/u2/v-a41a1339432296.jpg",
+          "alt": "Illustration of 팔이 빠지다 — one's arms feel like they're falling off.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EA%B7%80%EA%B0%80%20%EB%96%A8%EC%96%B4%EC%A0%B8%20%EB%82%98%EA%B0%80%EB%8B%A4",
+          "ko": "귀가 떨어져 나가다",
+          "en": "one's ears are freezing",
+          "key": "v-9ae3acc33220ea",
+          "src": "assets/vocabulary/4a/u2/v-9ae3acc33220ea.jpg",
+          "alt": "Illustration of 귀가 떨어져 나가다 — one's ears are freezing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EA%B3%A4%EC%B6%A9",
+          "ko": "곤충",
+          "en": "insect",
+          "key": "v-70659ee564e3eb",
+          "src": "assets/vocabulary/4a/u2/v-70659ee564e3eb.jpg",
+          "alt": "Illustration of 곤충 — insect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%86%80%EC%9D%B4%EA%B8%B0%EA%B5%AC",
+          "ko": "놀이기구",
+          "en": "amusement park ride",
+          "key": "v-06b0c0639c1212",
+          "src": "assets/vocabulary/4a/u2/v-06b0c0639c1212.jpg",
+          "alt": "Illustration of 놀이기구 — amusement park ride.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%8B%9D%EC%9D%80%EB%95%80%EC%9D%B4%20%EB%82%98%EB%8B%A4",
+          "ko": "식은땀이 나다",
+          "en": "to break out in a cold sweat",
+          "key": "v-aa4dd30753ec68",
+          "src": "assets/vocabulary/4a/u2/v-aa4dd30753ec68.jpg",
+          "alt": "Illustration of 식은땀이 나다 — to break out in a cold sweat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%99%98%EA%B8%B0",
+          "ko": "환기",
+          "en": "ventilation",
+          "key": "v-4f4468abb31c60",
+          "src": "assets/vocabulary/4a/u2/v-4f4468abb31c60.jpg",
+          "alt": "Illustration of 환기 — ventilation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EA%BC%BC%EA%BC%BC%ED%9E%88",
+          "ko": "꼼꼼히",
+          "en": "thoroughly",
+          "key": "v-a61c2491e170cf",
+          "src": "assets/vocabulary/4a/u2/v-a61c2491e170cf.jpg",
+          "alt": "Illustration of 꼼꼼히 — thoroughly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EA%B9%9C%EB%B9%A1%EA%B1%B0%EB%A6%AC%EB%8B%A4",
+          "ko": "깜빡거리다",
+          "en": "to blink",
+          "key": "v-44557714b9ad1f",
+          "src": "assets/vocabulary/4a/u2/v-44557714b9ad1f.jpg",
+          "alt": "Illustration of 깜빡거리다 — to blink.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%AC%90%EB%8B%A4",
+          "ko": "쬐다",
+          "en": "to bask",
+          "key": "v-8807d5975d9817",
+          "src": "assets/vocabulary/4a/u2/v-8807d5975d9817.jpg",
+          "alt": "Illustration of 쬐다 — to bask.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%91%90%EB%93%9C%EB%A6%AC%EB%8B%A4",
+          "ko": "두드리다",
+          "en": "to tap",
+          "key": "v-83a9fa94e7aa2e",
+          "src": "assets/vocabulary/4a/u2/v-83a9fa94e7aa2e.jpg",
+          "alt": "Illustration of 두드리다 — to tap.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%B9%AD",
+          "ko": "스트레칭",
+          "en": "stretching",
+          "key": "v-43eec34dfd58c6",
+          "src": "assets/vocabulary/4a/u2/v-43eec34dfd58c6.jpg",
+          "alt": "Illustration of 스트레칭 — stretching.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%8A%B9%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "특정하다",
+          "en": "to be specific",
+          "key": "v-e3fd8bd7a72b36",
+          "src": "assets/vocabulary/4a/u2/v-e3fd8bd7a72b36.jpg",
+          "alt": "Illustration of 특정하다 — to be specific.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%B0%98%EB%B3%B5%EC%A0%81",
+          "ko": "반복적",
+          "en": "repetitive",
+          "key": "v-500767c53413a5",
+          "src": "assets/vocabulary/4a/u2/v-500767c53413a5.jpg",
+          "alt": "Illustration of 반복적 — repetitive.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%86%8D%EC%9D%B4%20%EA%B1%B0%EB%B6%81%ED%95%98%EB%8B%A4",
+          "ko": "속이 거북하다",
+          "en": "stomach is bloated",
+          "key": "v-14c9b7b70fc4e3",
+          "src": "assets/vocabulary/4a/u2/v-14c9b7b70fc4e3.jpg",
+          "alt": "Illustration of 속이 거북하다 — stomach is bloated.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%95%9C",
+          "ko": "한",
+          "en": "approximate",
+          "key": "v-1e718c14775c15",
+          "src": "assets/vocabulary/4a/u2/v-1e718c14775c15.jpg",
+          "alt": "Illustration of 한 — approximate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%95%84%EB%9E%AB%EB%B0%B0",
+          "ko": "아랫배",
+          "en": "lower stomach",
+          "key": "v-66882ec10110b5",
+          "src": "assets/vocabulary/4a/u2/v-66882ec10110b5.jpg",
+          "alt": "Illustration of 아랫배 — lower stomach.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8B%A4",
+          "ko": "살펴보다",
+          "en": "to examine",
+          "key": "v-0f19f6a412125f",
+          "src": "assets/vocabulary/4a/u2/v-0f19f6a412125f.jpg",
+          "alt": "Illustration of 살펴보다 — to examine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%9B%90%EC%9D%B8",
+          "ko": "원인",
+          "en": "cause",
+          "key": "v-6ebf7f6a1bcafb",
+          "src": "assets/vocabulary/4a/u2/v-6ebf7f6a1bcafb.jpg",
+          "alt": "Illustration of 원인 — cause.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%8C%80%EB%8B%B4",
+          "ko": "대담",
+          "en": "talk",
+          "key": "v-0dc0bd0d97aaa8",
+          "src": "assets/vocabulary/4a/u2/v-0dc0bd0d97aaa8.jpg",
+          "alt": "Illustration of 대담 — talk.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%9D%BC%EC%83%81%EC%83%9D%ED%99%9C",
+          "ko": "일상생활",
+          "en": "everyday life",
+          "key": "v-fca718d52d475e",
+          "src": "assets/vocabulary/4a/u2/v-fca718d52d475e.jpg",
+          "alt": "Illustration of 일상생활 — everyday life.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%88%88%EC%9D%84%20%EB%9C%A8%EB%8B%A4",
+          "ko": "눈을 뜨다",
+          "en": "to open one's eyes",
+          "key": "v-365748302f4627",
+          "src": "assets/vocabulary/4a/u2/v-365748302f4627.jpg",
+          "alt": "Illustration of 눈을 뜨다 — to open one's eyes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%85%B8%ED%99%94",
+          "ko": "노화",
+          "en": "aging",
+          "key": "v-a2466c434ab380",
+          "src": "assets/vocabulary/4a/u2/v-a2466c434ab380.jpg",
+          "alt": "Illustration of 노화 — aging.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%97%BC%EC%A6%9D",
+          "ko": "염증",
+          "en": "inflammation",
+          "key": "v-0e4868d05feb48",
+          "src": "assets/vocabulary/4a/u2/v-0e4868d05feb48.jpg",
+          "alt": "Illustration of 염증 — inflammation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "ko": "예방하다",
+          "en": "to prevent",
+          "key": "v-49e592c5891b7a",
+          "src": "assets/vocabulary/4a/u2/v-49e592c5891b7a.jpg",
+          "alt": "Illustration of 예방하다 — to prevent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%96%BC%EC%9D%8C%EC%B0%9C%EC%A7%88",
+          "ko": "얼음찜질",
+          "en": "ice massage",
+          "key": "v-6e3c6f12a0b727",
+          "src": "assets/vocabulary/4a/u2/v-6e3c6f12a0b727.jpg",
+          "alt": "Illustration of 얼음찜질 — ice massage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%88%88%EB%AC%BC%EC%9D%B4%20%ED%9D%90%EB%A5%B4%EB%8B%A4",
+          "ko": "눈물이 흐르다",
+          "en": "tears are falling",
+          "key": "v-33550b9fe628df",
+          "src": "assets/vocabulary/4a/u2/v-33550b9fe628df.jpg",
+          "alt": "Illustration of 눈물이 흐르다 — tears are falling.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%A7%88%EB%A5%B4%EB%8B%A4",
+          "ko": "마르다",
+          "en": "to dry",
+          "key": "v-c48c9c5cbb4f17",
+          "src": "assets/vocabulary/4a/u2/v-c48c9c5cbb4f17.jpg",
+          "alt": "Illustration of 마르다 — to dry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%9D%B8%EA%B3%B5",
+          "ko": "인공",
+          "en": "artificial",
+          "key": "v-133438da3e7b61",
+          "src": "assets/vocabulary/4a/u2/v-133438da3e7b61.jpg",
+          "alt": "Illustration of 인공 — artificial.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%A3%BC%EC%9C%84",
+          "ko": "주위",
+          "en": "surrounding",
+          "key": "v-8ae4e042296aba",
+          "src": "assets/vocabulary/4a/u2/v-8ae4e042296aba.jpg",
+          "alt": "Illustration of 주위 — surrounding.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%97%86%EC%95%A0%EB%8B%A4",
+          "ko": "없애다",
+          "en": "to get rid of",
+          "key": "v-c18e317b8387dc",
+          "src": "assets/vocabulary/4a/u2/v-c18e317b8387dc.jpg",
+          "alt": "Illustration of 없애다 — to get rid of.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%99%B8%EC%8B%9D%ED%95%98%EB%8B%A4",
+          "ko": "외식하다",
+          "en": "to eat out",
+          "key": "v-9bc86f200ce11a",
+          "src": "assets/vocabulary/4a/u2/v-9bc86f200ce11a.jpg",
+          "alt": "Illustration of 외식하다 — to eat out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EA%B3%BC%EC%8B%9D%ED%95%98%EB%8B%A4",
+          "ko": "과식하다",
+          "en": "to overeat",
+          "key": "v-5a2503469bcf18",
+          "src": "assets/vocabulary/4a/u2/v-5a2503469bcf18.jpg",
+          "alt": "Illustration of 과식하다 — to overeat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%95%BC%EC%8B%9D%EC%9D%84%20%EB%A8%B9%EB%8B%A4",
+          "ko": "야식을 먹다",
+          "en": "to have a late-night snack",
+          "key": "v-c7d2f3a93796f1",
+          "src": "assets/vocabulary/4a/u2/v-c7d2f3a93796f1.jpg",
+          "alt": "Illustration of 야식을 먹다 — to have a late-night snack.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%A7%9C%EA%B2%8C%20%EB%A8%B9%EB%8B%A4",
+          "ko": "짜게 먹다",
+          "en": "to eat salty",
+          "key": "v-f052a56da271b1",
+          "src": "assets/vocabulary/4a/u2/v-f052a56da271b1.jpg",
+          "alt": "Illustration of 짜게 먹다 — to eat salty.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%8B%AC%EA%B2%8C%20%EB%A8%B9%EB%8B%A4",
+          "ko": "달게 먹다",
+          "en": "to eat sweet",
+          "key": "v-4694851f16b484",
+          "src": "assets/vocabulary/4a/u2/v-4694851f16b484.jpg",
+          "alt": "Illustration of 달게 먹다 — to eat sweet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EA%B8%B0%EB%A6%84%EC%A7%84%20%EC%9D%8C%EC%8B%9D%EC%9D%84%20%EB%A8%B9%EB%8B%A4",
+          "ko": "기름진 음식을 먹다",
+          "en": "to eat greasy food",
+          "key": "v-a45b74886e6b15",
+          "src": "assets/vocabulary/4a/u2/v-a45b74886e6b15.jpg",
+          "alt": "Illustration of 기름진 음식을 먹다 — to eat greasy food.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%8B%9D%EC%82%AC%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EB%B6%88%EA%B7%9C%EC%B9%99%ED%95%98%EB%8B%A4",
+          "ko": "식사 시간이 불규칙하다",
+          "en": "meal times are irregular",
+          "key": "v-3025bc4a5f3542",
+          "src": "assets/vocabulary/4a/u2/v-3025bc4a5f3542.jpg",
+          "alt": "Illustration of 식사 시간이 불규칙하다 — meal times are irregular.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%ED%98%88%EC%95%95%EC%9D%B4%20%EB%86%92%EC%95%84%EC%A7%80%EB%8B%A4",
+          "ko": "혈압이 높아지다",
+          "en": "one's blood pressure rises",
+          "key": "v-9d0caf346529f9",
+          "src": "assets/vocabulary/4a/u2/v-9d0caf346529f9.jpg",
+          "alt": "Illustration of 혈압이 높아지다 — one's blood pressure rises.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%8B%B9%EB%87%A8%EB%B3%91%EC%97%90%20%EA%B1%B8%EB%A6%AC%EB%8B%A4",
+          "ko": "당뇨병에 걸리다",
+          "en": "to develop diabetes",
+          "key": "v-4fd75127335966",
+          "src": "assets/vocabulary/4a/u2/v-4fd75127335966.jpg",
+          "alt": "Illustration of 당뇨병에 걸리다 — to develop diabetes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%B6%A9%EC%B9%98%EA%B0%80%20%EC%83%9D%EA%B8%B0%EB%8B%A4",
+          "ko": "충치가 생기다",
+          "en": "to have a cavity",
+          "key": "v-a556e8e1a0c05b",
+          "src": "assets/vocabulary/4a/u2/v-a556e8e1a0c05b.jpg",
+          "alt": "Illustration of 충치가 생기다 — to have a cavity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EB%B9%84%EB%A7%8C%EC%9D%B4%20%EB%90%98%EB%8B%A4",
+          "ko": "비만이 되다",
+          "en": "to become obese",
+          "key": "v-0798dffb7d5277",
+          "src": "assets/vocabulary/4a/u2/v-0798dffb7d5277.jpg",
+          "alt": "Illustration of 비만이 되다 — to become obese.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-standard-%EC%9C%84%EC%97%BC%EC%97%90%20%EA%B1%B8%EB%A6%AC%EB%8B%A4",
+          "ko": "위염에 걸리다",
+          "en": "to develop gastritis",
+          "key": "v-25ba94b03afd3b",
+          "src": "assets/vocabulary/4a/u2/v-25ba94b03afd3b.jpg",
+          "alt": "Illustration of 위염에 걸리다 — to develop gastritis.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%82%98%ED%8A%B8%EB%A5%A8",
+          "ko": "나트륨",
+          "en": "sodium",
+          "key": "v-d01a74549a7276",
+          "src": "assets/vocabulary/4a/u2/v-d01a74549a7276.jpg",
+          "alt": "Illustration of 나트륨 — sodium.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%8A%80%EA%B9%80",
+          "ko": "튀김",
+          "en": "fried food",
+          "key": "v-f2b57b7e1c1e1d",
+          "src": "assets/vocabulary/4a/u2/v-f2b57b7e1c1e1d.jpg",
+          "alt": "Illustration of 튀김 — fried food.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%B3%B6%EC%9D%8C",
+          "ko": "볶음",
+          "en": "stir-fry",
+          "key": "v-a5f1f44ef59115",
+          "src": "assets/vocabulary/4a/u2/v-a5f1f44ef59115.jpg",
+          "alt": "Illustration of 볶음 — stir-fry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%A0%93%EA%B0%88",
+          "ko": "젓갈",
+          "en": "salted seafood",
+          "key": "v-b9e7c09d0b1401",
+          "src": "assets/vocabulary/4a/u2/v-b9e7c09d0b1401.jpg",
+          "alt": "Illustration of 젓갈 — salted seafood.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%95%B4%EB%8B%B9%EB%90%98%EB%8B%A4",
+          "ko": "해당되다",
+          "en": "to be applicable",
+          "key": "v-25bd4e815389fb",
+          "src": "assets/vocabulary/4a/u2/v-25bd4e815389fb.jpg",
+          "alt": "Illustration of 해당되다 — to be applicable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%B9%BC%EB%9F%BC",
+          "ko": "칼럼",
+          "en": "column",
+          "key": "v-73fba176ad6e1d",
+          "src": "assets/vocabulary/4a/u2/v-73fba176ad6e1d.jpg",
+          "alt": "Illustration of 칼럼 — column.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%A0%9C%EB%95%8C",
+          "ko": "제때",
+          "en": "regular times",
+          "key": "v-534742db2728e5",
+          "src": "assets/vocabulary/4a/u2/v-534742db2728e5.jpg",
+          "alt": "Illustration of 제때 — regular times.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%98%84%EB%8C%80%EC%9D%B8",
+          "ko": "현대인",
+          "en": "modern people",
+          "key": "v-58ca0b61442df5",
+          "src": "assets/vocabulary/4a/u2/v-58ca0b61442df5.jpg",
+          "alt": "Illustration of 현대인 — modern people.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%87%8C",
+          "ko": "뇌",
+          "en": "brain",
+          "key": "v-91a03ed2cd423a",
+          "src": "assets/vocabulary/4a/u2/v-91a03ed2cd423a.jpg",
+          "alt": "Illustration of 뇌 — brain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%8B%9D%EC%9A%95",
+          "ko": "식욕",
+          "en": "appetite",
+          "key": "v-cd443c8b6fff25",
+          "src": "assets/vocabulary/4a/u2/v-cd443c8b6fff25.jpg",
+          "alt": "Illustration of 식욕 — appetite.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%9C%A1%EB%A5%98",
+          "ko": "육류",
+          "en": "meat",
+          "key": "v-2d0a74857a4427",
+          "src": "assets/vocabulary/4a/u2/v-2d0a74857a4427.jpg",
+          "alt": "Illustration of 육류 — meat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%A7%A4%EB%81%BC",
+          "ko": "매끼",
+          "en": "every meal",
+          "key": "v-420ffd7a571916",
+          "src": "assets/vocabulary/4a/u2/v-420ffd7a571916.jpg",
+          "alt": "Illustration of 매끼 — every meal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%A0%81%EB%8B%B9%ED%9E%88",
+          "ko": "적당히",
+          "en": "moderately",
+          "key": "v-1b9409194a75fa",
+          "src": "assets/vocabulary/4a/u2/v-1b9409194a75fa.jpg",
+          "alt": "Illustration of 적당히 — moderately.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%84%AD%EC%B7%A8%ED%95%98%EB%8B%A4",
+          "ko": "섭취하다",
+          "en": "to intake",
+          "key": "v-4f7f392ea00aa4",
+          "src": "assets/vocabulary/4a/u2/v-4f7f392ea00aa4.jpg",
+          "alt": "Illustration of 섭취하다 — to intake.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%81%BC",
+          "ko": "끼",
+          "en": "counting unit for meals",
+          "key": "v-f6c16eaf6357c1",
+          "src": "assets/vocabulary/4a/u2/v-f6c16eaf6357c1.jpg",
+          "alt": "Illustration of 끼 — counting unit for meals.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%95%98%EB%A3%A8%EC%B9%98",
+          "ko": "하루치",
+          "en": "one day's worth; a day's supply",
+          "key": "v-7707834a2df55f",
+          "src": "assets/vocabulary/4a/u2/v-7707834a2df55f-v2.jpg",
+          "alt": "Illustration of 하루치 — one day's worth; a day's supply.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%96%B4%EC%A9%94%20%EC%88%98%20%EC%97%86%EB%8B%A4",
+          "ko": "어쩔 수 없다",
+          "en": "to be unavoidable",
+          "key": "v-909603d12ef093",
+          "src": "assets/vocabulary/4a/u2/v-909603d12ef093.jpg",
+          "alt": "Illustration of 어쩔 수 없다 — to be unavoidable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%98%A4%EC%9D%B4",
+          "ko": "오이",
+          "en": "cucumber",
+          "key": "v-fd442ee3d3aee0",
+          "src": "assets/vocabulary/4a/u2/v-fd442ee3d3aee0.jpg",
+          "alt": "Illustration of 오이 — cucumber.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%9C%A0%EC%A7%80",
+          "ko": "유지",
+          "en": "maintenance",
+          "key": "v-29551396864057",
+          "src": "assets/vocabulary/4a/u2/v-29551396864057.jpg",
+          "alt": "Illustration of 유지 — maintenance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%97%B0%EA%B2%B0%ED%95%98%EB%8B%A4",
+          "ko": "연결하다",
+          "en": "to connect",
+          "key": "v-608393bff374e7",
+          "src": "assets/vocabulary/4a/u2/v-608393bff374e7.jpg",
+          "alt": "Illustration of 연결하다 — to connect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%97%B4%EB%9F%89",
+          "ko": "열량",
+          "en": "calories",
+          "key": "v-874e35a655e907",
+          "src": "assets/vocabulary/4a/u2/v-874e35a655e907.jpg",
+          "alt": "Illustration of 열량 — calories.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EB%8B%B9%EB%A5%98",
+          "ko": "당류",
+          "en": "sugars",
+          "key": "v-2faab0ea4f95e9",
+          "src": "assets/vocabulary/4a/u2/v-2faab0ea4f95e9.jpg",
+          "alt": "Illustration of 당류 — sugars.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EA%B6%8C%EC%9E%A5%EB%9F%89",
+          "ko": "권장량",
+          "en": "recommended amount",
+          "key": "v-b93432ec5594f0",
+          "src": "assets/vocabulary/4a/u2/v-b93432ec5594f0.jpg",
+          "alt": "Illustration of 권장량 — recommended amount.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%8C%A5%EB%B9%99%EC%88%98",
+          "ko": "팥빙수",
+          "en": "red bean shaved ice",
+          "key": "v-2aceffe338b648",
+          "src": "assets/vocabulary/4a/u2/v-2aceffe338b648.jpg",
+          "alt": "Illustration of 팥빙수 — red bean shaved ice.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%A7%9C%EC%9E%A5%EB%A9%B4",
+          "ko": "짜장면",
+          "en": "black bean sauce noodles",
+          "key": "v-43ae3524f43075",
+          "src": "assets/vocabulary/4a/u2/v-43ae3524f43075.jpg",
+          "alt": "Illustration of 짜장면 — black bean sauce noodles.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%8F%AC%EC%8A%A4%ED%84%B0",
+          "ko": "포스터",
+          "en": "poster",
+          "key": "v-c379a720b0919a",
+          "src": "assets/vocabulary/4a/u2/v-c379a720b0919a.jpg",
+          "alt": "Illustration of 포스터 — poster.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EA%B2%BD%EA%B3%A0",
+          "ko": "경고",
+          "en": "warning",
+          "key": "v-a525572718ba71",
+          "src": "assets/vocabulary/4a/u2/v-a525572718ba71.jpg",
+          "alt": "Illustration of 경고 — warning.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C",
+          "ko": "탄산음료",
+          "en": "carbonated drink (soda)",
+          "key": "v-8c8cb998ddc21a",
+          "src": "assets/vocabulary/4a/u2/v-8c8cb998ddc21a.jpg",
+          "alt": "Illustration of 탄산음료 — carbonated drink (soda).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%86%8C%EB%A7%A4",
+          "ko": "소매",
+          "en": "sleeve",
+          "key": "v-5fbced50c3361e",
+          "src": "assets/vocabulary/4a/u2/v-5fbced50c3361e.jpg",
+          "alt": "Illustration of 소매 — sleeve.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EA%B0%80%EB%A6%AC%EB%8B%A4",
+          "ko": "가리다",
+          "en": "to cover",
+          "key": "v-c74a716399fa1c",
+          "src": "assets/vocabulary/4a/u2/v-c74a716399fa1c.jpg",
+          "alt": "Illustration of 가리다 — to cover.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EA%B0%9C%EB%B4%89%ED%95%98%EB%8B%A4",
+          "ko": "개봉하다",
+          "en": "to release a film; to open in theaters",
+          "key": "v-939a5382c535bf",
+          "src": "assets/vocabulary/4a/u2/v-939a5382c535bf-v2.jpg",
+          "alt": "Illustration of 개봉하다 — to release a film; to open in theaters.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%8B%9C%EC%B0%A8",
+          "ko": "시차",
+          "en": "time difference",
+          "key": "v-2bf4a84b8b5dd7",
+          "src": "assets/vocabulary/4a/u2/v-2bf4a84b8b5dd7.jpg",
+          "alt": "Illustration of 시차 — time difference.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%91%9C%EC%A0%95",
+          "ko": "표정",
+          "en": "facial expression",
+          "key": "v-6be69e2ba4e6fb",
+          "src": "assets/vocabulary/4a/u2/v-6be69e2ba4e6fb.jpg",
+          "alt": "Illustration of 표정 — facial expression.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%98%88%EA%B4%80",
+          "ko": "혈관",
+          "en": "blood vessel",
+          "key": "v-a81afaa60bce02",
+          "src": "assets/vocabulary/4a/u2/v-a81afaa60bce02.jpg",
+          "alt": "Illustration of 혈관 — blood vessel.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%A7%88%EB%B3%91",
+          "ko": "질병",
+          "en": "disease",
+          "key": "v-fea0abbbc775bb",
+          "src": "assets/vocabulary/4a/u2/v-fea0abbbc775bb.jpg",
+          "alt": "Illustration of 질병 — disease.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%ED%98%B8%EC%86%8C%ED%95%98%EB%8B%A4",
+          "ko": "호소하다",
+          "en": "to complain of symptoms or distress",
+          "key": "v-e80b2c11013bed",
+          "src": "assets/vocabulary/4a/u2/v-e80b2c11013bed.jpg",
+          "alt": "Illustration of 호소하다 — to complain of symptoms or distress.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%88%98%EB%A9%B4%20%EC%9E%A5%EC%95%A0",
+          "ko": "수면 장애",
+          "en": "sleep disorder",
+          "key": "v-8853798bc89056",
+          "src": "assets/vocabulary/4a/u2/v-8853798bc89056.jpg",
+          "alt": "Illustration of 수면 장애 — sleep disorder.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%88%98%EC%84%A0%EB%B9%84",
+          "ko": "수선비",
+          "en": "repair fee",
+          "key": "v-13730efa8c2541",
+          "src": "assets/vocabulary/4a/u2/v-13730efa8c2541.jpg",
+          "alt": "Illustration of 수선비 — repair fee.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u2-hard-%EC%95%BC%EA%B7%BC",
+          "ko": "야근",
+          "en": "working overtime",
+          "key": "v-33b257da5b102f",
+          "src": "assets/vocabulary/4a/u2/v-33b257da5b102f.jpg",
+          "alt": "Illustration of 야근 — working overtime.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
