@@ -558,3 +558,17 @@ The new announcement retains the user-approved 6A missing-workbook-page-42 notic
   108 4A chapter/language/viewport states plus the 60 existing image/locale states.
 - This release adds 4A translations and study-meaning corrections. Its image expansion
   remains local and incomplete;4Aimages are not yet enabled in production.
+
+## Further 4A context corrections (2026-12-06)
+
+- Clarified seven more study meanings while reviewing illustrations: 하루치 is a
+  day's supply, 개봉하다 is releasing a film, 흐름 is the sequence of events,
+  맺다 and 부딪히다 concern relationships, 불리다 means being known by a title,
+  and 코스 is a travel route. Original source glosses and card IDs are retained.
+- Korean question cues now expose the intended context. The three translations
+  of 부딪히다 describe disagreement rather than a physical collision.
+- Film release and event opening cannot appear as competing answers, including
+  saved questions using the previous film-release gloss. Valid release/open
+  synonyms are accepted without accepting the unrelated meaning of unwrapping.
+- Validation: 190 automated tests pass, including fresh and saved questions,
+  plus independent code and language review. 4A illustrations remain in progress.

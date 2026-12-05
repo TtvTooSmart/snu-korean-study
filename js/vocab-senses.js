@@ -22,5 +22,6 @@ export const ambiguityGroups=[
  {"key":"regional-dialect","directions":["ko","en"],"senses":["방언\u0000dialect","사투리\u0000regional dialect"]},
  {"key":"look-back","directions":["ko","en"],"senses":["돌이켜 보다\u0000to look back","회고하다\u0000to look back on"]},
  {"key":"square-adjectives","directions":["ko","en"],"senses":["네모나다\u0000to be squared","네모나다\u0000to be square","네모반듯하다\u0000to be square"]},
- {"key":"make-excuse","directions":["ko","en"],"senses":["구실을 만들다\u0000to come up with an excuse","변명하다\u0000to make an excuse","핑곗거리를 만들다\u0000to make an excuse"]}
+ {"key":"make-excuse","directions":["ko","en"],"senses":["구실을 만들다\u0000to come up with an excuse","변명하다\u0000to make an excuse","핑곗거리를 만들다\u0000to make an excuse"]},
+ {"key":"film-and-event-opening","directions":["ko","en"],"senses":["개봉하다\u0000to release a film; to open in theaters","개막하다\u0000to open","개봉하다\u0000to release"]}
 ];

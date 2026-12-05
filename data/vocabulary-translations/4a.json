@@ -1470,7 +1470,7 @@
     {
       "id": "4a-u2-hard-%ED%95%98%EB%A3%A8%EC%B9%98",
       "ko": "하루치",
-      "en": "one day's proportion",
+      "en": "one day's worth; a day's supply",
       "translations": {
         "vi": "lượng dùng trong một ngày",
         "zh": "一天的量",
@@ -1620,7 +1620,7 @@
     {
       "id": "4a-u2-hard-%EA%B0%9C%EB%B4%89%ED%95%98%EB%8B%A4",
       "ko": "개봉하다",
-      "en": "to release",
+      "en": "to release a film; to open in theaters",
       "translations": {
         "vi": "công chiếu/phát hành phim",
         "zh": "上映",
@@ -1980,7 +1980,7 @@
     {
       "id": "4a-u3-hard-%ED%9D%90%EB%A6%84",
       "ko": "흐름",
-      "en": "flow",
+      "en": "flow; sequence of events",
       "translations": {
         "vi": "dòng chảy/diễn biến",
         "zh": "流动/脉络",
@@ -2360,17 +2360,17 @@
     {
       "id": "4a-u3-hard-%EB%B6%80%EB%94%AA%ED%9E%88%EB%8B%A4",
       "ko": "부딪히다",
-      "en": "to bump into",
+      "en": "to clash with others; to encounter friction",
       "translations": {
-        "vi": "va vào",
-        "zh": "碰撞",
-        "ru": "столкнуться"
+        "vi": "bất đồng; va chạm ý kiến",
+        "zh": "意见冲突；发生摩擦",
+        "ru": "сталкиваться во мнениях; вступать в противоречие"
       }
     },
     {
       "id": "4a-u3-hard-%EB%A7%BA%EB%8B%A4",
       "ko": "맺다",
-      "en": "to form",
+      "en": "to form; to establish a relationship",
       "translations": {
         "vi": "thiết lập/kết thành",
         "zh": "建立/缔结",
@@ -2550,7 +2550,7 @@
     {
       "id": "4a-u3-hard-%EB%B6%88%EB%A6%AC%EB%8B%A4",
       "ko": "불리다",
-      "en": "to be called",
+      "en": "to be known as; to be called by a name or title",
       "translations": {
         "vi": "được gọi là",
         "zh": "被称为",
@@ -3820,7 +3820,7 @@
     {
       "id": "4a-u5-hard-%EC%BD%94%EC%8A%A4",
       "ko": "코스",
-      "en": "course",
+      "en": "travel route; itinerary; course",
       "translations": {
         "vi": "tuyến/lộ trình",
         "zh": "路线",

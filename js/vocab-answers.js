@@ -4,6 +4,7 @@ import {meaning,studyLanguages} from './vocab-language.js';
 // Answer equivalence is narrower than distractor exclusion. These forward aliases
 // were reviewed per Korean sense; they must never imply reverse equivalence.
 const forward={
+ '개봉하다':['to release a film','to open in theaters','to release','to open'],
  '저기':['there','over there'], '거기':['there','there by you'],
  '한국 사람':['Korean','a Korean','Korean person'], '한국어':['Korean','Korean language'],
  '예매하다':['to book','to reserve','to book a ticket','to buy a ticket in advance'],
@@ -54,13 +55,22 @@ const reverseGroups=[
  ['예술을 누리다','예술을 향유하다','예술을 즐기다'], ['방언','사투리'],
  ['돌이켜 보다','돌이켜보다','회고하다']
 ];
+const promptCues={
+ '부르다\0to call':{ko:'사람을 부르다',en:'to call someone over'},
+ '한국 사람\0Korean':{en:'Korean person'},
+ '개봉하다\0to release a film; to open in theaters':{ko:'영화를 개봉하다',en:'to release a film'},
+ '개봉하다\0to release':{ko:'영화를 개봉하다',en:'to release a film'},
+ '개막하다\0to open':{ko:'행사가 개막하다',en:'to open an event or performance'},
+ '흐름\0flow; sequence of events':{ko:'사건의 흐름'},
+ '맺다\0to form; to establish a relationship':{ko:'관계를 맺다'},
+ '부딪히다\0to clash with others; to encounter friction':{ko:'다른 사람과 의견이 부딪히다'},
+ '불리다\0to be known as; to be called by a name or title':{ko:'작가라고 불리다'},
+ '코스\0travel route; itinerary; course':{ko:'여행 코스'}
+};
 export function vocabularyPrompt(card,reverse,language='en'){
- if(!reverse)return card.ko==='부르다'&&card.en==='to call'?'사람을 부르다':card.ko;
- if(language==='en'){
-  if(card.ko==='한국 사람'&&card.en==='Korean')return 'Korean person';
-  if(card.ko==='부르다'&&card.en==='to call')return 'to call someone over';
- }
- return meaning(card,language);
+ const cue=promptCues[card.ko+'\0'+card.en];
+ if(!reverse)return cue?.ko||card.ko;
+ return language==='en'&&cue?.en||meaning(card,language);
 }
 export function acceptedVocabularyAnswer(card,reverse=false,language='en'){
  let values;

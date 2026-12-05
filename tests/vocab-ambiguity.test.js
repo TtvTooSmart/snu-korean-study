@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {buildChoices,vocabChoiceView,vocabView,matches} from '../js/quiz-vocab.js';
-import {createLearnSession,startLearnPractice,answerLearnQuestion} from '../js/learn-session.js';
+import {createLearnSession,startLearnPractice,answerLearnQuestion,refreshLearnContent} from '../js/learn-session.js';
 import {meaningAliases} from '../js/vocab-ambiguity.js';
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));
 const fixtures=read('./fixtures/vocab-ambiguities.json');
@@ -65,4 +65,24 @@ test('optional parenthesis normalization preserves negation and sense qualifiers
  assert.ok(!meaningAliases('(안) 하다','ko').has('하다'));
  assert.ok(!meaningAliases('to ask (honorific)').has('to ask'));
  assert.ok(meaningAliases('(over) there').has('there'));
+});
+test('film release and event opening use contextual prompts and cannot compete as generic open',()=>{
+ const pool=pools['4a'],film=pool.find(c=>c.ko==='개봉하다'),event=pool.find(c=>c.ko==='개막하다');
+ for(const direction of ['ko','en']){
+  const choices=buildChoices(film,pool,direction,seeded(32));
+  assert.ok(!choices.includes(direction==='ko'?event.en:event.ko));
+ }
+ assert.ok(vocabView(film,'ko',true,esc).html.includes('영화를 개봉하다'));
+ assert.ok(vocabView(event,'en',true,esc).html.includes('to open an event or performance'));
+ const answer=vocabView(film,'ko',true,esc).acceptedAnswer;
+ assert.equal(matches('to release',answer),true);assert.equal(matches('to unwrap',answer),false);
+});
+test('saved film-release cards receive context in both directions and resumed Learn',()=>{
+ const current=pools['4a'].find(c=>c.ko==='개봉하다'),legacy={...current,en:'to release'};
+ assert.ok(vocabView(legacy,'ko',true,esc).html.includes('영화를 개봉하다'));
+ assert.ok(vocabView(legacy,'en',true,esc).html.includes('to release a film'));
+ const saved=startLearnPractice(createLearnSession([legacy]));saved.question.prompt='개봉하다';
+ const resumed=refreshLearnContent(saved,[current],'en');
+ assert.equal(resumed.question.prompt,'영화를 개봉하다');
+ assert.equal(answerLearnQuestion(resumed,'to release a film').record.correct,true);
 });

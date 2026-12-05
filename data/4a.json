@@ -3562,7 +3562,7 @@
         {
           "id": "4a-u2-hard-%ED%95%98%EB%A3%A8%EC%B9%98",
           "ko": "하루치",
-          "en": "one day's proportion",
+          "en": "one day's worth; a day's supply",
           "difficulty": "hard",
           "sourceType": "student-book",
           "sourcePage": 49,
@@ -3907,7 +3907,7 @@
         {
           "id": "4a-u2-hard-%EA%B0%9C%EB%B4%89%ED%95%98%EB%8B%A4",
           "ko": "개봉하다",
-          "en": "to release",
+          "en": "to release a film; to open in theaters",
           "difficulty": "hard",
           "sourceType": "workbook",
           "sourcePage": 33,
@@ -4859,7 +4859,7 @@
         {
           "id": "4a-u3-hard-%ED%9D%90%EB%A6%84",
           "ko": "흐름",
-          "en": "flow",
+          "en": "flow; sequence of events",
           "difficulty": "hard",
           "sourceType": "student-book",
           "sourcePage": 61,
@@ -5733,7 +5733,7 @@
         {
           "id": "4a-u3-hard-%EB%B6%80%EB%94%AA%ED%9E%88%EB%8B%A4",
           "ko": "부딪히다",
-          "en": "to bump into",
+          "en": "to clash with others; to encounter friction",
           "difficulty": "hard",
           "sourceType": "student-book",
           "sourcePage": 65,
@@ -5756,7 +5756,7 @@
         {
           "id": "4a-u3-hard-%EB%A7%BA%EB%8B%A4",
           "ko": "맺다",
-          "en": "to form",
+          "en": "to form; to establish a relationship",
           "difficulty": "hard",
           "sourceType": "student-book",
           "sourcePage": 65,
@@ -6170,7 +6170,7 @@
         {
           "id": "4a-u3-hard-%EB%B6%88%EB%A6%AC%EB%8B%A4",
           "ko": "불리다",
-          "en": "to be called",
+          "en": "to be known as; to be called by a name or title",
           "difficulty": "hard",
           "sourceType": "workbook",
           "sourcePage": 54,
@@ -9403,7 +9403,7 @@
         {
           "id": "4a-u5-hard-%EC%BD%94%EC%8A%A4",
           "ko": "코스",
-          "en": "course",
+          "en": "travel route; itinerary; course",
           "difficulty": "hard",
           "sourceType": "student-book",
           "sourcePage": 93,
