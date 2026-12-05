@@ -3238,7 +3238,7 @@
             {
               "id": "5a-u1-g2-q1",
               "type": "mcq",
-              "prompt": "Introduce a choice when asked to name one: 추천할 책을 한 권 꼽___ 이 소설을 들고 싶어요.",
+              "prompt": "Use the shortened form of 꼽으라고 하면: 추천할 책을 한 권 꼽___ 이 소설을 들고 싶어요.",
               "choices": [
                 "으려면",
                 "는다면",
@@ -3246,7 +3246,7 @@
                 "은 나머지"
               ],
               "answer": "으라면",
-              "explanation": "V-(으)라면 contracts -(으)라고 하면 and introduces a response to a request or instruction."
+              "explanation": "꼽으라면 contracts 꼽으라고 하면, explicitly referring to being asked or told to choose. 꼽는다면 only means if I were to choose."
             },
             {
               "id": "5a-u1-g2-q2",

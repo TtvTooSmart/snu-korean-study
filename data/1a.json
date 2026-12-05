@@ -1482,7 +1482,7 @@
         {
           "id": "1a-u1-hard-%EC%98%81%EA%B5%AD",
           "ko": "영국",
-          "en": "England",
+          "en": "United Kingdom",
           "difficulty": "hard",
           "sourceType": "workbook",
           "sourcePage": 25,
@@ -1543,7 +1543,7 @@
             {
               "id": "1a-u1-g2-q1",
               "type": "mcq",
-              "prompt": "Complete the positive introduction: 저는 요리사___ .",
+              "prompt": "Use the shortened polite ending: 저는 요리사___ .",
               "choices": [
                 "이에요",
                 "이예요",
@@ -1551,14 +1551,14 @@
                 "에요"
               ],
               "answer": "예요",
-              "explanation": "Use 예요 after a vowel-ending noun and 이에요 after a noun with a final consonant."
+              "explanation": "After a vowel-ending noun, 예요 is the usual shortened form of 이에요. This question asks for the shortened form; the uncontracted 이에요 is also standard."
             },
             {
               "id": "1a-u1-g2-q2",
               "type": "fill",
               "prompt": "Complete the positive introduction: 저는 학생___ .",
               "answer": "이에요",
-              "explanation": "Use 예요 after a vowel-ending noun and 이에요 after a noun with a final consonant."
+              "explanation": "학생 ends in a consonant, so attach 이에요. After a vowel-ending noun, 예요 is the usual shortened form of 이에요."
             }
           ]
         },
@@ -7502,7 +7502,7 @@
         {
           "id": "1a-u6-hard-%EC%A0%90%EC%8B%AC",
           "ko": "점심",
-          "en": "afternoon",
+          "en": "noon",
           "difficulty": "hard",
           "sourceType": "student-book",
           "sourcePage": 103,
@@ -8302,7 +8302,7 @@
         {
           "id": "1a-u6-hard-%EB%B0%94%EB%8B%A4",
           "ko": "바다",
-          "en": "beach",
+          "en": "sea",
           "difficulty": "hard",
           "sourceType": "student-book",
           "sourcePage": 111,

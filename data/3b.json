@@ -1467,7 +1467,7 @@
             {
               "id": "3b-u10-g2-q1",
               "type": "mcq",
-              "prompt": "컴퓨터가 느리면 다시 시작하___?\nTarget grammar: -지 그래요? — suggest doing something.",
+              "prompt": "Give a polite suggestion: 컴퓨터가 느리면 다시 시작하___?\nTarget grammar: -지 그래요? — suggest doing something.",
               "choices": [
                 "는 중이에요",
                 "ㄴ 적이 있어요",
@@ -1475,7 +1475,7 @@
                 "고 있어요"
               ],
               "answer": "지 그래요",
-              "explanation": "Use this ending to suggest an action."
+              "explanation": "The cue asks for a suggestion, so use -지 그래요? The other progressive forms ask about an action in progress."
             },
             {
               "id": "3b-u10-g2-q2",
@@ -2481,7 +2481,7 @@
             {
               "id": "3b-u11-g1-q1",
               "type": "mcq",
-              "prompt": "집에 도착하___ 열쇠가 없었어요.\nTarget grammar: -고 보니 — realize after doing.",
+              "prompt": "You realized this only after arriving home: 집에 도착하___ 열쇠가 없었어요.\nTarget grammar: -고 보니 — realize after doing.",
               "choices": [
                 "기 위해",
                 "려고",
@@ -2489,7 +2489,7 @@
                 "고 보니"
               ],
               "answer": "고 보니",
-              "explanation": "The realization occurs after arriving."
+              "explanation": "Use -고 보니 for discovering something after an action. The cue rules out the timeline before arriving."
             },
             {
               "id": "3b-u11-g1-q2",
@@ -2562,7 +2562,7 @@
             {
               "id": "3b-u11-g4-q1",
               "type": "mcq",
-              "prompt": "한국 역사___ 발표할 거예요.\nTarget grammar: 에 대해(서) / 에 대한 — about;regarding.",
+              "prompt": "State what the presentation is about: 한국 역사___ 발표할 거예요.\nTarget grammar: 에 대해(서) / 에 대한 — about;regarding.",
               "choices": [
                 "에 대해",
                 "까지",
@@ -2570,7 +2570,7 @@
                 "처럼"
               ],
               "answer": "에 대해",
-              "explanation": "에 대해 marks the topic of the presentation."
+              "explanation": "에 대해 identifies the topic. 까지 would mean even Korean history, which is not the requested meaning."
             },
             {
               "id": "3b-u11-g4-q2",
@@ -3633,11 +3633,11 @@
               "choices": [
                 "쉬게",
                 "쉴",
-                "쉬는",
+                "쉰다",
                 "쉬던"
               ],
               "answer": "쉴",
-              "explanation": "This pattern expresses having no chance to consider an action."
+              "explanation": "쉴 is the attributive form required in -(으)ㄹ 생각도 못 하다. 쉰다 is a sentence-ending form and cannot directly modify 생각."
             },
             {
               "id": "3b-u12-g3-q2",
@@ -3656,7 +3656,7 @@
             {
               "id": "3b-u12-g4-q1",
               "type": "mcq",
-              "prompt": "중요한 메일을 지워 ___.\nTarget grammar: -아/어 버리다 — finish completely, often with regret or relief.",
+              "prompt": "Regret accidentally deleting the email: 중요한 메일을 지워 ___.\nTarget grammar: -아/어 버리다 — finish completely, often with regret or relief.",
               "choices": [
                 "버렸어요",
                 "있어요",
@@ -3664,7 +3664,7 @@
                 "야 해요"
               ],
               "answer": "버렸어요",
-              "explanation": "The deletion is completed and regrettable."
+              "explanation": "-아/어 버리다 expresses the completed action with regret here. The cue is a past event, not a request to try deleting something."
             },
             {
               "id": "3b-u12-g4-q2",
@@ -4827,7 +4827,7 @@
             {
               "id": "3b-u13-g1-q1",
               "type": "mcq",
-              "prompt": "한국어를 잘하___ 멀었어요.\nTarget grammar: -(으)려면 멀었다 — still have a long way to go before.",
+              "prompt": "You have not yet reached the goal of speaking Korean well: 한국어를 잘하___ 멀었어요.\nTarget grammar: -(으)려면 멀었다 — still have a long way to go before.",
               "choices": [
                 "더니",
                 "지만",
@@ -4835,7 +4835,7 @@
                 "려면"
               ],
               "answer": "려면",
-              "explanation": "The goal of speaking well is still far away."
+              "explanation": "-(으)려면 멀었다 says there is still a long way to go before reaching the stated goal."
             },
             {
               "id": "3b-u13-g1-q2",
@@ -4908,7 +4908,7 @@
             {
               "id": "3b-u13-g4-q1",
               "type": "mcq",
-              "prompt": "내용을 모르지만 아는 ___ 했어요.\nTarget grammar: -는 척하다 / -(으)ㄴ 척하다 / 인 척하다 — pretend to be or do.",
+              "prompt": "You pretended to know the contents: 내용을 모르지만 아는 ___ 했어요.\nTarget grammar: -는 척하다 / -(으)ㄴ 척하다 / 인 척하다 — pretend to be or do.",
               "choices": [
                 "척",
                 "동안",
@@ -4916,7 +4916,7 @@
                 "만큼"
               ],
               "answer": "척",
-              "explanation": "아는 척하다 means pretend to know."
+              "explanation": "-는 척하다 expresses pretending. 아는 만큼 했어요 would mean doing as much as one knows, not pretending."
             },
             {
               "id": "3b-u13-g4-q2",
@@ -7102,7 +7102,7 @@
             {
               "id": "3b-u15-g2-q1",
               "type": "mcq",
-              "prompt": "시간이 없으면 빵___ 먹어요.\nTarget grammar: (이)라도 — at least;something as an alternative.",
+              "prompt": "Settle for bread as a fallback meal: 시간이 없으면 빵___ 먹어요.\nTarget grammar: (이)라도 — at least;something as an alternative.",
               "choices": [
                 "까지",
                 "에게",
@@ -7110,7 +7110,7 @@
                 "부터"
               ],
               "answer": "이라도",
-              "explanation": "Suggests bread as a readily available alternative."
+              "explanation": "(이)라도 presents an acceptable fallback. 부터 would specify what to eat first instead."
             },
             {
               "id": "3b-u15-g2-q2",
@@ -7129,7 +7129,7 @@
             {
               "id": "3b-u15-g3-q1",
               "type": "mcq",
-              "prompt": "숙제를 하___ 친구를 못 만났어요.\nTarget grammar: -느라(고) — because of doing an activity.",
+              "prompt": "Doing homework prevented the meeting: 숙제를 하___ 친구를 못 만났어요.\nTarget grammar: -느라(고) — because of doing an activity.",
               "choices": [
                 "고 나서",
                 "느라고",
@@ -7137,7 +7137,7 @@
                 "기 위해"
               ],
               "answer": "느라고",
-              "explanation": "The activity prevents another action."
+              "explanation": "-느라고 links being occupied with an action to the resulting inability to do something else."
             },
             {
               "id": "3b-u15-g3-q2",
@@ -8191,7 +8191,7 @@
             {
               "id": "3b-u16-g4-q1",
               "type": "mcq",
-              "prompt": "시간이 날 때 ___ 전화하세요.\nTarget grammar: 누구든(지), 언제든(지), 어디든(지), 무엇이든(지) — anyone;anytime;anywhere;anything.",
+              "prompt": "Say the time of calling does not matter: 시간이 날 때 ___ 전화하세요.\nTarget grammar: 누구든(지), 언제든(지), 어디든(지), 무엇이든(지) — anyone;anytime;anywhere;anything.",
               "choices": [
                 "언제든지",
                 "누구든지",
@@ -8199,7 +8199,7 @@
                 "무엇이든지"
               ],
               "answer": "언제든지",
-              "explanation": "언제든지 refers to any time."
+              "explanation": "언제든지 means anytime. The cue is about time, not who calls or where they call."
             },
             {
               "id": "3b-u16-g4-q2",
@@ -9264,7 +9264,7 @@
             {
               "id": "3b-u17-g1-q1",
               "type": "mcq",
-              "prompt": "지금 막 점심을 먹으려던 ___이에요.\nTarget grammar: -(으)려던 참이다 — was just about to.",
+              "prompt": "Describe what you personally were just about to do: 저는 지금 막 점심을 먹으려던 ___이에요.\nTarget grammar: -(으)려던 참이다 — was just about to.",
               "choices": [
                 "척",
                 "모양",
@@ -9272,7 +9272,7 @@
                 "참"
               ],
               "answer": "참",
-              "explanation": "Describes an action one was just about to do."
+              "explanation": "-(으)려던 참이다 reports what the speaker was just about to do. 모양 would express an inference instead."
             },
             {
               "id": "3b-u17-g1-q2",

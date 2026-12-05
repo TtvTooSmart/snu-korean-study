@@ -58,7 +58,8 @@ test('1A merges matching meanings but preserves chapter and sense boundaries',()
   const noraebang=cards.filter(c=>c.unit===6&&c.ko==='노래방');
   assert.equal(noraebang.length,1);
   assert.deepEqual(noraebang[0].sources.map(s=>[s.sourceType,s.sourcePage]),[['student-book',106],['workbook',123]]);
-  assert.deepEqual(cards.filter(c=>c.unit===6&&c.ko==='점심').map(c=>c.en),['afternoon','lunch']);
+  assert.deepEqual(cards.filter(c=>c.unit===6&&c.ko==='점심').map(c=>c.en),['noon','lunch']);
+  assert.equal(cards.find(c=>c.unit===6&&c.ko==='점심'&&c.en==='noon').sources[0].gloss,'afternoon');
   assert.ok(cards.some(c=>c.unit===2&&c.ko==='우리'&&c.en==='our'));
   assert.ok(cards.some(c=>c.unit===4&&c.ko==='우리'&&c.en==='we'));
   for(const unit of book.units)for(const level of ['standard','hard']){
