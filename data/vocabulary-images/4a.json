@@ -2761,6 +2761,778 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
+      "unit": 5,
+      "title": "여행의 즐거움",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u5-standard-%EB%88%88%EA%BD%83%EC%9D%B4%20%ED%94%BC%EB%8B%A4",
+          "ko": "눈꽃이 피다",
+          "en": "snow settles on branches like blossoms",
+          "key": "v-f145ca035f0685",
+          "src": "assets/vocabulary/4a/u5/v-f145ca035f0685.jpg",
+          "alt": "Illustration of 눈꽃이 피다 — snow settles on branches like blossoms.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%8B%A8%ED%92%8D%EC%9E%8E%EC%9D%B4%20%EB%96%A8%EC%96%B4%EC%A7%80%EB%8B%A4",
+          "ko": "단풍잎이 떨어지다",
+          "en": "autumn leaves fall",
+          "key": "v-1d783fbb1e1719",
+          "src": "assets/vocabulary/4a/u5/v-1d783fbb1e1719.jpg",
+          "alt": "Illustration of 단풍잎이 떨어지다 — autumn leaves fall.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%ED%95%B4%EA%B0%80%20%EB%9C%A8%EB%8B%A4",
+          "ko": "해가 뜨다",
+          "en": "sun rises",
+          "key": "v-85e3a95e2a2d7d",
+          "src": "assets/vocabulary/4a/u5/v-85e3a95e2a2d7d.jpg",
+          "alt": "Illustration of 해가 뜨다 — sun rises.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%8B%AC%EC%9D%B4%20%EB%9C%A8%EB%8B%A4",
+          "ko": "달이 뜨다",
+          "en": "moon rises",
+          "key": "v-abd5b5db48351c",
+          "src": "assets/vocabulary/4a/u5/v-abd5b5db48351c.jpg",
+          "alt": "Illustration of 달이 뜨다 — moon rises.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%B3%84%EC%9D%B4%20%EB%9C%A8%EB%8B%A4",
+          "ko": "별이 뜨다",
+          "en": "star rises",
+          "key": "v-b40e9bfedf28fc",
+          "src": "assets/vocabulary/4a/u5/v-b40e9bfedf28fc.jpg",
+          "alt": "Illustration of 별이 뜨다 — star rises.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%B3%84%EC%9D%B4%20%EC%A7%80%EB%8B%A4",
+          "ko": "별이 지다",
+          "en": "star sets",
+          "key": "v-1c36a63fa2b611",
+          "src": "assets/vocabulary/4a/u5/v-1c36a63fa2b611-v2.jpg",
+          "alt": "Illustration of 별이 지다 — star sets.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%ED%95%B4%EA%B0%80%20%EC%A7%80%EB%8B%A4",
+          "ko": "해가 지다",
+          "en": "sun sets",
+          "key": "v-7a259a008b5248",
+          "src": "assets/vocabulary/4a/u5/v-7a259a008b5248.jpg",
+          "alt": "Illustration of 해가 지다 — sun sets.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%8B%AC%EC%9D%B4%20%EC%A7%80%EB%8B%A4",
+          "ko": "달이 지다",
+          "en": "moon sets",
+          "key": "v-62adcb115e7e59",
+          "src": "assets/vocabulary/4a/u5/v-62adcb115e7e59.jpg",
+          "alt": "Illustration of 달이 지다 — moon sets.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%8B%AC%EB%B9%9B%EC%9D%B4%20%EB%B9%84%EC%B9%98%EB%8B%A4",
+          "ko": "달빛이 비치다",
+          "en": "moonlight shines",
+          "key": "v-12a570ea373ed2",
+          "src": "assets/vocabulary/4a/u5/v-12a570ea373ed2.jpg",
+          "alt": "Illustration of 달빛이 비치다 — moonlight shines.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%ED%96%87%EB%B9%9B%EC%9D%B4%20%EB%B9%84%EC%B9%98%EB%8B%A4",
+          "ko": "햇빛이 비치다",
+          "en": "sunlight shines",
+          "key": "v-4b7fb019eae184",
+          "src": "assets/vocabulary/4a/u5/v-4b7fb019eae184.jpg",
+          "alt": "Illustration of 햇빛이 비치다 — sunlight shines.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%85%B8%EB%9E%97%EA%B2%8C%20%EB%AC%BC%EB%93%A4%EB%8B%A4",
+          "ko": "노랗게 물들다",
+          "en": "to turn yellow (of leaves)",
+          "key": "v-33827612b8f67e",
+          "src": "assets/vocabulary/4a/u5/v-33827612b8f67e.jpg",
+          "alt": "Illustration of 노랗게 물들다 — to turn yellow (of leaves).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%B9%A8%EA%B0%9B%EA%B2%8C%20%EB%AC%BC%EB%93%A4%EB%8B%A4",
+          "ko": "빨갛게 물들다",
+          "en": "to turn red (of leaves)",
+          "key": "v-67889da818ddb3",
+          "src": "assets/vocabulary/4a/u5/v-67889da818ddb3.jpg",
+          "alt": "Illustration of 빨갛게 물들다 — to turn red (of leaves).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EA%BD%83%EC%9C%BC%EB%A1%9C%20%EA%B0%80%EB%93%9D%ED%95%98%EB%8B%A4",
+          "ko": "꽃으로 가득하다",
+          "en": "to be full of flowers",
+          "key": "v-1527561ce76c82",
+          "src": "assets/vocabulary/4a/u5/v-1527561ce76c82.jpg",
+          "alt": "Illustration of 꽃으로 가득하다 — to be full of flowers.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%B3%84%EB%A1%9C%20%EA%B0%80%EB%93%9D%ED%95%98%EB%8B%A4",
+          "ko": "별로 가득하다",
+          "en": "to be full of stars",
+          "key": "v-6309c13abb9c71",
+          "src": "assets/vocabulary/4a/u5/v-6309c13abb9c71.jpg",
+          "alt": "Illustration of 별로 가득하다 — to be full of stars.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%B6%88%EB%B9%9B%EC%9D%B4%20%EB%B0%98%EC%A7%9D%EA%B1%B0%EB%A6%AC%EB%8B%A4",
+          "ko": "불빛이 반짝거리다",
+          "en": "lights twinkle",
+          "key": "v-476fa947b9969e",
+          "src": "assets/vocabulary/4a/u5/v-476fa947b9969e.jpg",
+          "alt": "Illustration of 불빛이 반짝거리다 — lights twinkle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%B3%84%EB%B9%9B%EC%9D%B4%20%EB%B0%98%EC%A7%9D%EA%B1%B0%EB%A6%AC%EB%8B%A4",
+          "ko": "별빛이 반짝거리다",
+          "en": "starlights twinkle",
+          "key": "v-990deec3edde58",
+          "src": "assets/vocabulary/4a/u5/v-990deec3edde58.jpg",
+          "alt": "Illustration of 별빛이 반짝거리다 — starlights twinkle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EA%BD%83%EC%9E%8E%EC%9D%B4%20%EB%B0%94%EB%9E%8C%EC%97%90%20%EB%82%A0%EB%A6%AC%EB%8B%A4",
+          "ko": "꽃잎이 바람에 날리다",
+          "en": "petals blow in the wind",
+          "key": "v-0aae5faf8144ec",
+          "src": "assets/vocabulary/4a/u5/v-0aae5faf8144ec.jpg",
+          "alt": "Illustration of 꽃잎이 바람에 날리다 — petals blow in the wind.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%82%99%EC%97%BD%EC%9D%B4%20%EB%B0%94%EB%9E%8C%EC%97%90%20%EB%82%A0%EB%A6%AC%EB%8B%A4",
+          "ko": "낙엽이 바람에 날리다",
+          "en": "fallen leaves blow in the wind",
+          "key": "v-03f2f757ee8886",
+          "src": "assets/vocabulary/4a/u5/v-03f2f757ee8886.jpg",
+          "alt": "Illustration of 낙엽이 바람에 날리다 — fallen leaves blow in the wind.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EC%82%AC%EB%A7%89%EC%9D%B4%20%ED%8E%BC%EC%B3%90%EC%A7%80%EB%8B%A4",
+          "ko": "사막이 펼쳐지다",
+          "en": "desert unfolds",
+          "key": "v-9663c19f9d163c",
+          "src": "assets/vocabulary/4a/u5/v-9663c19f9d163c.jpg",
+          "alt": "Illustration of 사막이 펼쳐지다 — desert unfolds.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%B0%94%EB%8B%A4%EA%B0%80%20%ED%8E%BC%EC%B3%90%EC%A7%80%EB%8B%A4",
+          "ko": "바다가 펼쳐지다",
+          "en": "ocean unfolds",
+          "key": "v-bc78b2e9783d5f",
+          "src": "assets/vocabulary/4a/u5/v-bc78b2e9783d5f.jpg",
+          "alt": "Illustration of 바다가 펼쳐지다 — ocean unfolds.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EC%B4%88%EC%9B%90%EC%9D%B4%20%ED%8E%BC%EC%B3%90%EC%A7%80%EB%8B%A4",
+          "ko": "초원이 펼쳐지다",
+          "en": "meadow unfolds",
+          "key": "v-97f39f96418161",
+          "src": "assets/vocabulary/4a/u5/v-97f39f96418161.jpg",
+          "alt": "Illustration of 초원이 펼쳐지다 — meadow unfolds.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EA%B1%B4%EB%AC%BC%EB%A1%9C%20%EB%91%98%EB%9F%AC%EC%8B%B8%EC%9D%B4%EB%8B%A4",
+          "ko": "건물로 둘러싸이다",
+          "en": "to be surrounded by buildings",
+          "key": "v-a6898228dfb750",
+          "src": "assets/vocabulary/4a/u5/v-a6898228dfb750.jpg",
+          "alt": "Illustration of 건물로 둘러싸이다 — to be surrounded by buildings.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EC%82%B0%EC%9C%BC%EB%A1%9C%20%EB%91%98%EB%9F%AC%EC%8B%B8%EC%9D%B4%EB%8B%A4",
+          "ko": "산으로 둘러싸이다",
+          "en": "to be surrounded by mountains",
+          "key": "v-ecb884f150ac24",
+          "src": "assets/vocabulary/4a/u5/v-ecb884f150ac24.jpg",
+          "alt": "Illustration of 산으로 둘러싸이다 — to be surrounded by mountains.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%AC%98%EC%82%AC%ED%95%98%EB%8B%A4",
+          "ko": "묘사하다",
+          "en": "to describe",
+          "key": "v-68ca36de4d95ff",
+          "src": "assets/vocabulary/4a/u5/v-68ca36de4d95ff.jpg",
+          "alt": "Illustration of 묘사하다 — to describe.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%95%BC%EA%B2%BD",
+          "ko": "야경",
+          "en": "night view",
+          "key": "v-b1d46b925ea0d2",
+          "src": "assets/vocabulary/4a/u5/v-b1d46b925ea0d2.jpg",
+          "alt": "Illustration of 야경 — night view.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%8F%84%EC%9E%90%EA%B8%B0",
+          "ko": "도자기",
+          "en": "pottery",
+          "key": "v-1d6bdb913a5198",
+          "src": "assets/vocabulary/4a/u5/v-1d6bdb913a5198.jpg",
+          "alt": "Illustration of 도자기 — pottery.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%A1%B0%EA%B0%81",
+          "ko": "조각",
+          "en": "sculpture",
+          "key": "v-1ee3f920a0a925",
+          "src": "assets/vocabulary/4a/u5/v-1ee3f920a0a925.jpg",
+          "alt": "Illustration of 조각 — sculpture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%8B%A0%EB%B9%84%EB%A1%AD%EB%8B%A4",
+          "ko": "신비롭다",
+          "en": "to be mysterious",
+          "key": "v-2236411dd21312",
+          "src": "assets/vocabulary/4a/u5/v-2236411dd21312.jpg",
+          "alt": "Illustration of 신비롭다 — to be mysterious.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9E%90%EC%84%B8%ED%9E%88",
+          "ko": "자세히",
+          "en": "in detail",
+          "key": "v-d5b1abd7a69dff",
+          "src": "assets/vocabulary/4a/u5/v-d5b1abd7a69dff.jpg",
+          "alt": "Illustration of 자세히 — in detail.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%88%B2%EA%B8%B8",
+          "ko": "숲길",
+          "en": "forest road",
+          "key": "v-881d825d5e7e6c",
+          "src": "assets/vocabulary/4a/u5/v-881d825d5e7e6c.jpg",
+          "alt": "Illustration of 숲길 — forest road.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%8B%B4%EB%8B%A4",
+          "ko": "담다",
+          "en": "to put into",
+          "key": "v-fc912a3e2d01b0",
+          "src": "assets/vocabulary/4a/u5/v-fc912a3e2d01b0.jpg",
+          "alt": "Illustration of 담다 — to put into.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%99%95%EB%B3%B5",
+          "ko": "왕복",
+          "en": "round trip",
+          "key": "v-c8fbb1cc37edf4",
+          "src": "assets/vocabulary/4a/u5/v-c8fbb1cc37edf4.jpg",
+          "alt": "Illustration of 왕복 — round trip.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9A%B4%ED%96%89%ED%95%98%EB%8B%A4",
+          "ko": "운행하다",
+          "en": "to operate",
+          "key": "v-a7cd5dae93c275",
+          "src": "assets/vocabulary/4a/u5/v-a7cd5dae93c275.jpg",
+          "alt": "Illustration of 운행하다 — to operate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%B0%94%EA%B9%A5",
+          "ko": "바깥",
+          "en": "outside",
+          "key": "v-ffbc60bc66b17a",
+          "src": "assets/vocabulary/4a/u5/v-ffbc60bc66b17a.jpg",
+          "alt": "Illustration of 바깥 — outside.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%BD%94%EC%8A%A4",
+          "ko": "코스",
+          "en": "travel route; itinerary; course",
+          "key": "v-ac20dd5a915f75",
+          "src": "assets/vocabulary/4a/u5/v-ac20dd5a915f75-v2.jpg",
+          "alt": "Illustration of 코스 — travel route; itinerary; course.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%A7%88%EC%A3%BC",
+          "ko": "마주",
+          "en": "facing",
+          "key": "v-9bfb7e5d896d2c",
+          "src": "assets/vocabulary/4a/u5/v-9bfb7e5d896d2c.jpg",
+          "alt": "Illustration of 마주 — facing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%B0%94%EB%9D%BC%EB%B3%B4%EB%8B%A4",
+          "ko": "바라보다",
+          "en": "to look at",
+          "key": "v-d87bab460a493d",
+          "src": "assets/vocabulary/4a/u5/v-d87bab460a493d.jpg",
+          "alt": "Illustration of 바라보다 — to look at.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%ED%99%95",
+          "ko": "확",
+          "en": "completely",
+          "key": "v-2b59dcf0faa73f",
+          "src": "assets/vocabulary/4a/u5/v-2b59dcf0faa73f-v2.jpg",
+          "alt": "Illustration of 확 — completely.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EA%B3%A1",
+          "ko": "곡",
+          "en": "counting unit for song",
+          "key": "v-43f6b4847807ee",
+          "src": "assets/vocabulary/4a/u5/v-43f6b4847807ee.jpg",
+          "alt": "Illustration of 곡 — counting unit for song.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%ED%86%A0%EC%9D%98%ED%95%98%EB%8B%A4",
+          "ko": "토의하다",
+          "en": "to discuss",
+          "key": "v-77c8d0666c1a9a",
+          "src": "assets/vocabulary/4a/u5/v-77c8d0666c1a9a.jpg",
+          "alt": "Illustration of 토의하다 — to discuss.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9D%BC%EB%8B%A8",
+          "ko": "일단",
+          "en": "first",
+          "key": "v-4aba2ab49c681e",
+          "src": "assets/vocabulary/4a/u5/v-4aba2ab49c681e.jpg",
+          "alt": "Illustration of 일단 — first.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%ED%95%98%EB%A3%BB%EB%B0%A4",
+          "ko": "하룻밤",
+          "en": "one night",
+          "key": "v-42b3d5db0d4e95",
+          "src": "assets/vocabulary/4a/u5/v-42b3d5db0d4e95.jpg",
+          "alt": "Illustration of 하룻밤 — one night.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%AC%B5%EB%8B%A4",
+          "ko": "묵다",
+          "en": "to stay",
+          "key": "v-2249b169fbd38a",
+          "src": "assets/vocabulary/4a/u5/v-2249b169fbd38a.jpg",
+          "alt": "Illustration of 묵다 — to stay.",
+          "status": "ready",
+          "reuseFrom": "4a-u4-hard-%EB%AC%B5%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u4/v-2249b169fbd38a.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EA%B8%B0%EB%B6%84%EC%9D%B4%20%EC%83%81%EC%BE%8C%ED%95%98%EB%8B%A4",
+          "ko": "기분이 상쾌하다",
+          "en": "feeling refreshed",
+          "key": "v-df709808a6e5fe",
+          "src": "assets/vocabulary/4a/u5/v-df709808a6e5fe.jpg",
+          "alt": "Illustration of 기분이 상쾌하다 — feeling refreshed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EA%B8%B0%EB%B6%84%EC%9D%B4%20%EC%83%89%EB%8B%A4%EB%A5%B4%EB%8B%A4",
+          "ko": "기분이 색다르다",
+          "en": "feeling different",
+          "key": "v-04b46dc52d2089",
+          "src": "assets/vocabulary/4a/u5/v-04b46dc52d2089.jpg",
+          "alt": "Illustration of 기분이 색다르다 — feeling different.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EA%B8%B0%EB%B6%84%EC%9D%B4%20%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "기분이 상하다",
+          "en": "feeling offended",
+          "key": "v-783c4b60803e3e",
+          "src": "assets/vocabulary/4a/u5/v-783c4b60803e3e.jpg",
+          "alt": "Illustration of 기분이 상하다 — feeling offended.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%A7%88%EC%9D%8C%EC%9D%B4%20%EB%93%A4%EB%9C%A8%EB%8B%A4",
+          "ko": "마음이 들뜨다",
+          "en": "feeling excited",
+          "key": "v-406ba8be9cedc5",
+          "src": "assets/vocabulary/4a/u5/v-406ba8be9cedc5.jpg",
+          "alt": "Illustration of 마음이 들뜨다 — feeling excited.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%A7%88%EC%9D%8C%EC%9D%B4%20%EC%B0%A8%EB%B6%84%ED%95%B4%EC%A7%80%EB%8B%A4",
+          "ko": "마음이 차분해지다",
+          "en": "feeling calm",
+          "key": "v-c4d14ebb6fb371",
+          "src": "assets/vocabulary/4a/u5/v-c4d14ebb6fb371.jpg",
+          "alt": "Illustration of 마음이 차분해지다 — feeling calm.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%A7%88%EC%9D%8C%EC%9D%B4%20%EC%9A%B0%EC%9A%B8%ED%95%B4%EC%A7%80%EB%8B%A4",
+          "ko": "마음이 우울해지다",
+          "en": "feeling depressed",
+          "key": "v-300169b6c92631",
+          "src": "assets/vocabulary/4a/u5/v-300169b6c92631.jpg",
+          "alt": "Illustration of 마음이 우울해지다 — feeling depressed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%81%9D%EC%97%86%EC%9D%B4",
+          "ko": "끝없이",
+          "en": "endlessly",
+          "key": "v-a9915ce047c7ec",
+          "src": "assets/vocabulary/4a/u5/v-a9915ce047c7ec.jpg",
+          "alt": "Illustration of 끝없이 — endlessly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EC%88%98%EC%97%86%EC%9D%B4",
+          "ko": "수없이",
+          "en": "too many to count",
+          "key": "v-533e7fdafe803e",
+          "src": "assets/vocabulary/4a/u5/v-533e7fdafe803e.jpg",
+          "alt": "Illustration of 수없이 — too many to count.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EB%A7%90%EC%97%86%EC%9D%B4",
+          "ko": "말없이",
+          "en": "wordlessly",
+          "key": "v-c01b09d4f9854f",
+          "src": "assets/vocabulary/4a/u5/v-c01b09d4f9854f.jpg",
+          "alt": "Illustration of 말없이 — wordlessly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EC%93%B8%EB%8D%B0%EC%97%86%EC%9D%B4",
+          "ko": "쓸데없이",
+          "en": "unnecessarily",
+          "key": "v-9249af9730785f",
+          "src": "assets/vocabulary/4a/u5/v-9249af9730785f.jpg",
+          "alt": "Illustration of 쓸데없이 — unnecessarily.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-standard-%EC%A0%95%EC%8B%A0%EC%97%86%EC%9D%B4",
+          "ko": "정신없이",
+          "en": "hectically",
+          "key": "v-271cb562f9a21d",
+          "src": "assets/vocabulary/4a/u5/v-271cb562f9a21d.jpg",
+          "alt": "Illustration of 정신없이 — hectically.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9E%90%EB%A3%8C",
+          "ko": "자료",
+          "en": "material",
+          "key": "v-090c89de8bcfe3",
+          "src": "assets/vocabulary/4a/u5/v-090c89de8bcfe3.jpg",
+          "alt": "Illustration of 자료 — material.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%A7%80%EC%9D%B8",
+          "ko": "지인",
+          "en": "acquaintance",
+          "key": "v-6be27d2449b63c",
+          "src": "assets/vocabulary/4a/u5/v-6be27d2449b63c.jpg",
+          "alt": "Illustration of 지인 — acquaintance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%82%AC%EC%9D%B4%ED%8A%B8",
+          "ko": "인터넷 사이트",
+          "en": "internet site",
+          "key": "v-353bea85cc9030",
+          "src": "assets/vocabulary/4a/u5/v-353bea85cc9030.jpg",
+          "alt": "Illustration of 인터넷 사이트 — internet site.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%AA%A8%EB%B0%94%EC%9D%BC",
+          "ko": "모바일",
+          "en": "mobile",
+          "key": "v-acf87e70df9047",
+          "src": "assets/vocabulary/4a/u5/v-acf87e70df9047.jpg",
+          "alt": "Illustration of 모바일 — mobile.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%8F%84%EB%B3%B4",
+          "ko": "도보",
+          "en": "walking",
+          "key": "v-a4f5e16beb772b",
+          "src": "assets/vocabulary/4a/u5/v-a4f5e16beb772b.jpg",
+          "alt": "Illustration of 도보 — walking.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%8B%A4%EB%8F%84",
+          "ko": "다도",
+          "en": "tea ceremony",
+          "key": "v-055c11c4ea6517",
+          "src": "assets/vocabulary/4a/u5/v-055c11c4ea6517.jpg",
+          "alt": "Illustration of 다도 — tea ceremony.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%B5%9C%EB%8C%80",
+          "ko": "최대",
+          "en": "maximum",
+          "key": "v-f773b029a67f63",
+          "src": "assets/vocabulary/4a/u5/v-f773b029a67f63.jpg",
+          "alt": "Illustration of 최대 — maximum.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%ED%95%9C%EC%A7%80%EA%B3%B5%EC%98%88",
+          "ko": "한지공예",
+          "en": "Korean paper art",
+          "key": "v-14fa04e41f0341",
+          "src": "assets/vocabulary/4a/u5/v-14fa04e41f0341.jpg",
+          "alt": "Illustration of 한지공예 — Korean paper art.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%B1%84",
+          "ko": "채",
+          "en": "counting unit for house/building",
+          "key": "v-7436d26e604746",
+          "src": "assets/vocabulary/4a/u5/v-7436d26e604746.jpg",
+          "alt": "Illustration of 채 — counting unit for house/building.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%A7%84%ED%96%89%EB%90%98%EB%8B%A4",
+          "ko": "진행되다",
+          "en": "to be in process",
+          "key": "v-45697d00d64399",
+          "src": "assets/vocabulary/4a/u5/v-45697d00d64399.jpg",
+          "alt": "Illustration of 진행되다 — to be in process.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%96%91%EB%B0%98",
+          "ko": "양반",
+          "en": "aristocrat",
+          "key": "v-b4178482cac846",
+          "src": "assets/vocabulary/4a/u5/v-b4178482cac846.jpg",
+          "alt": "Illustration of 양반 — aristocrat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%ED%8F%89%EC%83%81%EC%8B%9C",
+          "ko": "평상시",
+          "en": "ordinary day",
+          "key": "v-9aa1ea01970bd4",
+          "src": "assets/vocabulary/4a/u5/v-9aa1ea01970bd4.jpg",
+          "alt": "Illustration of 평상시 — ordinary day.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%A0%9C%EC%82%AC",
+          "ko": "제사",
+          "en": "ancestral rite",
+          "key": "v-ef060ab60e4d1e",
+          "src": "assets/vocabulary/4a/u5/v-ef060ab60e4d1e.jpg",
+          "alt": "Illustration of 제사 — ancestral rite.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%A9%B4",
+          "ko": "면",
+          "en": "aspect",
+          "key": "v-896b200aff20bc",
+          "src": "assets/vocabulary/4a/u5/v-896b200aff20bc.jpg",
+          "alt": "Illustration of 면 — aspect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%A1%B8%EC%9D%B4%EB%8B%A4",
+          "ko": "졸이다",
+          "en": "to boil down",
+          "key": "v-077f8a30ae1ccd",
+          "src": "assets/vocabulary/4a/u5/v-077f8a30ae1ccd.jpg",
+          "alt": "Illustration of 졸이다 — to boil down.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EB%A7%A4%EC%BD%A4%ED%95%98%EB%8B%A4",
+          "ko": "매콤하다",
+          "en": "to be spicy",
+          "key": "v-03b50904148e3c",
+          "src": "assets/vocabulary/4a/u5/v-03b50904148e3c.jpg",
+          "alt": "Illustration of 매콤하다 — to be spicy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9E%85%EB%A7%9B%EC%9D%84%20%EB%8B%B9%EA%B8%B0%EB%8B%A4",
+          "ko": "입맛을 당기다",
+          "en": "to whet one's appetite",
+          "key": "v-c295ea4b870d36",
+          "src": "assets/vocabulary/4a/u5/v-c295ea4b870d36.jpg",
+          "alt": "Illustration of 입맛을 당기다 — to whet one's appetite.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EA%B4%80%EA%B4%91%20%EC%95%88%EB%82%B4%EB%8F%84",
+          "ko": "관광 안내도",
+          "en": "tourist guide map",
+          "key": "v-b8d85305ac6b0b",
+          "src": "assets/vocabulary/4a/u5/v-b8d85305ac6b0b.jpg",
+          "alt": "Illustration of 관광 안내도 — tourist guide map.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9D%BC%EB%AA%B0",
+          "ko": "일몰",
+          "en": "sunset",
+          "key": "v-fe7ad541820e2b",
+          "src": "assets/vocabulary/4a/u5/v-fe7ad541820e2b.jpg",
+          "alt": "Illustration of 일몰 — sunset.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%8B%9C%EB%93%A4%EB%8B%A4",
+          "ko": "시들다",
+          "en": "to wilt",
+          "key": "v-776e0d60c7d50e",
+          "src": "assets/vocabulary/4a/u5/v-776e0d60c7d50e.jpg",
+          "alt": "Illustration of 시들다 — to wilt.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EA%B7%B8%EB%8A%98",
+          "ko": "그늘",
+          "en": "shade",
+          "key": "v-79f135eb5a44bc",
+          "src": "assets/vocabulary/4a/u5/v-79f135eb5a44bc.jpg",
+          "alt": "Illustration of 그늘 — shade.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u5-hard-%EC%9D%BC%EC%B6%9C",
+          "ko": "일출",
+          "en": "sunrise",
+          "key": "v-f499261a7885e5",
+          "src": "assets/vocabulary/4a/u5/v-f499261a7885e5.jpg",
+          "alt": "Illustration of 일출 — sunrise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
