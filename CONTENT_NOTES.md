@@ -534,3 +534,27 @@ The new announcement retains the user-approved 6A missing-workbook-page-42 notic
   corrected grammar cues. Authenticated cloud sync was not exercised.
 - 4A, 3A, 5A, 2A and 6A image expansion remains queued in that order. All 12
   existing books and the user-approved 6A missing-workbook-page notice remain.
+
+
+## 4A translations and contextual study meanings (2026-12-05)
+
+- All 790vocabulary cards have independently reviewed Vietnamese, Chinese and Russian
+  translations (2,370 values). The optional pack follows the selected language in
+  Learn and Test. Korean answers remain Korean in reverse-direction exercises.
+- Clarified 39 English study meanings against the lesson passages, illustrations and
+  workbook answer keys. IDs, classification, grammar and every printed source gloss
+  remain unchanged. Examples: 입장 is a point of view, 바탕이 되다 means to serve
+  as the basis for, 회전 is a round of a bout, and 인성 is moral character.
+- SB40 and WB31/187 confirm the five symptom expressions are figurative. 팔이 빠지다
+  describes tired arms from carrying heavy luggage, not a diagnosed dislocation.
+  WB131 contrasts frozen meat with fresh, unfrozen meat. SB136 and WB142/193 give
+  awe/surprise and nervous-excitement contexts for the breath/heart expressions.
+- 일사병 uses heat exhaustion, distinguished from heatstroke by Seoul National
+  University Hospital: https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000792 .
+  Its literal printed gloss remains in provenance, as for the other corrections.
+- Validation: 188 automated tests pass. Independent release review verified all 790
+  ID/ko/en triples, all 6,320 generated views across two directions/four languages,
+  and unchanged source/classification/grammar metadata. Chrome validation covers
+  108 4A chapter/language/viewport states plus the 60 existing image/locale states.
+- This release adds 4A translations and study-meaning corrections. Its image expansion
+  remains local and incomplete;4Aimages are not yet enabled in production.
