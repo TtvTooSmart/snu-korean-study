@@ -1,4 +1,5 @@
-const safeImage = image => image && /^assets\/vocabulary\/[1-6]a\/u[1-9][0-9]*\/[a-z0-9-]+\.jpg$/.test(image.src) && typeof image.alt === 'string' && image.alt.trim();
+const validBookId = id => typeof id === 'string' && /^[1-6][ab]$/.test(id);
+const safeImage = image => image && typeof image.src === 'string' && /^assets\/vocabulary\/[1-6][ab]\/u[1-9][0-9]*\/[a-z0-9-]+\.jpg$/.test(image.src) && typeof image.alt === 'string' && image.alt.trim();
 
 // Only reviewed local assets appear. Missing images occupy no layout space.
 export function vocabularyImage(card, esc, {concealAnswer=false}={}) {
@@ -9,7 +10,7 @@ export function vocabularyImage(card, esc, {concealAnswer=false}={}) {
 }
 
 export function attachVocabularyImages(book,manifest){
- if(manifest?.version!==1||!/^([1-6]a)$/.test(manifest.book)||manifest.book!==book.book||!book.units.some(unit=>unit.unit===manifest.unit)||!Array.isArray(manifest.cards))return book;
+ if(manifest?.version!==1||!validBookId(manifest.book)||manifest.book!==book.book||!book.units.some(unit=>unit.unit===manifest.unit)||!Array.isArray(manifest.cards))return book;
  if(!manifest.cards.some(entry=>book.units.find(unit=>unit.unit===manifest.unit).vocab.some(card=>entry?.id===card.id)))return book;
  const entries=new Map(manifest.cards.filter(entry=>entry&&typeof entry.id==='string').map(entry=>[entry.id,entry]));
  const localPrefix=`assets/vocabulary/${book.book}/u${manifest.unit}/`;
@@ -51,7 +52,7 @@ export async function loadVocabularyImages(books,fetchJSON){
  try{catalog=await fetchJSON('data/vocabulary-images/catalog.json');}catch{return books;}
  if(catalog?.version!==1||!Array.isArray(catalog.books))return books;
  const output={...books};
- await Promise.all([...new Set(catalog.books)].filter(id=>typeof id==='string'&&/^[1-6]a$/.test(id)&&books[id]).map(async id=>{
+ await Promise.all([...new Set(catalog.books)].filter(id=>validBookId(id)&&books[id]).map(async id=>{
   try{
    const pack=await fetchJSON(`data/vocabulary-images/${id}.json`);
    if(pack?.version!==1||pack.book!==id||!Array.isArray(pack.chapters))return;
