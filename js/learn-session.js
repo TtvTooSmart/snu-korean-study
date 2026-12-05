@@ -1,3 +1,5 @@
+import {acceptedVocabularyAnswer,vocabularyPrompt} from './vocab-answers.js';
+import {distinctMeanings} from './vocab-ambiguity.js';
 import {advance,matches,shuffle} from './queue.js';
 import {hasMeaning,meaning,studyLanguages} from './vocab-language.js';
 
@@ -6,13 +8,6 @@ import {hasMeaning,meaning,studyLanguages} from './vocab-language.js';
 const batchSize=3;
 const resetAnswer={answered:false,result:null,submitted:null,question:null};
 const tokens=value=>value.split(/[;/]/).map(text=>text.normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ')).filter(Boolean);
-const distinctMeanings=(batch,language)=>{
- const labels=new Set();
- return batch.every(item=>[...new Set(tokens(meaning(item,language)))].every(token=>{
-  if(labels.has(token))return false;
-  labels.add(token);return true;
- }));
-};
 
 export function createLearnSession(deck,options={},settings={}) {
  const seen=new Set(),cards=deck.filter(card=>{
@@ -55,8 +50,8 @@ function makeQuestion(session,requestedLanguage,rng) {
  const type=batch.length>1&&distinct?'mcq':'fill';
  const answerLabel=meaning(card,language);
  return {
-  type,cardId:card.id,prompt:card.ko,language,answer:card.id,answerLabel,
-  acceptedAnswer:[...new Set([answerLabel,card.en])].join(';'),
+  type,cardId:card.id,prompt:vocabularyPrompt(card,false,language),language,answer:card.id,answerLabel,
+  acceptedAnswer:acceptedVocabularyAnswer(card,false,language),
   choices:type==='mcq'?shuffle(batch.map(item=>({value:item.id,label:meaning(item,language)})),rng):[]
  };
 }
@@ -74,18 +69,18 @@ export function localizeLearnQuestion(session,requestedLanguage) {
  if(session.phase!=='practice'||!question)return session;
  const batch=learnBatch(session),cards=new Map(batch.map(card=>[card.id,card]));
  const card=cards.get(question.cardId);
- let language=studyLanguages.includes(requestedLanguage)&&batch.every(item=>hasMeaning(item,requestedLanguage))?requestedLanguage:'en';
- if(question.type==='mcq'&&!distinctMeanings(batch,language))language='en';
- // An originally translated set may have overlapping English meanings too.
- // Keep its known-safe labels rather than introducing two correct choices.
- if(question.type==='mcq'&&!distinctMeanings(batch,language))return session;
+ const language=studyLanguages.includes(requestedLanguage)&&batch.every(item=>hasMeaning(item,requestedLanguage))?requestedLanguage:'en';
+ // A language change must not turn equivalent choices into wrong answers.
+ const type=question.type==='mcq'&&!distinctMeanings(batch,language)?'fill':question.type;
  const answerLabel=meaning(card,language);
- const acceptedAnswer=question.type==='fill'
-  ?[...new Set(tokens([answerLabel,card.en,question.acceptedAnswer].join(';')))].join(';')
+ const acceptedAnswer=type==='fill'
+  ?[...new Set(tokens([acceptedVocabularyAnswer(card,false,language),question.acceptedAnswer].join(';')))].join(';')
   :[...new Set([answerLabel,card.en])].join(';');
- return {...session,question:{
-  ...question,language,answerLabel,acceptedAnswer,
-  choices:question.choices.map(choice=>({...choice,label:meaning(cards.get(choice.value),language)}))
+ const submitted=type==='fill'&&question.type==='mcq'&&session.answered?meaning(cards.get(session.submitted)||card,language):session.submitted;
+ return {...session,submitted,question:{
+  ...question,type,language,answerLabel,acceptedAnswer,
+  prompt:session.answered?question.prompt:vocabularyPrompt(card,false,language),
+  choices:type==='mcq'?question.choices.map(choice=>({...choice,label:meaning(cards.get(choice.value),language)})):[]
  }};
 }
 
@@ -135,4 +130,11 @@ export function learnProgress(session) {
   remainingInSet:session.phase==='practice'?session.queue.length:session.phase==='learn'?size:0,
   percent:totalCards?Math.round(completedCards/totalCards*100):0
  };
+}
+
+
+export function refreshLearnContent(session,currentCards,language='en'){
+ const current=new Map(currentCards.map(card=>[card.id,card]));
+ const deck=session.deck.map(card=>{const latest=current.get(card.id);return latest?.ko===card.ko&&latest.en===card.en?{...card,...latest}:card;});
+ return localizeLearnQuestion({...session,deck},language);
 }

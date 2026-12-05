@@ -1,0 +1,338 @@
+[
+  {
+    "book": "1a",
+    "targetId": "1a-u3-standard-%EC%A0%80%EA%B8%B0",
+    "otherId": "1a-u3-standard-%EA%B1%B0%EA%B8%B0",
+    "direction": "ko",
+    "seed": 15
+  },
+  {
+    "book": "1a",
+    "targetId": "1a-u3-standard-%EC%A0%80%EA%B8%B0",
+    "otherId": "1a-u3-standard-%EA%B1%B0%EA%B8%B0",
+    "direction": "en",
+    "seed": 15
+  },
+  {
+    "book": "1a",
+    "targetId": "1a-u1-hard-%ED%95%9C%EA%B5%AD%20%EC%82%AC%EB%9E%8C",
+    "otherId": "1a-u2-hard-%ED%95%9C%EA%B5%AD%EC%96%B4",
+    "direction": "en",
+    "seed": 34
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u3-standard-%EC%98%88%EB%A7%A4%ED%95%98%EB%8B%A4",
+    "otherId": "2a-u3-standard-%EC%98%88%EC%95%BD%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 65
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u3-standard-%EC%98%88%EB%A7%A4%ED%95%98%EB%8B%A4",
+    "otherId": "2a-u3-standard-%EC%98%88%EC%95%BD%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 65
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u3-hard-%EA%B0%94%EB%8B%A4%20%EC%98%A4%EB%8B%A4",
+    "otherId": "2a-u3-hard-%EB%8B%A4%EB%85%80%EC%98%A4%EB%8B%A4",
+    "direction": "ko",
+    "seed": 181
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u3-hard-%EA%B0%94%EB%8B%A4%20%EC%98%A4%EB%8B%A4",
+    "otherId": "2a-u3-hard-%EB%8B%A4%EB%85%80%EC%98%A4%EB%8B%A4",
+    "direction": "en",
+    "seed": 29
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u4-hard-%EB%AC%BC%EC%96%B4%EB%B3%B4%EB%8B%A4",
+    "otherId": "2a-u5-hard-%EC%97%AC%EC%AD%A4%EB%B3%B4%EB%8B%A4",
+    "direction": "en",
+    "seed": 153
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u1-hard-%EB%B6%80%EB%A5%B4%EB%8B%A4",
+    "otherId": "2a-u6-hard-(%EB%85%B8%EB%9E%98%EB%A5%BC)%20%EB%B6%80%EB%A5%B4%EB%8B%A4",
+    "direction": "ko",
+    "seed": 480
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u5-hard-%EC%97%BD%EC%84%9C%EB%A5%BC%20%EB%B3%B4%EB%82%B4%EB%8B%A4",
+    "otherId": "2a-u5-hard-%EC%97%BD%EC%84%9C%EB%A5%BC%20%EB%B6%80%EC%B9%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 229
+  },
+  {
+    "book": "2a",
+    "targetId": "2a-u5-hard-%EC%97%BD%EC%84%9C%EB%A5%BC%20%EB%B3%B4%EB%82%B4%EB%8B%A4",
+    "otherId": "2a-u5-hard-%EC%97%BD%EC%84%9C%EB%A5%BC%20%EB%B6%80%EC%B9%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 412
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u3-hard-%EB%B6%80%EC%A1%B1%ED%95%98%EB%8B%A4",
+    "otherId": "3a-u6-hard-%EB%AA%A8%EC%9E%90%EB%9D%BC%EB%8B%A4",
+    "direction": "ko",
+    "seed": 144
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u3-hard-%EB%B6%80%EC%A1%B1%ED%95%98%EB%8B%A4",
+    "otherId": "3a-u6-hard-%EB%AA%A8%EC%9E%90%EB%9D%BC%EB%8B%A4",
+    "direction": "en",
+    "seed": 211
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u7-standard-%EB%B6%80%EC%A1%B1%ED%95%98%EB%8B%A4",
+    "otherId": "3a-u7-standard-%EB%AA%A8%EC%9E%90%EB%9D%BC%EB%8B%A4",
+    "direction": "ko",
+    "seed": 3
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u7-standard-%EB%B6%80%EC%A1%B1%ED%95%98%EB%8B%A4",
+    "otherId": "3a-u7-standard-%EB%AA%A8%EC%9E%90%EB%9D%BC%EB%8B%A4",
+    "direction": "en",
+    "seed": 21
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u1-hard-%EC%8B%A4%EB%A0%A5",
+    "otherId": "3a-u4-hard-%EB%8A%A5%EB%A0%A5",
+    "direction": "ko",
+    "seed": 296
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u1-hard-%EC%8B%A4%EB%A0%A5",
+    "otherId": "3a-u4-hard-%EB%8A%A5%EB%A0%A5",
+    "direction": "en",
+    "seed": 19
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u7-standard-%EC%8B%AB%EC%A6%9D%EC%9D%B4%20%EB%82%98%EB%8B%A4",
+    "otherId": "3a-u7-standard-%EC%A7%80%EA%B2%B9%EB%8B%A4",
+    "direction": "ko",
+    "seed": 53
+  },
+  {
+    "book": "3a",
+    "targetId": "3a-u7-standard-%EC%8B%AB%EC%A6%9D%EC%9D%B4%20%EB%82%98%EB%8B%A4",
+    "otherId": "3a-u7-standard-%EC%A7%80%EA%B2%B9%EB%8B%A4",
+    "direction": "en",
+    "seed": 185
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u3-standard-%EC%98%81%ED%96%A5%EC%9D%84%20%EC%A3%BC%EB%8B%A4",
+    "otherId": "4a-u3-standard-%EC%98%81%ED%96%A5%EC%9D%84%20%EB%81%BC%EC%B9%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 275
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u3-standard-%EC%98%81%ED%96%A5%EC%9D%84%20%EC%A3%BC%EB%8B%A4",
+    "otherId": "4a-u3-standard-%EC%98%81%ED%96%A5%EC%9D%84%20%EB%81%BC%EC%B9%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 275
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u7-standard-%EB%8A%98%EC%96%B4%EB%82%98%EB%8B%A4",
+    "otherId": "4a-u7-standard-%EC%A6%9D%EA%B0%80%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 98
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u7-standard-%EB%8A%98%EC%96%B4%EB%82%98%EB%8B%A4",
+    "otherId": "4a-u7-standard-%EC%A6%9D%EA%B0%80%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 98
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u7-standard-%EC%A4%84%EC%96%B4%EB%93%A4%EB%8B%A4",
+    "otherId": "4a-u7-standard-%EA%B0%90%EC%86%8C%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 29
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u7-standard-%EC%A4%84%EC%96%B4%EB%93%A4%EB%8B%A4",
+    "otherId": "4a-u7-standard-%EA%B0%90%EC%86%8C%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 29
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u9-standard-%EB%B9%84%EA%B8%B0%EB%8B%A4",
+    "otherId": "4a-u9-standard-%EB%AC%B4%EC%8A%B9%EB%B6%80%EB%A1%9C%20%EB%81%9D%EB%82%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 35
+  },
+  {
+    "book": "4a",
+    "targetId": "4a-u9-standard-%EB%B9%84%EA%B8%B0%EB%8B%A4",
+    "otherId": "4a-u9-standard-%EB%AC%B4%EC%8A%B9%EB%B6%80%EB%A1%9C%20%EB%81%9D%EB%82%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 35
+  },
+  {
+    "book": "5a",
+    "targetId": "5a-u6-standard-%EC%9E%90%EC%97%B0%20%EC%B9%9C%ED%99%94%EC%A0%81",
+    "otherId": "5a-u6-standard-%EC%B9%9C%ED%99%98%EA%B2%BD%EC%A0%81",
+    "direction": "ko",
+    "seed": 39
+  },
+  {
+    "book": "5a",
+    "targetId": "5a-u6-standard-%EC%9E%90%EC%97%B0%20%EC%B9%9C%ED%99%94%EC%A0%81",
+    "otherId": "5a-u6-standard-%EC%B9%9C%ED%99%98%EA%B2%BD%EC%A0%81",
+    "direction": "en",
+    "seed": 39
+  },
+  {
+    "book": "5a",
+    "targetId": "5a-u7-hard-%EC%B0%A8%EB%B6%84%ED%95%98%EB%8B%A4",
+    "otherId": "5a-u8-hard-%EC%9E%94%EC%9E%94%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 28
+  },
+  {
+    "book": "5a",
+    "targetId": "5a-u7-hard-%EC%B0%A8%EB%B6%84%ED%95%98%EB%8B%A4",
+    "otherId": "5a-u8-hard-%EC%9E%94%EC%9E%94%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 62
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u4-standard-%EB%A7%A4%EC%B2%B4%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "otherId": "6a-u4-standard-%EB%AF%B8%EB%94%94%EC%96%B4%EB%A5%BC%20%EC%9D%B4%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 164
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u4-standard-%EB%A7%A4%EC%B2%B4%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "otherId": "6a-u4-standard-%EB%AF%B8%EB%94%94%EC%96%B4%EB%A5%BC%20%EC%9D%B4%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 36
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u4-standard-%EC%95%B1%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "otherId": "6a-u4-standard-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 173
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u4-standard-%EC%95%B1%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "otherId": "6a-u4-standard-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 9
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u5-standard-%EC%98%88%EC%88%A0%EC%9D%84%20%EB%88%84%EB%A6%AC%EB%8B%A4",
+    "otherId": "6a-u5-standard-%EC%98%88%EC%88%A0%EC%9D%84%20%ED%96%A5%EC%9C%A0%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 225
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u5-standard-%EC%98%88%EC%88%A0%EC%9D%84%20%EB%88%84%EB%A6%AC%EB%8B%A4",
+    "otherId": "6a-u5-standard-%EC%98%88%EC%88%A0%EC%9D%84%20%ED%96%A5%EC%9C%A0%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 56
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u6-standard-%EB%B0%A9%EC%96%B8",
+    "otherId": "6a-u6-standard-%EC%82%AC%ED%88%AC%EB%A6%AC",
+    "direction": "ko",
+    "seed": 22
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u6-standard-%EB%B0%A9%EC%96%B8",
+    "otherId": "6a-u6-standard-%EC%82%AC%ED%88%AC%EB%A6%AC",
+    "direction": "en",
+    "seed": 106
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u1-standard-%EB%8F%8C%EC%9D%B4%EC%BC%9C%20%EB%B3%B4%EB%8B%A4",
+    "otherId": "6a-u1-standard-%ED%9A%8C%EA%B3%A0%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 26
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u1-standard-%EB%8F%8C%EC%9D%B4%EC%BC%9C%20%EB%B3%B4%EB%8B%A4",
+    "otherId": "6a-u1-standard-%ED%9A%8C%EA%B3%A0%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 18
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u5-standard-%EB%84%A4%EB%AA%A8%EB%82%98%EB%8B%A4",
+    "otherId": "6a-u5-standard-%EB%84%A4%EB%AA%A8%EB%B0%98%EB%93%AF%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 139
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u5-standard-%EB%84%A4%EB%AA%A8%EB%82%98%EB%8B%A4",
+    "otherId": "6a-u5-standard-%EB%84%A4%EB%AA%A8%EB%B0%98%EB%93%AF%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 10
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u7-standard-%EA%B5%AC%EC%8B%A4%EC%9D%84%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+    "otherId": "6a-u7-standard-%EB%B3%80%EB%AA%85%ED%95%98%EB%8B%A4",
+    "direction": "ko",
+    "seed": 127
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u7-standard-%EA%B5%AC%EC%8B%A4%EC%9D%84%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+    "otherId": "6a-u7-standard-%EB%B3%80%EB%AA%85%ED%95%98%EB%8B%A4",
+    "direction": "en",
+    "seed": 48
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u7-standard-%EA%B5%AC%EC%8B%A4%EC%9D%84%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+    "otherId": "6a-u7-standard-%ED%95%91%EA%B3%97%EA%B1%B0%EB%A6%AC%EB%A5%BC%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+    "direction": "ko",
+    "seed": 127
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u7-standard-%EA%B5%AC%EC%8B%A4%EC%9D%84%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+    "otherId": "6a-u7-standard-%ED%95%91%EA%B3%97%EA%B1%B0%EB%A6%AC%EB%A5%BC%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+    "direction": "en",
+    "seed": 250
+  },
+  {
+    "book": "6a",
+    "targetId": "6a-u7-standard-%EB%B3%80%EB%AA%85%ED%95%98%EB%8B%A4",
+    "otherId": "6a-u7-standard-%ED%95%91%EA%B3%97%EA%B1%B0%EB%A6%AC%EB%A5%BC%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+    "direction": "ko",
+    "seed": 1
+  }
+]

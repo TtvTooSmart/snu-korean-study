@@ -1,0 +1,26 @@
+// Reviewed source senses; do not apply these rules to imports with another meaning.
+export const ambiguityGroups=[
+ {"key":"there","directions":["ko","en"],"senses":["저기\u0000(over) there","저기\u0000there","거기\u0000there"]},
+ {"key":"korean-person-language","directions":["en"],"senses":["한국 사람\u0000Korean","한국어\u0000Korean (language)"]},
+ {"key":"book-reserve","directions":["ko","en"],"senses":["예매하다\u0000to book","예약하다\u0000to reserve"]},
+ {"key":"go-and-return","directions":["ko","en"],"senses":["갔다 오다\u0000to go somewhere and come back","다녀오다\u0000to go to and from"]},
+ {"key":"ask-honorific","directions":["en"],"senses":["물어보다\u0000to ask","여쭤보다\u0000to ask (honorific)"]},
+ {"key":"call-sing-polysemy","directions":["ko"],"senses":["부르다\u0000to call","(노래를) 부르다\u0000to sing"]},
+ {"key":"postcard-mail-send","directions":["ko","en"],"senses":["엽서를 보내다\u0000to send a postcard","엽서를 부치다\u0000to mail a postcard"]},
+ {"key":"shortage","directions":["ko","en"],"senses":["부족하다\u0000to lack","모자라다\u0000to be short (of)","부족하다\u0000to not have enough","모자라다\u0000to be short on"]},
+ {"key":"ability-capability","directions":["ko","en"],"senses":["실력\u0000ability/skills","능력\u0000capability"]},
+ {"key":"tired-sick-of","directions":["ko","en"],"senses":["싫증이 나다\u0000to get tired of","지겹다\u0000to get sick of"]},
+ {"key":"affect-effect","directions":["ko","en"],"senses":["영향을 주다\u0000to affect","영향을 끼치다\u0000to have an effect on"]},
+ {"key":"increase-grow","directions":["ko","en"],"senses":["증가하다\u0000to increase","늘어나다\u0000to grow"]},
+ {"key":"decrease-shrink","directions":["ko","en"],"senses":["줄어들다\u0000to shrink","감소하다\u0000to decrease"]},
+ {"key":"tie-draw","directions":["ko","en"],"senses":["비기다\u0000to tie","무승부로 끝나다\u0000to end in a draw"]},
+ {"key":"nature-eco-friendly","directions":["ko","en"],"senses":["자연 친화적\u0000to be nature-friendly","친환경적\u0000to be eco-friendly"]},
+ {"key":"calm-demeanor","directions":["ko","en"],"senses":["차분하다\u0000to be calm","잔잔하다\u0000to be calm (in demeanor)"]},
+ {"key":"media-use","directions":["ko","en"],"senses":["매체를 활용하다\u0000to utilize media","미디어를 이용하다\u0000to use media"]},
+ {"key":"app-application","directions":["ko","en"],"senses":["앱을 활용하다\u0000to use an app","애플리케이션을 활용하다\u0000to use an application"]},
+ {"key":"enjoy-art","directions":["ko","en"],"senses":["예술을 누리다\u0000to enjoy art","예술을 향유하다\u0000to take pleasure in art"]},
+ {"key":"regional-dialect","directions":["ko","en"],"senses":["방언\u0000dialect","사투리\u0000regional dialect"]},
+ {"key":"look-back","directions":["ko","en"],"senses":["돌이켜 보다\u0000to look back","회고하다\u0000to look back on"]},
+ {"key":"square-adjectives","directions":["ko","en"],"senses":["네모나다\u0000to be squared","네모나다\u0000to be square","네모반듯하다\u0000to be square"]},
+ {"key":"make-excuse","directions":["ko","en"],"senses":["구실을 만들다\u0000to come up with an excuse","변명하다\u0000to make an excuse","핑곗거리를 만들다\u0000to make an excuse"]}
+];

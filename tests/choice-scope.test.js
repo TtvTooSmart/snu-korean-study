@@ -67,21 +67,24 @@ test('saved string choices retain their values and order after a scope change',(
  assert.deepEqual(labels(view),['银行','苹果','房子','火车']);
 });
 
-test('older ambiguous translated choices fall back to English without changing grading',()=>{
+test('older ambiguous translated choices use recall in the selected language',()=>{
  const c=card('target','환하다','bright','明亮');
  const pool=[c,card('light','밝다','light','明亮'),bank,house];
- const saved=['light','bank','bright','house'],view=render(c,pool,saved);
- assert.equal(view.answer,'bright');
- assert.ok(view.html.includes('Translation unavailable'));
- assert.ok(view.html.includes('Korean → English'));
- assert.deepEqual([...view.html.matchAll(/value="([^"]*)"/g)].map(match=>match[1]),saved);
- assert.deepEqual(labels(view),[]);
+ const view=render(c,pool,['light','bank','bright','house']);
+ assert.equal(view.choiceFallback,true);
+ assert.equal(view.answer,'明亮');
+ assert.ok(view.acceptedAnswer.includes('bright'));
+ assert.ok(view.html.includes('id="answer"'));
+ assert.ok(!view.html.includes('name="choice"'));
+ assert.ok(!view.html.includes('id="flip"'));
 });
 
-test('an old choice found only in another book uses whole-question English fallback',()=>{
+test('an old choice outside the book safely uses recall without importing its translation',()=>{
  const pool=[current,house,train,card('outside','강둑','bank','河岸',{book:'3b'})];
  const view=render(current,pool,['bank','apple','house','train']);
- assert.ok(view.html.includes('Translation unavailable'));
+ assert.equal(view.choiceFallback,true);
  assert.ok(!view.html.includes('河岸'));
- assert.equal(view.answer,'apple');
+ assert.ok(!view.html.includes('name="choice"'));
+ assert.equal(view.answer,'苹果');
+ assert.ok(view.acceptedAnswer.includes('apple'));
 });

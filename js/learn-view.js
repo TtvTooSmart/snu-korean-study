@@ -1,3 +1,4 @@
+import {vocabularyImage} from './vocabulary-images.js';
 import {learnBatch,learnProgress} from './learn-session.js';
 import {meaning,directionLabel,choicePrompt} from './vocab-language.js';
 
@@ -19,7 +20,7 @@ function reviewButton(card,stats,esc) {
 function wordCards(cards,esc,language,stats) {
  return `<div class="learn-grid">${cards.map(card=>{
   const translated=meaning(card,language);
-  return `<article class="learn-word"><div data-vocab-localized><h2 class="learn-ko" lang="ko">${esc(card.ko)}</h2><p class="learn-en" lang="en">${esc(card.en)}</p>${language!=='en'&&translated!==card.en?`<p class="learn-translation" lang="${esc(language)}">${esc(translated)}</p>`:''}${card.example?`<details class="learn-example"><summary>Example</summary><p lang="ko">${esc(card.example)}</p></details>`:''}</div><div class="learn-actions">${reviewButton(card,stats,esc)}</div></article>`;
+  return `<article class="learn-word">${vocabularyImage(card,esc)}<div data-vocab-localized><h2 class="learn-ko" lang="ko">${esc(card.ko)}</h2><p class="learn-en" lang="en">${esc(card.en)}</p>${language!=='en'&&translated!==card.en?`<p class="learn-translation" lang="${esc(language)}">${esc(translated)}</p>`:''}${card.example?`<details class="learn-example"><summary>Example</summary><p lang="ko">${esc(card.example)}</p></details>`:''}</div><div class="learn-actions">${reviewButton(card,stats,esc)}</div></article>`;
  }).join('')}</div>`;
 }
 
@@ -31,7 +32,7 @@ function practiceView(session,esc,stats) {
  const controls=question.type==='mcq'
   ?`<div class="choices" role="radiogroup" aria-label="${esc(choicePrompt(false,question.language))}">${question.choices.map((choice,index)=>`<label><input type="radio" name="learn-choice" value="${esc(choice.value)}" required ${answered?'disabled':''} ${session.submitted===choice.value?'checked':''}><span class="${answered&&choice.value===question.answer?'answer-correct':''} ${answered&&!session.result&&session.submitted===choice.value?'answer-wrong':''}" lang="${esc(question.language)}"><small>${index+1}</small> ${esc(choice.label)}</span></label>`).join('')}</div>`
   :`<label><span>Your answer</span><input id="answer" autocomplete="off" required ${answered?'disabled':''} value="${answered?esc(session.submitted||''):''}" lang="${esc(question.language)}"></label>`;
- return `<p class="eyebrow" data-vocab-localized>${esc(directionLabel(false,question.language))}</p><div class="flashcard"><span lang="ko">${esc(question.prompt||card.ko)}</span><small data-vocab-localized>${esc(question.type==='mcq'?choicePrompt(false,question.language):directionLabel(false,question.language))}</small></div><form id="learn-answer-form">${controls}<div class="learn-actions"><button id="learn-check" ${answered?'disabled':''}>Check answer</button></div></form><div class="learn-actions">${reviewButton(card,stats,esc)}</div>${answered?`<div id="learn-feedback" role="status"><div class="feedback ${session.result?'':'bad'}"><strong>${session.result?'Correct ✓':'Keep practising — you’ll see this again.'}</strong><p><span>Answer</span>: <b lang="${esc(question.language)}" data-vocab-localized>${esc(answer)}</b></p></div><div class="learn-actions"><button id="learn-continue" type="button">Continue →</button></div></div>`:''}`;
+ return `<p class="eyebrow" data-vocab-localized>${esc(directionLabel(false,question.language))}</p><div class="vocab-question">${vocabularyImage(card,esc,{concealAnswer:true})}<div class="flashcard"><span lang="ko">${esc(question.prompt||card.ko)}</span><small data-vocab-localized>${esc(question.type==='mcq'?choicePrompt(false,question.language):directionLabel(false,question.language))}</small></div></div><form id="learn-answer-form">${controls}<div class="learn-actions"><button id="learn-check" ${answered?'disabled':''}>Check answer</button></div></form><div class="learn-actions">${reviewButton(card,stats,esc)}</div>${answered?`<div id="learn-feedback" role="status"><div class="feedback ${session.result?'':'bad'}"><strong>${session.result?'Correct ✓':'Keep practising — you’ll see this again.'}</strong><p><span>Answer</span>: <b lang="${esc(question.language)}" data-vocab-localized>${esc(answer)}</b></p></div><div class="learn-actions"><button id="learn-continue" type="button">Continue →</button></div></div>`:''}`;
 }
 
 export function learnSessionView(session,esc,language='en',stats={}) {

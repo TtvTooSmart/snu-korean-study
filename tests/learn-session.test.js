@@ -199,18 +199,19 @@ test('language changes preserve answered feedback and resume without recording a
  assert.deepEqual(JSON.parse(JSON.stringify(translated)),translated);
 });
 
-test('missing or ambiguous translations fall back to English while retaining MCQ type',()=>{
+test('ambiguous translations use recall in the chosen language; missing translations retain English',()=>{
  const deck=[{...words[0],translations:{vi:'chung; giống'}},{...words[1],translations:{vi:'giống'}}];
  const original=startLearnPractice(session(deck),'en',steady);
- for(const language of ['vi','ru']){
-  const translated=localizeLearnQuestion(original,language);
-  assert.equal(translated.question.type,'mcq');assert.equal(translated.question.language,'en');
-  assert.deepEqual(translated.question.choices,original.question.choices);
- }
+ const translated=localizeLearnQuestion(original,'vi');
+ assert.equal(translated.question.type,'fill');assert.equal(translated.question.language,'vi');
+ assert.deepEqual(translated.question.choices,[]);
+ const missing=localizeLearnQuestion(original,'ru');
+ assert.equal(missing.question.type,'mcq');assert.equal(missing.question.language,'en');
+ assert.deepEqual(missing.question.choices,original.question.choices);
  const englishOverlap=[{...deck[0],en:'common',translations:{vi:'một'}},{...deck[1],en:'common',translations:{vi:'hai'}}];
  const safe=startLearnPractice(session(englishOverlap),'vi',steady);
- assert.equal(safe.question.type,'mcq');
- assert.equal(localizeLearnQuestion(safe,'en'),safe);
+ assert.equal(safe.question.type,'fill');
+ assert.equal(localizeLearnQuestion(safe,'en').question.type,'fill');
 });
 
 test('typed recall preserves earlier-language drafts and English aliases after switching languages',()=>{

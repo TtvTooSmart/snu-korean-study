@@ -495,3 +495,42 @@ The new announcement retains the user-approved 6A missing-workbook-page-42 notic
   unchanged. Source PDFs/OCR/audit images stay private. Vietnamese, Chinese and
   Russian use explicit English fallback. Images and part-of-speech metadata remain
   pending; authenticated cloud-sync behavior was not exercised in this import audit.
+
+
+## 1A visual vocabulary and ambiguity corrections (2026-12-05)
+
+- All 447 1A vocabulary cards now have reviewed word-free illustrations (417
+  distinct assets). Learn, practice, Test and flashcards use the approved large,
+  centered layout with text below. Quiz image labels and enlargement captions do
+  not disclose the answer. Pictures can be enlarged and closed with Escape.
+- All 447 cards have Vietnamese, Chinese and Russian meaning translations. Quiz
+  choices use the selected language while keeping canonical values for grading.
+  Other books retain their existing translations or explicit English fallback.
+  Optional image/translation packs cannot prevent the source books from loading.
+- Study meanings corrected: 영국 → United Kingdom, 바다 → sea, and the time sense
+  of 점심 → noon. Literal textbook glosses (England, beach, afternoon) remain in
+  each card's source records. The UK flag and sea illustrations were revised.
+  NIKL dictionary sources: https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70054
+  and https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=26497.
+- Reviewed all 403 grammar MCQs across all 12 books with optional hints hidden.
+  Corrected 13 questions in 1A, 3B and 5A using explicit context or an unambiguous
+  distractor. In particular, noun + 이에요 can contract to 예요 after a vowel;
+  the 1A question now explicitly asks for the shortened ending. NIKL guidance:
+  https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=327163
+- Added 23 reviewed vocabulary overlap groups and conservative alias checks to
+  newly generated choices, saved choices and Learn sets. If choices overlap,
+  recall replaces the ambiguous set. Reviewed typed synonyms are accepted and
+  excluded as competing MCQ answers. Aliases are scoped to exact source senses;
+  changed imported meanings cannot inherit unrelated synonyms. These curated
+  checks reduce known ambiguity; they are not an exhaustive semantic dictionary.
+- Language switching preserves question order, selected choices, typed drafts
+  and recorded results. Valid drafts in earlier study languages remain accepted.
+  Resuming Learn hydrates images/translations without changing progress and
+  refreshes unanswered prompts that now need a contextual cue.
+- Validation: 186 automated tests, independent content and code review, a failing
+  mutation of alias exclusion followed by restoration, and 60 isolated Chrome
+  states across 320/390/1280px and four languages. Browser checks cover images,
+  enlargement/Escape, language switching, retained drafts, synonym recall and
+  corrected grammar cues. Authenticated cloud sync was not exercised.
+- 4A, 3A, 5A, 2A and 6A image expansion remains queued in that order. All 12
+  existing books and the user-approved 6A missing-workbook-page notice remain.

@@ -1,0 +1,4481 @@
+{
+  "version": 1,
+  "book": "1a",
+  "languages": [
+    "vi",
+    "zh",
+    "ru"
+  ],
+  "cards": [
+    {
+      "id": "1a-u1-standard-%ED%95%9C%EA%B5%AD",
+      "ko": "한국",
+      "en": "Korea",
+      "translations": {
+        "vi": "Hàn Quốc",
+        "zh": "韩国",
+        "ru": "Корея"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%AF%B8%EA%B5%AD",
+      "ko": "미국",
+      "en": "United States of America",
+      "translations": {
+        "vi": "Hoa Kỳ",
+        "zh": "美国",
+        "ru": "США"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EC%A4%91%EA%B5%AD",
+      "ko": "중국",
+      "en": "China",
+      "translations": {
+        "vi": "Trung Quốc",
+        "zh": "中国",
+        "ru": "Китай"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EC%9D%BC%EB%B3%B8",
+      "ko": "일본",
+      "en": "Japan",
+      "translations": {
+        "vi": "Nhật Bản",
+        "zh": "日本",
+        "ru": "Япония"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%ED%94%84%EB%9E%91%EC%8A%A4",
+      "ko": "프랑스",
+      "en": "France",
+      "translations": {
+        "vi": "Pháp",
+        "zh": "法国",
+        "ru": "Франция"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%9F%AC%EC%8B%9C%EC%95%84",
+      "ko": "러시아",
+      "en": "Russia",
+      "translations": {
+        "vi": "Nga",
+        "zh": "俄罗斯",
+        "ru": "Россия"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%B8%8C%EB%9D%BC%EC%A7%88",
+      "ko": "브라질",
+      "en": "Brazil",
+      "translations": {
+        "vi": "Brasil",
+        "zh": "巴西",
+        "ru": "Бразилия"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%A7%90%EB%A0%88%EC%9D%B4%EC%8B%9C%EC%95%84",
+      "ko": "말레이시아",
+      "en": "Malaysia",
+      "translations": {
+        "vi": "Malaysia",
+        "zh": "马来西亚",
+        "ru": "Малайзия"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%AA%BD%EA%B3%A8",
+      "ko": "몽골",
+      "en": "Mongolia",
+      "translations": {
+        "vi": "Mông Cổ",
+        "zh": "蒙古",
+        "ru": "Монголия"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%B2%A0%ED%8A%B8%EB%82%A8",
+      "ko": "베트남",
+      "en": "Vietnam",
+      "translations": {
+        "vi": "Việt Nam",
+        "zh": "越南",
+        "ru": "Вьетнам"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%82%98%EB%9D%BC",
+      "ko": "나라",
+      "en": "country",
+      "translations": {
+        "vi": "quốc gia",
+        "zh": "国家",
+        "ru": "страна"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%ED%95%9C%EA%B5%AD%20%EC%82%AC%EB%9E%8C",
+      "ko": "한국 사람",
+      "en": "Korean",
+      "translations": {
+        "vi": "người Hàn Quốc",
+        "zh": "韩国人",
+        "ru": "кореец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%AF%B8%EA%B5%AD%20%EC%82%AC%EB%9E%8C",
+      "ko": "미국 사람",
+      "en": "American",
+      "translations": {
+        "vi": "người Mỹ",
+        "zh": "美国人",
+        "ru": "американец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%A4%91%EA%B5%AD%20%EC%82%AC%EB%9E%8C",
+      "ko": "중국 사람",
+      "en": "Chinese",
+      "translations": {
+        "vi": "người Trung Quốc",
+        "zh": "中国人",
+        "ru": "китаец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%9D%BC%EB%B3%B8%20%EC%82%AC%EB%9E%8C",
+      "ko": "일본 사람",
+      "en": "Japanese",
+      "translations": {
+        "vi": "người Nhật Bản",
+        "zh": "日本人",
+        "ru": "японец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%ED%94%84%EB%9E%91%EC%8A%A4%20%EC%82%AC%EB%9E%8C",
+      "ko": "프랑스 사람",
+      "en": "French",
+      "translations": {
+        "vi": "người Pháp",
+        "zh": "法国人",
+        "ru": "француз"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%82%AC%EB%9E%8C",
+      "ko": "러시아 사람",
+      "en": "Russian",
+      "translations": {
+        "vi": "người Nga",
+        "zh": "俄罗斯人",
+        "ru": "россиянин"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%B8%8C%EB%9D%BC%EC%A7%88%20%EC%82%AC%EB%9E%8C",
+      "ko": "브라질 사람",
+      "en": "Brazilian",
+      "translations": {
+        "vi": "người Brasil",
+        "zh": "巴西人",
+        "ru": "бразилец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%A7%90%EB%A0%88%EC%9D%B4%EC%8B%9C%EC%95%84%20%EC%82%AC%EB%9E%8C",
+      "ko": "말레이시아 사람",
+      "en": "Malaysian",
+      "translations": {
+        "vi": "người Malaysia",
+        "zh": "马来西亚人",
+        "ru": "малайзиец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%AA%BD%EA%B3%A8%20%EC%82%AC%EB%9E%8C",
+      "ko": "몽골 사람",
+      "en": "Mongolian",
+      "translations": {
+        "vi": "người Mông Cổ",
+        "zh": "蒙古人",
+        "ru": "монгол"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EC%82%AC%EB%9E%8C",
+      "ko": "베트남 사람",
+      "en": "Vietnamese",
+      "translations": {
+        "vi": "người Việt Nam",
+        "zh": "越南人",
+        "ru": "вьетнамец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%82%AC%EB%9E%8C",
+      "ko": "사람",
+      "en": "person",
+      "translations": {
+        "vi": "người",
+        "zh": "人",
+        "ru": "человек"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%A0%80",
+      "ko": "저",
+      "en": "I (formal)",
+      "translations": {
+        "vi": "tôi (khiêm nhường)",
+        "zh": "我（谦称）",
+        "ru": "я (вежливая форма)"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94",
+      "ko": "안녕하세요",
+      "en": "Hello",
+      "translations": {
+        "vi": "xin chào",
+        "zh": "你好",
+        "ru": "здравствуйте"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%94%A8",
+      "ko": "씨",
+      "en": "Mr./Mrs./Ms./Miss",
+      "translations": {
+        "vi": "ông/bà (kính ngữ)",
+        "zh": "先生/女士（敬称）",
+        "ru": "господин/госпожа (уважительное обращение)"
+      }
+    },
+    {
+      "id": "1a-u1-hard-(%EB%A7%8C%EB%82%98%EC%84%9C)%20%EB%B0%98%EA%B0%80%EC%9B%8C%EC%9A%94",
+      "ko": "(만나서) 반가워요",
+      "en": "Nice to meet you",
+      "translations": {
+        "vi": "rất vui được gặp bạn",
+        "zh": "很高兴认识你",
+        "ru": "приятно познакомиться"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%96%B4%EB%8A%90",
+      "ko": "어느",
+      "en": "which",
+      "translations": {
+        "vi": "nào",
+        "zh": "哪个",
+        "ru": "какой"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%84%A4",
+      "ko": "네",
+      "en": "Yes",
+      "translations": {
+        "vi": "vâng",
+        "zh": "是的",
+        "ru": "да"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%9D%B8%EB%8F%84",
+      "ko": "인도",
+      "en": "India",
+      "translations": {
+        "vi": "Ấn Độ",
+        "zh": "印度",
+        "ru": "Индия"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%B9%9C%EA%B5%AC",
+      "ko": "친구",
+      "en": "friend/classmate/partner",
+      "translations": {
+        "vi": "bạn bè",
+        "zh": "朋友",
+        "ru": "друг"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%ED%98%B8%EC%A3%BC",
+      "ko": "호주",
+      "en": "Australia",
+      "translations": {
+        "vi": "Úc",
+        "zh": "澳大利亚",
+        "ru": "Австралия"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%ED%83%9C%EA%B5%AD",
+      "ko": "태국",
+      "en": "Thailand",
+      "translations": {
+        "vi": "Thái Lan",
+        "zh": "泰国",
+        "ru": "Таиланд"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EC%84%A0%EC%83%9D%EB%8B%98",
+      "ko": "선생님",
+      "en": "teacher",
+      "translations": {
+        "vi": "giáo viên",
+        "zh": "老师",
+        "ru": "учитель"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%ED%95%99%EC%83%9D",
+      "ko": "학생",
+      "en": "student",
+      "translations": {
+        "vi": "học sinh",
+        "zh": "学生",
+        "ru": "учащийся"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EA%B8%B0%EC%9E%90",
+      "ko": "기자",
+      "en": "reporter",
+      "translations": {
+        "vi": "phóng viên",
+        "zh": "记者",
+        "ru": "журналист"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EC%9D%98%EC%82%AC",
+      "ko": "의사",
+      "en": "doctor",
+      "translations": {
+        "vi": "bác sĩ",
+        "zh": "医生",
+        "ru": "врач"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%B0%B0%EC%9A%B0",
+      "ko": "배우",
+      "en": "actor/actress",
+      "translations": {
+        "vi": "diễn viên",
+        "zh": "演员",
+        "ru": "актёр"
+      }
+    },
+    {
+      "id": "1a-u1-standard-%EB%8C%80%ED%95%99%EC%83%9D",
+      "ko": "대학생",
+      "en": "college student",
+      "translations": {
+        "vi": "sinh viên đại học",
+        "zh": "大学生",
+        "ru": "студент университета"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%ED%9A%8C%EC%82%AC%EC%9B%90",
+      "ko": "회사원",
+      "en": "office worker",
+      "translations": {
+        "vi": "nhân viên văn phòng",
+        "zh": "公司职员",
+        "ru": "офисный работник"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EA%B0%80%EC%88%98",
+      "ko": "가수",
+      "en": "singer",
+      "translations": {
+        "vi": "ca sĩ",
+        "zh": "歌手",
+        "ru": "певец"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8",
+      "ko": "프로그래머",
+      "en": "programmer",
+      "translations": {
+        "vi": "lập trình viên",
+        "zh": "程序员",
+        "ru": "программист"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%9A%94%EB%A6%AC%EC%82%AC",
+      "ko": "요리사",
+      "en": "chef",
+      "translations": {
+        "vi": "đầu bếp",
+        "zh": "厨师",
+        "ru": "повар"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%9A%B4%EB%8F%99%EC%84%A0%EC%88%98",
+      "ko": "운동선수",
+      "en": "athlete",
+      "translations": {
+        "vi": "vận động viên",
+        "zh": "运动员",
+        "ru": "спортсмен"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%95%84%EB%8B%88%EC%9A%94",
+      "ko": "아니요",
+      "en": "No",
+      "translations": {
+        "vi": "không",
+        "zh": "不是",
+        "ru": "нет"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%8C%80%ED%95%99%EC%9B%90%EC%83%9D",
+      "ko": "대학원생",
+      "en": "grad(uate) student",
+      "translations": {
+        "vi": "học viên cao học",
+        "zh": "研究生",
+        "ru": "магистрант/аспирант"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%A0%9C",
+      "ko": "제",
+      "en": "my (formal)",
+      "translations": {
+        "vi": "của tôi (khiêm nhường)",
+        "zh": "我的（谦称）",
+        "ru": "мой (вежливая форма)"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%A3%B8%EB%A9%94%EC%9D%B4%ED%8A%B8",
+      "ko": "룸메이트",
+      "en": "roommate",
+      "translations": {
+        "vi": "bạn cùng phòng",
+        "zh": "室友",
+        "ru": "сосед по комнате"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%9D%B4%EB%A6%84",
+      "ko": "이름",
+      "en": "name",
+      "translations": {
+        "vi": "tên",
+        "zh": "名字",
+        "ru": "имя"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%AD%90",
+      "ko": "뭐",
+      "en": "what",
+      "translations": {
+        "vi": "cái gì",
+        "zh": "什么",
+        "ru": "что"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%A7%81%EC%97%85",
+      "ko": "직업",
+      "en": "occupation",
+      "translations": {
+        "vi": "nghề nghiệp",
+        "zh": "职业",
+        "ru": "профессия"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%A9%94%EC%9D%BC",
+      "ko": "메일",
+      "en": "email",
+      "translations": {
+        "vi": "thư điện tử",
+        "zh": "电子邮件",
+        "ru": "электронная почта"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%A3%BC%EC%86%8C",
+      "ko": "주소",
+      "en": "address",
+      "translations": {
+        "vi": "địa chỉ",
+        "zh": "地址",
+        "ru": "адрес"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%97%AC%EB%9F%AC%EB%B6%84",
+      "ko": "여러분",
+      "en": "everyone",
+      "translations": {
+        "vi": "mọi người",
+        "zh": "大家",
+        "ru": "все"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%ED%99%94%EA%B0%80",
+      "ko": "화가",
+      "en": "painter",
+      "translations": {
+        "vi": "họa sĩ",
+        "zh": "画家",
+        "ru": "художник"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%B6%95%EA%B5%AC",
+      "ko": "축구",
+      "en": "soccer/football",
+      "translations": {
+        "vi": "bóng đá",
+        "zh": "足球",
+        "ru": "футбол"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EB%8F%85%EC%9D%BC",
+      "ko": "독일",
+      "en": "Germany",
+      "translations": {
+        "vi": "Đức",
+        "zh": "德国",
+        "ru": "Германия"
+      }
+    },
+    {
+      "id": "1a-u1-hard-%EC%98%81%EA%B5%AD",
+      "ko": "영국",
+      "en": "United Kingdom",
+      "translations": {
+        "vi": "Vương quốc Anh",
+        "zh": "英国",
+        "ru": "Великобритания"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EA%B5%90%EC%8B%A4",
+      "ko": "교실",
+      "en": "classroom",
+      "translations": {
+        "vi": "phòng học",
+        "zh": "教室",
+        "ru": "классная комната"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EC%B0%BD%EB%AC%B8",
+      "ko": "창문",
+      "en": "window",
+      "translations": {
+        "vi": "cửa sổ",
+        "zh": "窗户",
+        "ru": "окно"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EC%BB%B4%ED%93%A8%ED%84%B0",
+      "ko": "컴퓨터",
+      "en": "computer",
+      "translations": {
+        "vi": "máy tính",
+        "zh": "电脑",
+        "ru": "компьютер"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EC%B1%85%EC%83%81",
+      "ko": "책상",
+      "en": "desk",
+      "translations": {
+        "vi": "bàn học",
+        "zh": "书桌",
+        "ru": "письменный стол"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EC%8B%9C%EA%B3%84",
+      "ko": "시계",
+      "en": "clock",
+      "translations": {
+        "vi": "đồng hồ",
+        "zh": "钟表",
+        "ru": "часы"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EC%9D%98%EC%9E%90",
+      "ko": "의자",
+      "en": "chair",
+      "translations": {
+        "vi": "ghế",
+        "zh": "椅子",
+        "ru": "стул"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EA%B0%80%EB%B0%A9",
+      "ko": "가방",
+      "en": "bag",
+      "translations": {
+        "vi": "cặp/túi",
+        "zh": "包",
+        "ru": "сумка"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EA%B3%B5%EC%B1%85",
+      "ko": "공책",
+      "en": "notebook",
+      "translations": {
+        "vi": "vở",
+        "zh": "笔记本",
+        "ru": "тетрадь"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%ED%9C%B4%EB%8C%80%ED%8F%B0",
+      "ko": "휴대폰",
+      "en": "cell phone",
+      "translations": {
+        "vi": "điện thoại di động",
+        "zh": "手机",
+        "ru": "мобильный телефон"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%B1%85",
+      "ko": "책",
+      "en": "book",
+      "translations": {
+        "vi": "sách",
+        "zh": "书",
+        "ru": "книга"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%A7%80%EC%9A%B0%EA%B0%9C",
+      "ko": "지우개",
+      "en": "eraser",
+      "translations": {
+        "vi": "cục tẩy",
+        "zh": "橡皮",
+        "ru": "ластик"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%B3%BC%ED%8E%9C",
+      "ko": "볼펜",
+      "en": "ballpoint pen",
+      "translations": {
+        "vi": "bút bi",
+        "zh": "圆珠笔",
+        "ru": "шариковая ручка"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%ED%95%84%ED%86%B5",
+      "ko": "필통",
+      "en": "pencil case",
+      "translations": {
+        "vi": "hộp bút",
+        "zh": "笔袋",
+        "ru": "пенал"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%97%B0%ED%95%84",
+      "ko": "연필",
+      "en": "pencil",
+      "translations": {
+        "vi": "bút chì",
+        "zh": "铅笔",
+        "ru": "карандаш"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%ED%95%9C%EA%B5%AD%EC%96%B4",
+      "ko": "한국어",
+      "en": "Korean (language)",
+      "translations": {
+        "vi": "tiếng Hàn",
+        "zh": "韩语",
+        "ru": "корейский язык"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%88%84%EA%B5%AC",
+      "ko": "누구",
+      "en": "who",
+      "translations": {
+        "vi": "ai",
+        "zh": "谁",
+        "ru": "кто"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A1%9C",
+      "ko": "한국어로",
+      "en": "in Korean",
+      "translations": {
+        "vi": "bằng tiếng Hàn",
+        "zh": "用韩语",
+        "ru": "по-корейски"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%A4%91%EA%B5%AD%EC%96%B4%EB%A1%9C",
+      "ko": "중국어로",
+      "en": "in Chinese",
+      "translations": {
+        "vi": "bằng tiếng Trung",
+        "zh": "用中文",
+        "ru": "по-китайски"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EA%B7%B8%EB%9F%BC",
+      "ko": "그럼",
+      "en": "then",
+      "translations": {
+        "vi": "vậy thì",
+        "zh": "那么",
+        "ru": "тогда"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EC%A7%91",
+      "ko": "집",
+      "en": "house",
+      "translations": {
+        "vi": "nhà",
+        "zh": "房子",
+        "ru": "дом"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%ED%99%94%EC%9E%A5%EC%8B%A4",
+      "ko": "화장실",
+      "en": "bathroom",
+      "translations": {
+        "vi": "nhà vệ sinh",
+        "zh": "卫生间",
+        "ru": "туалет"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EB%B6%80%EC%97%8C",
+      "ko": "부엌",
+      "en": "kitchen",
+      "translations": {
+        "vi": "bếp",
+        "zh": "厨房",
+        "ru": "кухня"
+      }
+    },
+    {
+      "id": "1a-u2-standard-%EB%B0%A9",
+      "ko": "방",
+      "en": "room",
+      "translations": {
+        "vi": "phòng",
+        "zh": "房间",
+        "ru": "комната"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%B9%A8%EB%8C%80",
+      "ko": "침대",
+      "en": "bed",
+      "translations": {
+        "vi": "giường",
+        "zh": "床",
+        "ru": "кровать"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%85%B8%ED%8A%B8%EB%B6%81",
+      "ko": "노트북",
+      "en": "laptop",
+      "translations": {
+        "vi": "máy tính xách tay",
+        "zh": "笔记本电脑",
+        "ru": "ноутбук"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%84%B8%ED%83%81%EA%B8%B0",
+      "ko": "세탁기",
+      "en": "washing machine",
+      "translations": {
+        "vi": "máy giặt",
+        "zh": "洗衣机",
+        "ru": "стиральная машина"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%83%89%EC%9E%A5%EA%B3%A0",
+      "ko": "냉장고",
+      "en": "refrigerator",
+      "translations": {
+        "vi": "tủ lạnh",
+        "zh": "冰箱",
+        "ru": "холодильник"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84",
+      "ko": "텔레비전",
+      "en": "television (TV)",
+      "translations": {
+        "vi": "ti vi",
+        "zh": "电视机",
+        "ru": "телевизор"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%97%90%EC%96%B4%EC%BB%A8",
+      "ko": "에어컨",
+      "en": "air conditioner (AC)",
+      "translations": {
+        "vi": "máy điều hòa",
+        "zh": "空调",
+        "ru": "кондиционер"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90",
+      "ko": "서울대학교",
+      "en": "Seoul National University",
+      "translations": {
+        "vi": "Đại học Quốc gia Seoul",
+        "zh": "首尔大学",
+        "ru": "Сеульский национальный университет"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%ED%95%99%EA%B5%90",
+      "ko": "학교",
+      "en": "school",
+      "translations": {
+        "vi": "trường học",
+        "zh": "学校",
+        "ru": "школа"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EA%B8%B0%EC%88%99%EC%82%AC",
+      "ko": "기숙사",
+      "en": "dorm(itory)",
+      "translations": {
+        "vi": "ký túc xá",
+        "zh": "宿舍",
+        "ru": "общежитие"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%98%B7%EA%B1%B8%EC%9D%B4",
+      "ko": "옷걸이",
+      "en": "hanger",
+      "translations": {
+        "vi": "móc áo",
+        "zh": "衣架",
+        "ru": "вешалка"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%97%AC%EA%B8%B0",
+      "ko": "여기",
+      "en": "here",
+      "translations": {
+        "vi": "ở đây",
+        "zh": "这里",
+        "ru": "здесь"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%9A%B0%EB%A6%AC",
+      "ko": "우리",
+      "en": "our",
+      "translations": {
+        "vi": "của chúng tôi",
+        "zh": "我们的",
+        "ru": "наш"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%A0%80%EA%B8%B0",
+      "ko": "저기",
+      "en": "there",
+      "translations": {
+        "vi": "ở đằng kia",
+        "zh": "那边",
+        "ru": "вон там"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%86%8C%ED%8C%8C",
+      "ko": "소파",
+      "en": "sofa",
+      "translations": {
+        "vi": "ghế sô pha",
+        "zh": "沙发",
+        "ru": "диван"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EA%B1%B0%EC%9A%B8",
+      "ko": "거울",
+      "en": "mirror",
+      "translations": {
+        "vi": "gương",
+        "zh": "镜子",
+        "ru": "зеркало"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4",
+      "ko": "와이파이",
+      "en": "Wi-Fi",
+      "translations": {
+        "vi": "Wi-Fi",
+        "zh": "无线网络",
+        "ru": "вайфай"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%9A%B0%EC%82%B0",
+      "ko": "우산",
+      "en": "umbrella",
+      "translations": {
+        "vi": "ô/dù",
+        "zh": "雨伞",
+        "ru": "зонт"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%98%81%EC%96%B4%EB%A1%9C",
+      "ko": "영어로",
+      "en": "in English",
+      "translations": {
+        "vi": "bằng tiếng Anh",
+        "zh": "用英语",
+        "ru": "по-английски"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%A7%80%EA%B0%91",
+      "ko": "지갑",
+      "en": "wallet",
+      "translations": {
+        "vi": "ví",
+        "zh": "钱包",
+        "ru": "кошелёк"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%82%AC%EC%A0%84",
+      "ko": "사전",
+      "en": "dictionary",
+      "translations": {
+        "vi": "từ điển",
+        "zh": "词典",
+        "ru": "словарь"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%82%A8%EC%9E%90",
+      "ko": "남자",
+      "en": "man",
+      "translations": {
+        "vi": "đàn ông",
+        "zh": "男人",
+        "ru": "мужчина"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%9D%8C%EC%8B%9D",
+      "ko": "음식",
+      "en": "food",
+      "translations": {
+        "vi": "đồ ăn",
+        "zh": "食物",
+        "ru": "еда"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "ko": "비빔밥",
+      "en": "bibimbap",
+      "translations": {
+        "vi": "cơm trộn bibimbap",
+        "zh": "韩式拌饭",
+        "ru": "пибимпап"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EC%88%99%EC%A0%9C",
+      "ko": "숙제",
+      "en": "homework",
+      "translations": {
+        "vi": "bài tập về nhà",
+        "zh": "作业",
+        "ru": "домашнее задание"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%A3%B8%EB%A9%94%EC%9D%B4%ED%8A%B8",
+      "ko": "룸메이트",
+      "en": "roommate",
+      "translations": {
+        "vi": "bạn cùng phòng",
+        "zh": "室友",
+        "ru": "сосед по комнате"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EA%B5%90%ED%86%B5%20%EC%B9%B4%EB%93%9C",
+      "ko": "교통 카드",
+      "en": "transportation card",
+      "translations": {
+        "vi": "thẻ giao thông",
+        "zh": "交通卡",
+        "ru": "транспортная карта"
+      }
+    },
+    {
+      "id": "1a-u2-hard-%EB%8F%88",
+      "ko": "돈",
+      "en": "money",
+      "translations": {
+        "vi": "tiền",
+        "zh": "钱",
+        "ru": "деньги"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%9D%8C%EC%8B%9D",
+      "ko": "음식",
+      "en": "food",
+      "translations": {
+        "vi": "đồ ăn",
+        "zh": "食物",
+        "ru": "еда"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EB%B9%B5",
+      "ko": "빵",
+      "en": "bread",
+      "translations": {
+        "vi": "bánh mì",
+        "zh": "面包",
+        "ru": "хлеб"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
+      "ko": "샌드위치",
+      "en": "sandwich",
+      "translations": {
+        "vi": "bánh mì kẹp",
+        "zh": "三明治",
+        "ru": "сэндвич"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EA%B3%BC%EC%9D%BC",
+      "ko": "과일",
+      "en": "fruit",
+      "translations": {
+        "vi": "trái cây",
+        "zh": "水果",
+        "ru": "фрукты"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%82%AC%EA%B3%BC",
+      "ko": "사과",
+      "en": "apple",
+      "translations": {
+        "vi": "táo",
+        "zh": "苹果",
+        "ru": "яблоко"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EB%94%B8%EA%B8%B0",
+      "ko": "딸기",
+      "en": "strawberry",
+      "translations": {
+        "vi": "dâu tây",
+        "zh": "草莓",
+        "ru": "клубника"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%88%98%EB%B0%95",
+      "ko": "수박",
+      "en": "watermelon",
+      "translations": {
+        "vi": "dưa hấu",
+        "zh": "西瓜",
+        "ru": "арбуз"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%9D%8C%EB%A3%8C%EC%88%98",
+      "ko": "음료수",
+      "en": "drink",
+      "translations": {
+        "vi": "đồ uống",
+        "zh": "饮料",
+        "ru": "напиток"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EB%AC%BC",
+      "ko": "물",
+      "en": "water",
+      "translations": {
+        "vi": "nước",
+        "zh": "水",
+        "ru": "вода"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%9A%B0%EC%9C%A0",
+      "ko": "우유",
+      "en": "milk",
+      "translations": {
+        "vi": "sữa",
+        "zh": "牛奶",
+        "ru": "молоко"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%BB%A4%ED%94%BC",
+      "ko": "커피",
+      "en": "coffee",
+      "translations": {
+        "vi": "cà phê",
+        "zh": "咖啡",
+        "ru": "кофе"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%B0%A8",
+      "ko": "차",
+      "en": "tea",
+      "translations": {
+        "vi": "trà",
+        "zh": "茶",
+        "ru": "чай"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%A3%BC%EC%8A%A4",
+      "ko": "주스",
+      "en": "juice",
+      "translations": {
+        "vi": "nước ép",
+        "zh": "果汁",
+        "ru": "сок"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%ED%95%98%EB%82%98",
+      "ko": "하나",
+      "en": "one",
+      "translations": {
+        "vi": "một",
+        "zh": "一",
+        "ru": "один"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%91%98",
+      "ko": "둘",
+      "en": "two",
+      "translations": {
+        "vi": "hai",
+        "zh": "二",
+        "ru": "два"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%85%8B",
+      "ko": "셋",
+      "en": "three",
+      "translations": {
+        "vi": "ba",
+        "zh": "三",
+        "ru": "три"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%84%B7",
+      "ko": "넷",
+      "en": "four",
+      "translations": {
+        "vi": "bốn",
+        "zh": "四",
+        "ru": "четыре"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%8B%A4%EC%84%AF",
+      "ko": "다섯",
+      "en": "five",
+      "translations": {
+        "vi": "năm",
+        "zh": "五",
+        "ru": "пять"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%97%AC%EC%84%AF",
+      "ko": "여섯",
+      "en": "six",
+      "translations": {
+        "vi": "sáu",
+        "zh": "六",
+        "ru": "шесть"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%9D%BC%EA%B3%B1",
+      "ko": "일곱",
+      "en": "seven",
+      "translations": {
+        "vi": "bảy",
+        "zh": "七",
+        "ru": "семь"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%97%AC%EB%8D%9F",
+      "ko": "여덟",
+      "en": "eight",
+      "translations": {
+        "vi": "tám",
+        "zh": "八",
+        "ru": "восемь"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%95%84%ED%99%89",
+      "ko": "아홉",
+      "en": "nine",
+      "translations": {
+        "vi": "chín",
+        "zh": "九",
+        "ru": "девять"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%97%B4",
+      "ko": "열",
+      "en": "ten",
+      "translations": {
+        "vi": "mười",
+        "zh": "十",
+        "ru": "десять"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%96%B4%EC%84%9C%20%EC%98%A4%EC%84%B8%EC%9A%94",
+      "ko": "어서 오세요",
+      "en": "Welcome",
+      "translations": {
+        "vi": "xin mời vào",
+        "zh": "欢迎光临",
+        "ru": "добро пожаловать"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%BC%80%EC%9D%B4%ED%81%AC",
+      "ko": "케이크",
+      "en": "cake",
+      "translations": {
+        "vi": "bánh kem",
+        "zh": "蛋糕",
+        "ru": "торт"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%B4%88%EC%BD%9C%EB%A6%BF",
+      "ko": "초콜릿",
+      "en": "chocolate",
+      "translations": {
+        "vi": "sô cô la",
+        "zh": "巧克力",
+        "ru": "шоколад"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%B9%99%EC%88%98",
+      "ko": "빙수",
+      "en": "shaved ice",
+      "translations": {
+        "vi": "đá bào",
+        "zh": "刨冰",
+        "ru": "десерт из стружки льда"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%85%B9%EC%B0%A8",
+      "ko": "녹차",
+      "en": "green tea",
+      "translations": {
+        "vi": "trà xanh",
+        "zh": "绿茶",
+        "ru": "зелёный чай"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC",
+      "ko": "아이스크림",
+      "en": "ice cream",
+      "translations": {
+        "vi": "kem",
+        "zh": "冰淇淋",
+        "ru": "мороженое"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%98%A4%EB%A0%8C%EC%A7%80",
+      "ko": "오렌지",
+      "en": "orange",
+      "translations": {
+        "vi": "cam",
+        "zh": "橙子",
+        "ru": "апельсин"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%97%AC%EA%B8%B0%20%EC%9E%88%EC%96%B4%EC%9A%94",
+      "ko": "여기 있어요",
+      "en": "Here you go",
+      "translations": {
+        "vi": "đây ạ",
+        "zh": "给您",
+        "ru": "вот, пожалуйста"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%ED%82%A4%EC%9C%84",
+      "ko": "키위",
+      "en": "kiwi",
+      "translations": {
+        "vi": "kiwi",
+        "zh": "猕猴桃",
+        "ru": "киви"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%ED%96%84",
+      "ko": "햄",
+      "en": "ham",
+      "translations": {
+        "vi": "giăm bông",
+        "zh": "火腿",
+        "ru": "ветчина"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EA%B0%80%EA%B2%8C",
+      "ko": "가게",
+      "en": "store",
+      "translations": {
+        "vi": "cửa hàng",
+        "zh": "商店",
+        "ru": "магазин"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%A7%9D%EA%B3%A0",
+      "ko": "망고",
+      "en": "mango",
+      "translations": {
+        "vi": "xoài",
+        "zh": "芒果",
+        "ru": "манго"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%96%B4%EB%94%94",
+      "ko": "어디",
+      "en": "where",
+      "translations": {
+        "vi": "ở đâu",
+        "zh": "哪里",
+        "ru": "где"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%AC%B8%EA%B5%AC%EC%A0%90",
+      "ko": "문구점",
+      "en": "stationery store",
+      "translations": {
+        "vi": "cửa hàng văn phòng phẩm",
+        "zh": "文具店",
+        "ru": "магазин канцтоваров"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%97%AC%EA%B8%B0",
+      "ko": "여기",
+      "en": "here",
+      "translations": {
+        "vi": "ở đây",
+        "zh": "这里",
+        "ru": "здесь"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EC%A0%80%EA%B8%B0",
+      "ko": "저기",
+      "en": "(over) there",
+      "translations": {
+        "vi": "ở đằng kia",
+        "zh": "那边",
+        "ru": "вон там"
+      }
+    },
+    {
+      "id": "1a-u3-standard-%EA%B1%B0%EA%B8%B0",
+      "ko": "거기",
+      "en": "there",
+      "translations": {
+        "vi": "ở đó",
+        "zh": "那里",
+        "ru": "там"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%95%9E",
+      "ko": "앞",
+      "en": "front",
+      "translations": {
+        "vi": "phía trước",
+        "zh": "前面",
+        "ru": "спереди"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%92%A4",
+      "ko": "뒤",
+      "en": "back",
+      "translations": {
+        "vi": "phía sau",
+        "zh": "后面",
+        "ru": "сзади"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%98%86",
+      "ko": "옆",
+      "en": "next",
+      "translations": {
+        "vi": "bên cạnh",
+        "zh": "旁边",
+        "ru": "рядом"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%9C%84",
+      "ko": "위",
+      "en": "top",
+      "translations": {
+        "vi": "phía trên",
+        "zh": "上面",
+        "ru": "сверху"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%95%84%EB%9E%98",
+      "ko": "아래",
+      "en": "bottom",
+      "translations": {
+        "vi": "phía dưới",
+        "zh": "下面",
+        "ru": "снизу"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%B0%91",
+      "ko": "밑",
+      "en": "bottom",
+      "translations": {
+        "vi": "bên dưới",
+        "zh": "底下",
+        "ru": "внизу"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%95%88",
+      "ko": "안",
+      "en": "inside",
+      "translations": {
+        "vi": "bên trong",
+        "zh": "里面",
+        "ru": "внутри"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%B0%96",
+      "ko": "밖",
+      "en": "outside",
+      "translations": {
+        "vi": "bên ngoài",
+        "zh": "外面",
+        "ru": "снаружи"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%B9%B4%ED%8E%98",
+      "ko": "카페",
+      "en": "cafe",
+      "translations": {
+        "vi": "quán cà phê",
+        "zh": "咖啡馆",
+        "ru": "кафе"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%ED%8E%B8%EC%9D%98%EC%A0%90",
+      "ko": "편의점",
+      "en": "convenience store",
+      "translations": {
+        "vi": "cửa hàng tiện lợi",
+        "zh": "便利店",
+        "ru": "магазин у дома (часто круглосуточный)"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%84%9C%EC%9A%B8",
+      "ko": "서울",
+      "en": "Seoul",
+      "translations": {
+        "vi": "Seoul",
+        "zh": "首尔",
+        "ru": "Сеул"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EA%B0%95%EB%82%A8",
+      "ko": "강남",
+      "en": "Gangnam",
+      "translations": {
+        "vi": "Gangnam",
+        "zh": "江南",
+        "ru": "Каннам"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%B0%94%EB%82%98%EB%82%98",
+      "ko": "바나나",
+      "en": "banana",
+      "translations": {
+        "vi": "chuối",
+        "zh": "香蕉",
+        "ru": "банан"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%95%88%EA%B2%BD",
+      "ko": "안경",
+      "en": "(eye)glasses",
+      "translations": {
+        "vi": "kính mắt",
+        "zh": "眼镜",
+        "ru": "очки"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%A9%94%EB%89%B4",
+      "ko": "메뉴",
+      "en": "menu",
+      "translations": {
+        "vi": "thực đơn",
+        "zh": "菜单",
+        "ru": "меню"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%A2%80",
+      "ko": "좀",
+      "en": "please",
+      "translations": {
+        "vi": "làm ơn",
+        "zh": "请",
+        "ru": "пожалуйста"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EA%B9%80%EC%B9%98",
+      "ko": "김치",
+      "en": "kimchi",
+      "translations": {
+        "vi": "kim chi",
+        "zh": "泡菜",
+        "ru": "кимчи"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%ED%9C%B4%EC%A7%80",
+      "ko": "휴지",
+      "en": "tissue",
+      "translations": {
+        "vi": "giấy ăn",
+        "zh": "纸巾",
+        "ru": "бумажная салфетка"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%B9%B5%EC%A7%91",
+      "ko": "빵집",
+      "en": "bakery",
+      "translations": {
+        "vi": "tiệm bánh mì",
+        "zh": "面包店",
+        "ru": "пекарня"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90",
+      "ko": "서울대학교",
+      "en": "Seoul National University",
+      "translations": {
+        "vi": "Đại học Quốc gia Seoul",
+        "zh": "首尔大学",
+        "ru": "Сеульский национальный университет"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%97%AC%EC%9E%90",
+      "ko": "여자",
+      "en": "woman",
+      "translations": {
+        "vi": "phụ nữ",
+        "zh": "女人",
+        "ru": "женщина"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%A7%80%EA%B8%88",
+      "ko": "지금",
+      "en": "now",
+      "translations": {
+        "vi": "bây giờ",
+        "zh": "现在",
+        "ru": "сейчас"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EB%82%A8%EC%82%B0",
+      "ko": "남산",
+      "en": "Namsan Mountain",
+      "translations": {
+        "vi": "núi Namsan",
+        "zh": "南山",
+        "ru": "гора Намсан"
+      }
+    },
+    {
+      "id": "1a-u3-hard-N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
+      "ko": "N서울타워",
+      "en": "N Seoul Tower",
+      "translations": {
+        "vi": "tháp N Seoul",
+        "zh": "N首尔塔",
+        "ru": "башня N Seoul"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EA%B4%91%ED%99%94%EB%AC%B8",
+      "ko": "광화문",
+      "en": "Gwanghwamun",
+      "translations": {
+        "vi": "cổng Gwanghwamun",
+        "zh": "光化门",
+        "ru": "ворота Кванхвамун"
+      }
+    },
+    {
+      "id": "1a-u3-hard-%EC%84%9C%EC%A0%90",
+      "ko": "서점",
+      "en": "bookstore",
+      "translations": {
+        "vi": "hiệu sách",
+        "zh": "书店",
+        "ru": "книжный магазин"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EB%B3%B4%EB%8B%A4",
+      "ko": "보다",
+      "en": "to see/look",
+      "translations": {
+        "vi": "xem/nhìn",
+        "zh": "看",
+        "ru": "смотреть"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%A2%8B%EC%95%84%ED%95%98%EB%8B%A4",
+      "ko": "좋아하다",
+      "en": "to like",
+      "translations": {
+        "vi": "thích",
+        "zh": "喜欢",
+        "ru": "нравиться"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%82%AC%EB%8B%A4",
+      "ko": "사다",
+      "en": "to buy",
+      "translations": {
+        "vi": "mua",
+        "zh": "买",
+        "ru": "покупать"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%95%84%EB%A5%B4%EB%B0%94%EC%9D%B4%ED%8A%B8%ED%95%98%EB%8B%A4",
+      "ko": "아르바이트하다",
+      "en": "to work part-time",
+      "translations": {
+        "vi": "làm thêm",
+        "zh": "打工",
+        "ru": "подрабатывать"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%A0%84%ED%99%94%ED%95%98%EB%8B%A4",
+      "ko": "전화하다",
+      "en": "to call",
+      "translations": {
+        "vi": "gọi điện",
+        "zh": "打电话",
+        "ru": "звонить"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EB%A8%B9%EB%8B%A4",
+      "ko": "먹다",
+      "en": "to eat",
+      "translations": {
+        "vi": "ăn",
+        "zh": "吃",
+        "ru": "есть"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EB%A7%8C%EB%82%98%EB%8B%A4",
+      "ko": "만나다",
+      "en": "to meet",
+      "translations": {
+        "vi": "gặp",
+        "zh": "见面",
+        "ru": "встречаться"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%9D%BD%EB%8B%A4",
+      "ko": "읽다",
+      "en": "to read",
+      "translations": {
+        "vi": "đọc",
+        "zh": "读",
+        "ru": "читать"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%9D%BC%ED%95%98%EB%8B%A4",
+      "ko": "일하다",
+      "en": "to work",
+      "translations": {
+        "vi": "làm việc",
+        "zh": "工作",
+        "ru": "работать"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%A7%88%EC%8B%9C%EB%8B%A4",
+      "ko": "마시다",
+      "en": "to drink",
+      "translations": {
+        "vi": "uống",
+        "zh": "喝",
+        "ru": "пить"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EA%B3%B5%EB%B6%80%ED%95%98%EB%8B%A4",
+      "ko": "공부하다",
+      "en": "to study",
+      "translations": {
+        "vi": "học bài",
+        "zh": "学习",
+        "ru": "учиться"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%B0%B0%EC%9A%B0%EB%8B%A4",
+      "ko": "배우다",
+      "en": "to learn",
+      "translations": {
+        "vi": "học một điều mới",
+        "zh": "学会/学习",
+        "ru": "учиться чему-либо"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%9A%B4%EB%8F%99%ED%95%98%EB%8B%A4",
+      "ko": "운동하다",
+      "en": "to exercise",
+      "translations": {
+        "vi": "tập thể dục",
+        "zh": "运动",
+        "ru": "заниматься спортом"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%A7%80%EA%B8%88",
+      "ko": "지금",
+      "en": "now",
+      "translations": {
+        "vi": "bây giờ",
+        "zh": "现在",
+        "ru": "сейчас"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%9E%90%EB%8B%A4",
+      "ko": "자다",
+      "en": "to sleep",
+      "translations": {
+        "vi": "ngủ",
+        "zh": "睡觉",
+        "ru": "спать"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%ED%95%98%EA%B3%A0",
+      "ko": "하고",
+      "en": "with",
+      "translations": {
+        "vi": "với",
+        "zh": "和/跟",
+        "ru": "с"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%B9%B5%EC%A7%91",
+      "ko": "빵집",
+      "en": "bakery",
+      "translations": {
+        "vi": "tiệm bánh mì",
+        "zh": "面包店",
+        "ru": "пекарня"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%88%99%EC%A0%9C%ED%95%98%EB%8B%A4",
+      "ko": "숙제하다",
+      "en": "to do homework",
+      "translations": {
+        "vi": "làm bài tập về nhà",
+        "zh": "做作业",
+        "ru": "делать домашнее задание"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EA%B0%99%EC%9D%B4",
+      "ko": "같이",
+      "en": "together",
+      "translations": {
+        "vi": "cùng nhau",
+        "zh": "一起",
+        "ru": "вместе"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%9A%94%EB%A6%AC",
+      "ko": "요리",
+      "en": "cooking",
+      "translations": {
+        "vi": "việc nấu ăn",
+        "zh": "烹饪",
+        "ru": "приготовление еды"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%98%A4%EB%8A%98",
+      "ko": "오늘",
+      "en": "today",
+      "translations": {
+        "vi": "hôm nay",
+        "zh": "今天",
+        "ru": "сегодня"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%ED%95%99%EA%B5%90",
+      "ko": "학교",
+      "en": "school",
+      "translations": {
+        "vi": "trường học",
+        "zh": "学校",
+        "ru": "школа"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EB%B3%91%EC%9B%90",
+      "ko": "병원",
+      "en": "hospital",
+      "translations": {
+        "vi": "bệnh viện",
+        "zh": "医院",
+        "ru": "больница"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%95%BD%EA%B5%AD",
+      "ko": "약국",
+      "en": "pharmacy",
+      "translations": {
+        "vi": "hiệu thuốc",
+        "zh": "药店",
+        "ru": "аптека"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EB%8F%84%EC%84%9C%EA%B4%80",
+      "ko": "도서관",
+      "en": "library",
+      "translations": {
+        "vi": "thư viện",
+        "zh": "图书馆",
+        "ru": "библиотека"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%8B%9D%EB%8B%B9",
+      "ko": "식당",
+      "en": "restaurant",
+      "translations": {
+        "vi": "nhà hàng",
+        "zh": "餐厅",
+        "ru": "ресторан"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%9A%B0%EC%B2%B4%EA%B5%AD",
+      "ko": "우체국",
+      "en": "post office",
+      "translations": {
+        "vi": "bưu điện",
+        "zh": "邮局",
+        "ru": "почта"
+      }
+    },
+    {
+      "id": "1a-u4-standard-%EC%98%81%ED%99%94%EA%B4%80",
+      "ko": "영화관",
+      "en": "movie theater",
+      "translations": {
+        "vi": "rạp chiếu phim",
+        "zh": "电影院",
+        "ru": "кинотеатр"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%84%9C%EC%A0%90",
+      "ko": "서점",
+      "en": "bookstore",
+      "translations": {
+        "vi": "hiệu sách",
+        "zh": "书店",
+        "ru": "книжный магазин"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EA%B3%B5%EC%9B%90",
+      "ko": "공원",
+      "en": "park",
+      "translations": {
+        "vi": "công viên",
+        "zh": "公园",
+        "ru": "парк"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%B0%B1%ED%99%94%EC%A0%90",
+      "ko": "백화점",
+      "en": "department store",
+      "translations": {
+        "vi": "cửa hàng bách hóa",
+        "zh": "百货商店",
+        "ru": "универмаг"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%ED%9A%8C%EC%82%AC",
+      "ko": "회사",
+      "en": "company",
+      "translations": {
+        "vi": "công ty",
+        "zh": "公司",
+        "ru": "компания"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%9D%80%ED%96%89",
+      "ko": "은행",
+      "en": "bank",
+      "translations": {
+        "vi": "ngân hàng",
+        "zh": "银行",
+        "ru": "банк"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%8A%A4%ED%8F%AC%EC%B8%A0%20%EC%84%BC%ED%84%B0",
+      "ko": "스포츠 센터",
+      "en": "sports center",
+      "translations": {
+        "vi": "trung tâm thể thao",
+        "zh": "体育中心",
+        "ru": "спортивный центр"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%8B%9C%EC%9E%A5",
+      "ko": "시장",
+      "en": "market",
+      "translations": {
+        "vi": "chợ",
+        "zh": "市场",
+        "ru": "рынок"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EA%B0%80%EB%8B%A4",
+      "ko": "가다",
+      "en": "to go",
+      "translations": {
+        "vi": "đi",
+        "zh": "去",
+        "ru": "идти"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%A7%A4%EC%9D%BC",
+      "ko": "매일",
+      "en": "every day",
+      "translations": {
+        "vi": "mỗi ngày",
+        "zh": "每天",
+        "ru": "каждый день"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EA%B7%B8%EB%A6%AC%EA%B3%A0",
+      "ko": "그리고",
+      "en": "and",
+      "translations": {
+        "vi": "và",
+        "zh": "还有/然后",
+        "ru": "и"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%B0%98",
+      "ko": "반",
+      "en": "class",
+      "translations": {
+        "vi": "lớp học",
+        "zh": "班级",
+        "ru": "учебная группа"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%93%A4",
+      "ko": "들",
+      "en": "-s/-es/-ies (plural)",
+      "translations": {
+        "vi": "hậu tố chỉ số nhiều",
+        "zh": "复数后缀",
+        "ru": "суффикс множественного числа"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%9A%B0%EB%A6%AC",
+      "ko": "우리",
+      "en": "we",
+      "translations": {
+        "vi": "chúng tôi",
+        "zh": "我们",
+        "ru": "мы"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%98%A4%EB%8B%A4",
+      "ko": "오다",
+      "en": "to come",
+      "translations": {
+        "vi": "đến",
+        "zh": "来",
+        "ru": "приходить"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%AA%85%EB%8F%99",
+      "ko": "명동",
+      "en": "Myeong-dong",
+      "translations": {
+        "vi": "Myeong-dong",
+        "zh": "明洞",
+        "ru": "Мёндон"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%A7%8E%EC%9D%B4",
+      "ko": "많이",
+      "en": "many",
+      "translations": {
+        "vi": "nhiều",
+        "zh": "很多",
+        "ru": "много"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%98%81%ED%99%94",
+      "ko": "영화",
+      "en": "movie",
+      "translations": {
+        "vi": "phim",
+        "zh": "电影",
+        "ru": "фильм"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%82%B4%EC%9D%BC",
+      "ko": "내일",
+      "en": "tomorrow",
+      "translations": {
+        "vi": "ngày mai",
+        "zh": "明天",
+        "ru": "завтра"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%ED%98%BC%EC%9E%90",
+      "ko": "혼자",
+      "en": "alone",
+      "translations": {
+        "vi": "một mình",
+        "zh": "独自",
+        "ru": "один/в одиночку"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%98%B7",
+      "ko": "옷",
+      "en": "clothes",
+      "translations": {
+        "vi": "quần áo",
+        "zh": "衣服",
+        "ru": "одежда"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%87%BC%ED%95%91",
+      "ko": "쇼핑",
+      "en": "shopping",
+      "translations": {
+        "vi": "việc mua sắm",
+        "zh": "购物",
+        "ru": "покупки"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EC%89%AC%EB%8B%A4",
+      "ko": "쉬다",
+      "en": "to rest",
+      "translations": {
+        "vi": "nghỉ ngơi",
+        "zh": "休息",
+        "ru": "отдыхать"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%93%9C%EB%9D%BC%EB%A7%88",
+      "ko": "드라마",
+      "en": "drama",
+      "translations": {
+        "vi": "phim truyền hình",
+        "zh": "电视剧",
+        "ru": "телесериал"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EB%AF%B8%EC%9A%A9%EC%8B%A4",
+      "ko": "미용실",
+      "en": "hair salon",
+      "translations": {
+        "vi": "tiệm làm tóc",
+        "zh": "美发店",
+        "ru": "парикмахерская"
+      }
+    },
+    {
+      "id": "1a-u4-hard-%EA%B3%A0%ED%96%A5",
+      "ko": "고향",
+      "en": "hometown",
+      "translations": {
+        "vi": "quê hương",
+        "zh": "故乡",
+        "ru": "родной город"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EB%A7%9B%EC%9E%88%EB%8B%A4",
+      "ko": "맛있다",
+      "en": "to be delicious",
+      "translations": {
+        "vi": "ngon",
+        "zh": "好吃",
+        "ru": "вкусный"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EB%A7%9B%EC%97%86%EB%8B%A4",
+      "ko": "맛없다",
+      "en": "to not be delicious",
+      "translations": {
+        "vi": "không ngon",
+        "zh": "不好吃",
+        "ru": "невкусный"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%9E%AC%EB%AF%B8%EC%9E%88%EB%8B%A4",
+      "ko": "재미있다",
+      "en": "to be fun",
+      "translations": {
+        "vi": "thú vị",
+        "zh": "有趣",
+        "ru": "интересный"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%9E%AC%EB%AF%B8%EC%97%86%EB%8B%A4",
+      "ko": "재미없다",
+      "en": "to not be fun",
+      "translations": {
+        "vi": "không thú vị",
+        "zh": "无趣",
+        "ru": "неинтересный"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EB%A7%8E%EB%8B%A4",
+      "ko": "많다",
+      "en": "to have many",
+      "translations": {
+        "vi": "có nhiều",
+        "zh": "多",
+        "ru": "быть в большом количестве/много"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EB%B9%84%EC%8B%B8%EB%8B%A4",
+      "ko": "비싸다",
+      "en": "to be expensive",
+      "translations": {
+        "vi": "đắt",
+        "zh": "贵",
+        "ru": "дорогой"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%8B%B8%EB%8B%A4",
+      "ko": "싸다",
+      "en": "to be inexpensive",
+      "translations": {
+        "vi": "rẻ",
+        "zh": "便宜",
+        "ru": "дешёвый"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%A2%8B%EB%8B%A4",
+      "ko": "좋다",
+      "en": "to be good",
+      "translations": {
+        "vi": "tốt",
+        "zh": "好",
+        "ru": "хороший"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%B9%9C%EC%A0%88%ED%95%98%EB%8B%A4",
+      "ko": "친절하다",
+      "en": "to be friendly",
+      "translations": {
+        "vi": "thân thiện/tử tế",
+        "zh": "亲切",
+        "ru": "доброжелательный"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EA%B9%A8%EB%81%97%ED%95%98%EB%8B%A4",
+      "ko": "깨끗하다",
+      "en": "to be clean",
+      "translations": {
+        "vi": "sạch sẽ",
+        "zh": "干净",
+        "ru": "чистый"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "ko": "비빔밥",
+      "en": "bibimbap",
+      "translations": {
+        "vi": "cơm trộn bibimbap",
+        "zh": "韩式拌饭",
+        "ru": "пибимпап"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EC%82%BC%EA%B2%B9%EC%82%B4",
+      "ko": "삼겹살",
+      "en": "samgyeopsal",
+      "translations": {
+        "vi": "thịt ba chỉ nướng",
+        "zh": "烤五花肉",
+        "ru": "самгёпсаль"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EB%B6%88%EA%B3%A0%EA%B8%B0",
+      "ko": "불고기",
+      "en": "bulgogi",
+      "translations": {
+        "vi": "thịt bò ướp nướng",
+        "zh": "韩式烤牛肉",
+        "ru": "пульгоги"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B9%80%EB%B0%A5",
+      "ko": "김밥",
+      "en": "gimbap",
+      "translations": {
+        "vi": "cơm cuộn rong biển",
+        "zh": "紫菜包饭",
+        "ru": "кимпап"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EB%83%89%EB%A9%B4",
+      "ko": "냉면",
+      "en": "cold noodles",
+      "translations": {
+        "vi": "mì lạnh",
+        "zh": "冷面",
+        "ru": "холодная лапша"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B0%88%EB%B9%84%ED%83%95",
+      "ko": "갈비탕",
+      "en": "short rib soup",
+      "translations": {
+        "vi": "canh sườn bò",
+        "zh": "牛排骨汤",
+        "ru": "суп из говяжьих рёбрышек"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EB%96%A1%EB%B3%B6%EC%9D%B4",
+      "ko": "떡볶이",
+      "en": "spicy rice cakes",
+      "translations": {
+        "vi": "bánh gạo cay",
+        "zh": "辣炒年糕",
+        "ru": "острые рисовые клёцки"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B9%80%EC%B9%98",
+      "ko": "김치",
+      "en": "gimchi",
+      "translations": {
+        "vi": "kim chi",
+        "zh": "泡菜",
+        "ru": "кимчи"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C",
+      "ko": "김치찌개",
+      "en": "gimchi stew",
+      "translations": {
+        "vi": "canh kim chi",
+        "zh": "泡菜汤",
+        "ru": "суп с кимчи"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EC%9E%90%EC%A3%BC",
+      "ko": "자주",
+      "en": "often",
+      "translations": {
+        "vi": "thường xuyên",
+        "zh": "经常",
+        "ru": "часто"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EC%A7%81%EC%9B%90",
+      "ko": "직원",
+      "en": "employee",
+      "translations": {
+        "vi": "nhân viên",
+        "zh": "职员",
+        "ru": "сотрудник"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EC%B9%98%EC%A6%88%EA%B9%80%EB%B0%A5",
+      "ko": "치즈김밥",
+      "en": "cheese gimbap",
+      "translations": {
+        "vi": "cơm cuộn phô mai",
+        "zh": "芝士紫菜包饭",
+        "ru": "кимпап с сыром"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EC%95%84%EC%A3%BC",
+      "ko": "아주",
+      "en": "very",
+      "translations": {
+        "vi": "rất",
+        "zh": "非常",
+        "ru": "очень"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EB%9D%BC%EB%A9%B4",
+      "ko": "라면",
+      "en": "ramen/instant noodles",
+      "translations": {
+        "vi": "mì ăn liền",
+        "zh": "方便面",
+        "ru": "лапша быстрого приготовления"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EC%9A%B0%EB%8F%99",
+      "ko": "우동",
+      "en": "udon",
+      "translations": {
+        "vi": "mì udon",
+        "zh": "乌冬面",
+        "ru": "лапша удон"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B7%B8%EB%9F%B0%EB%8D%B0",
+      "ko": "그런데",
+      "en": "by the way",
+      "translations": {
+        "vi": "nhân tiện",
+        "zh": "顺便说一下",
+        "ru": "кстати"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EB%A9%94%EB%89%B4",
+      "ko": "메뉴",
+      "en": "menu",
+      "translations": {
+        "vi": "thực đơn",
+        "zh": "菜单",
+        "ru": "меню"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%BD%9C%EB%9D%BC",
+      "ko": "콜라",
+      "en": "cola",
+      "translations": {
+        "vi": "cô la",
+        "zh": "可乐",
+        "ru": "кола"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%82%AC%EC%9D%B4%EB%8B%A4",
+      "ko": "사이다",
+      "en": "soda",
+      "translations": {
+        "vi": "nước ngọt có ga trong, thường vị chanh",
+        "zh": "透明汽水（通常为柠檬味）",
+        "ru": "прозрачная газировка, обычно лимонная"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%ED%96%84%EB%B2%84%EA%B1%B0",
+      "ko": "햄버거",
+      "en": "hamburger",
+      "translations": {
+        "vi": "bánh hamburger",
+        "zh": "汉堡包",
+        "ru": "гамбургер"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%ED%94%BC%EC%9E%90",
+      "ko": "피자",
+      "en": "pizza",
+      "translations": {
+        "vi": "pizza",
+        "zh": "披萨",
+        "ru": "пицца"
+      }
+    },
+    {
+      "id": "1a-u5-standard-%EC%8A%A4%ED%8C%8C%EA%B2%8C%ED%8B%B0",
+      "ko": "스파게티",
+      "en": "spaghetti",
+      "translations": {
+        "vi": "mì spaghetti",
+        "zh": "意大利面",
+        "ru": "спагетти"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%ED%8C%90",
+      "ko": "판",
+      "en": "counter for a whole pizza",
+      "translations": {
+        "vi": "đơn vị đếm nguyên chiếc pizza",
+        "zh": "整张披萨的量词",
+        "ru": "счётное слово для целой пиццы"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B7%B8%EB%9E%98%EC%84%9C",
+      "ko": "그래서",
+      "en": "so",
+      "translations": {
+        "vi": "vì vậy",
+        "zh": "所以",
+        "ru": "поэтому"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EB%AA%A8%EB%91%90",
+      "ko": "모두",
+      "en": "all",
+      "translations": {
+        "vi": "tất cả",
+        "zh": "全部",
+        "ru": "всё"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B8%B0%EC%88%99%EC%82%AC",
+      "ko": "기숙사",
+      "en": "dorm(itory)",
+      "translations": {
+        "vi": "ký túc xá",
+        "zh": "宿舍",
+        "ru": "общежитие"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B3%A0%EA%B8%B0",
+      "ko": "고기",
+      "en": "meat",
+      "translations": {
+        "vi": "thịt",
+        "zh": "肉",
+        "ru": "мясо"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EA%B7%B8%EB%A6%AC%EA%B3%A0",
+      "ko": "그리고",
+      "en": "and",
+      "translations": {
+        "vi": "và",
+        "zh": "还有/然后",
+        "ru": "и"
+      }
+    },
+    {
+      "id": "1a-u5-hard-%EC%B4%88%EC%BD%9C%EB%A6%BF",
+      "ko": "초콜릿",
+      "en": "chocolate",
+      "translations": {
+        "vi": "sô cô la",
+        "zh": "巧克力",
+        "ru": "шоколад"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%9B%94%EC%9A%94%EC%9D%BC",
+      "ko": "월요일",
+      "en": "Monday",
+      "translations": {
+        "vi": "thứ Hai",
+        "zh": "星期一",
+        "ru": "понедельник"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%ED%99%94%EC%9A%94%EC%9D%BC",
+      "ko": "화요일",
+      "en": "Tuesday",
+      "translations": {
+        "vi": "thứ Ba",
+        "zh": "星期二",
+        "ru": "вторник"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%88%98%EC%9A%94%EC%9D%BC",
+      "ko": "수요일",
+      "en": "Wednesday",
+      "translations": {
+        "vi": "thứ Tư",
+        "zh": "星期三",
+        "ru": "среда"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EB%AA%A9%EC%9A%94%EC%9D%BC",
+      "ko": "목요일",
+      "en": "Thursday",
+      "translations": {
+        "vi": "thứ Năm",
+        "zh": "星期四",
+        "ru": "четверг"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EA%B8%88%EC%9A%94%EC%9D%BC",
+      "ko": "금요일",
+      "en": "Friday",
+      "translations": {
+        "vi": "thứ Sáu",
+        "zh": "星期五",
+        "ru": "пятница"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%ED%86%A0%EC%9A%94%EC%9D%BC",
+      "ko": "토요일",
+      "en": "Saturday",
+      "translations": {
+        "vi": "thứ Bảy",
+        "zh": "星期六",
+        "ru": "суббота"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%9D%BC%EC%9A%94%EC%9D%BC",
+      "ko": "일요일",
+      "en": "Sunday",
+      "translations": {
+        "vi": "Chủ nhật",
+        "zh": "星期日",
+        "ru": "воскресенье"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%ED%8F%89%EC%9D%BC",
+      "ko": "평일",
+      "en": "weekday",
+      "translations": {
+        "vi": "ngày trong tuần",
+        "zh": "工作日",
+        "ru": "будний день"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%A3%BC%EB%A7%90",
+      "ko": "주말",
+      "en": "weekend",
+      "translations": {
+        "vi": "cuối tuần",
+        "zh": "周末",
+        "ru": "выходные"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%96%B4%EC%A0%9C",
+      "ko": "어제",
+      "en": "yesterday",
+      "translations": {
+        "vi": "hôm qua",
+        "zh": "昨天",
+        "ru": "вчера"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%98%A4%EB%8A%98",
+      "ko": "오늘",
+      "en": "today",
+      "translations": {
+        "vi": "hôm nay",
+        "zh": "今天",
+        "ru": "сегодня"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EB%82%B4%EC%9D%BC",
+      "ko": "내일",
+      "en": "tomorrow",
+      "translations": {
+        "vi": "ngày mai",
+        "zh": "明天",
+        "ru": "завтра"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%A7%80%EB%82%9C%EC%A3%BC",
+      "ko": "지난주",
+      "en": "last week",
+      "translations": {
+        "vi": "tuần trước",
+        "zh": "上周",
+        "ru": "прошлая неделя"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%9D%B4%EB%B2%88%20%EC%A3%BC",
+      "ko": "이번 주",
+      "en": "this week",
+      "translations": {
+        "vi": "tuần này",
+        "zh": "本周",
+        "ru": "эта неделя"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%8B%A4%EC%9D%8C%20%EC%A3%BC",
+      "ko": "다음 주",
+      "en": "next week",
+      "translations": {
+        "vi": "tuần sau",
+        "zh": "下周",
+        "ru": "следующая неделя"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%95%84%EC%B9%A8",
+      "ko": "아침",
+      "en": "morning",
+      "translations": {
+        "vi": "buổi sáng",
+        "zh": "早上",
+        "ru": "утро"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%A0%90%EC%8B%AC",
+      "ko": "점심",
+      "en": "noon",
+      "translations": {
+        "vi": "buổi trưa",
+        "zh": "中午",
+        "ru": "полдень"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%A0%80%EB%85%81",
+      "ko": "저녁",
+      "en": "evening",
+      "translations": {
+        "vi": "buổi tối",
+        "zh": "晚上",
+        "ru": "вечер"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%8B%9C%EA%B0%84",
+      "ko": "시간",
+      "en": "time",
+      "translations": {
+        "vi": "thời gian",
+        "zh": "时间",
+        "ru": "время"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%ED%83%9C%EA%B6%8C%EB%8F%84",
+      "ko": "태권도",
+      "en": "Taekwondo",
+      "translations": {
+        "vi": "Taekwondo",
+        "zh": "跆拳道",
+        "ru": "тхэквондо"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%95%BD%EC%86%8D",
+      "ko": "약속",
+      "en": "plans",
+      "translations": {
+        "vi": "cuộc hẹn",
+        "zh": "约定",
+        "ru": "договорённость о встрече"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%AC%B4%EC%8A%A8",
+      "ko": "무슨",
+      "en": "what",
+      "translations": {
+        "vi": "gì/loại gì",
+        "zh": "什么",
+        "ru": "какой"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%9A%94%EC%9D%BC",
+      "ko": "요일",
+      "en": "day of the week",
+      "translations": {
+        "vi": "thứ trong tuần",
+        "zh": "星期（周一至周日）",
+        "ru": "день недели"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%85%B8%EB%9E%98%EB%B0%A9",
+      "ko": "노래방",
+      "en": "noraebang (singing room)",
+      "translations": {
+        "vi": "phòng hát karaoke",
+        "zh": "练歌房",
+        "ru": "караоке-комната"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%9D%BC%EC%9B%94",
+      "ko": "일월",
+      "en": "January",
+      "translations": {
+        "vi": "tháng Một",
+        "zh": "一月",
+        "ru": "январь"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%9D%B4%EC%9B%94",
+      "ko": "이월",
+      "en": "February",
+      "translations": {
+        "vi": "tháng Hai",
+        "zh": "二月",
+        "ru": "февраль"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%82%BC%EC%9B%94",
+      "ko": "삼월",
+      "en": "March",
+      "translations": {
+        "vi": "tháng Ba",
+        "zh": "三月",
+        "ru": "март"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%82%AC%EC%9B%94",
+      "ko": "사월",
+      "en": "April",
+      "translations": {
+        "vi": "tháng Tư",
+        "zh": "四月",
+        "ru": "апрель"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%98%A4%EC%9B%94",
+      "ko": "오월",
+      "en": "May",
+      "translations": {
+        "vi": "tháng Năm",
+        "zh": "五月",
+        "ru": "май"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%9C%A0%EC%9B%94",
+      "ko": "유월",
+      "en": "June",
+      "translations": {
+        "vi": "tháng Sáu",
+        "zh": "六月",
+        "ru": "июнь"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%B9%A0%EC%9B%94",
+      "ko": "칠월",
+      "en": "July",
+      "translations": {
+        "vi": "tháng Bảy",
+        "zh": "七月",
+        "ru": "июль"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%ED%8C%94%EC%9B%94",
+      "ko": "팔월",
+      "en": "August",
+      "translations": {
+        "vi": "tháng Tám",
+        "zh": "八月",
+        "ru": "август"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EA%B5%AC%EC%9B%94",
+      "ko": "구월",
+      "en": "September",
+      "translations": {
+        "vi": "tháng Chín",
+        "zh": "九月",
+        "ru": "сентябрь"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%8B%9C%EC%9B%94",
+      "ko": "시월",
+      "en": "October",
+      "translations": {
+        "vi": "tháng Mười",
+        "zh": "十月",
+        "ru": "октябрь"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%8B%AD%EC%9D%BC%EC%9B%94",
+      "ko": "십일월",
+      "en": "November",
+      "translations": {
+        "vi": "tháng Mười một",
+        "zh": "十一月",
+        "ru": "ноябрь"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%8B%AD%EC%9D%B4%EC%9B%94",
+      "ko": "십이월",
+      "en": "December",
+      "translations": {
+        "vi": "tháng Mười hai",
+        "zh": "十二月",
+        "ru": "декабрь"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%9B%94",
+      "ko": "월",
+      "en": "month",
+      "translations": {
+        "vi": "tháng",
+        "zh": "月",
+        "ru": "месяц"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EC%9D%BC",
+      "ko": "일",
+      "en": "day",
+      "translations": {
+        "vi": "ngày",
+        "zh": "日",
+        "ru": "день"
+      }
+    },
+    {
+      "id": "1a-u6-standard-%EB%A9%B0%EC%B9%A0",
+      "ko": "며칠",
+      "en": "what date",
+      "translations": {
+        "vi": "ngày mấy",
+        "zh": "几号",
+        "ru": "какое число"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EA%B5%AC%EA%B2%BD%ED%95%98%EB%8B%A4",
+      "ko": "구경하다",
+      "en": "to watch",
+      "translations": {
+        "vi": "tham quan/ngắm",
+        "zh": "参观/观赏",
+        "ru": "осматривать"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%93%B1%EC%82%B0%ED%95%98%EB%8B%A4",
+      "ko": "등산하다",
+      "en": "to hike",
+      "translations": {
+        "vi": "leo núi",
+        "zh": "登山",
+        "ru": "ходить в горы"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%B9%A8%EB%9E%98%ED%95%98%EB%8B%A4",
+      "ko": "빨래하다",
+      "en": "to do laundry",
+      "translations": {
+        "vi": "giặt đồ",
+        "zh": "洗衣服",
+        "ru": "стирать"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%82%AC%EC%A7%84%EC%9D%84%20%EC%B0%8D%EB%8B%A4",
+      "ko": "사진을 찍다",
+      "en": "to take a photo",
+      "translations": {
+        "vi": "chụp ảnh",
+        "zh": "拍照",
+        "ru": "фотографировать"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%82%B0%EC%B1%85%ED%95%98%EB%8B%A4",
+      "ko": "산책하다",
+      "en": "to take a walk",
+      "translations": {
+        "vi": "đi dạo",
+        "zh": "散步",
+        "ru": "гулять"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%87%BC%ED%95%91%ED%95%98%EB%8B%A4",
+      "ko": "쇼핑하다",
+      "en": "to shop",
+      "translations": {
+        "vi": "đi mua sắm",
+        "zh": "购物",
+        "ru": "ходить за покупками"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%B2%AD%EC%86%8C%ED%95%98%EB%8B%A4",
+      "ko": "청소하다",
+      "en": "to clean",
+      "translations": {
+        "vi": "dọn dẹp",
+        "zh": "打扫",
+        "ru": "убирать"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%B0%A5",
+      "ko": "밥",
+      "en": "meal",
+      "translations": {
+        "vi": "bữa ăn",
+        "zh": "饭/一餐",
+        "ru": "еда/приём пищи"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%ED%95%AD%EC%83%81",
+      "ko": "항상",
+      "en": "always",
+      "translations": {
+        "vi": "luôn luôn",
+        "zh": "总是",
+        "ru": "всегда"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EA%B7%B8%EB%9F%B0%EB%8D%B0",
+      "ko": "그런데",
+      "en": "but",
+      "translations": {
+        "vi": "nhưng",
+        "zh": "但是",
+        "ru": "но"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%A0%9C%EC%A3%BC%EB%8F%84",
+      "ko": "제주도",
+      "en": "Jeju Island",
+      "translations": {
+        "vi": "đảo Jeju",
+        "zh": "济州岛",
+        "ru": "остров Чеджу"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%B0%94%EB%8B%A4",
+      "ko": "바다",
+      "en": "sea",
+      "translations": {
+        "vi": "biển",
+        "zh": "海",
+        "ru": "море"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%B3%B4%ED%86%B5",
+      "ko": "보통",
+      "en": "usually",
+      "translations": {
+        "vi": "thông thường",
+        "zh": "通常",
+        "ru": "обычно"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%9D%B4%ED%83%9C%EC%9B%90",
+      "ko": "이태원",
+      "en": "Itaewon",
+      "translations": {
+        "vi": "Itaewon",
+        "zh": "梨泰院",
+        "ru": "Итхэвон"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%9D%B8%EC%82%AC%EB%8F%99",
+      "ko": "인사동",
+      "en": "Insa-dong",
+      "translations": {
+        "vi": "Insa-dong",
+        "zh": "仁寺洞",
+        "ru": "Инсадон"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%B6%80%EC%82%B0",
+      "ko": "부산",
+      "en": "Busan",
+      "translations": {
+        "vi": "Busan",
+        "zh": "釜山",
+        "ru": "Пусан"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%96%B8%EC%A0%9C",
+      "ko": "언제",
+      "en": "when",
+      "translations": {
+        "vi": "khi nào",
+        "zh": "什么时候",
+        "ru": "когда"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%82%A0%EC%A7%9C",
+      "ko": "날짜",
+      "en": "date",
+      "translations": {
+        "vi": "ngày tháng",
+        "zh": "日期",
+        "ru": "дата"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%8C%80%EC%82%AC%EA%B4%80",
+      "ko": "대사관",
+      "en": "embassy",
+      "translations": {
+        "vi": "đại sứ quán",
+        "zh": "大使馆",
+        "ru": "посольство"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EA%B0%80%EB%A5%B4%EC%B9%98%EB%8B%A4",
+      "ko": "가르치다",
+      "en": "to teach",
+      "translations": {
+        "vi": "dạy",
+        "zh": "教",
+        "ru": "преподавать"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%9D%BC%EB%B3%B8%EC%96%B4",
+      "ko": "일본어",
+      "en": "Japanese",
+      "translations": {
+        "vi": "tiếng Nhật",
+        "zh": "日语",
+        "ru": "японский язык"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%87%BC%ED%95%91",
+      "ko": "쇼핑",
+      "en": "shopping",
+      "translations": {
+        "vi": "việc mua sắm",
+        "zh": "购物",
+        "ru": "покупки"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%9A%94%EB%A6%AC",
+      "ko": "요리",
+      "en": "cooking",
+      "translations": {
+        "vi": "việc nấu ăn",
+        "zh": "烹饪",
+        "ru": "приготовление еды"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%AA%A8%EC%9E%90",
+      "ko": "모자",
+      "en": "hat",
+      "translations": {
+        "vi": "mũ",
+        "zh": "帽子",
+        "ru": "шапка/шляпа"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%8B%9C%ED%97%98",
+      "ko": "시험",
+      "en": "test",
+      "translations": {
+        "vi": "bài thi",
+        "zh": "考试",
+        "ru": "экзамен"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4",
+      "ko": "크리스마스",
+      "en": "Christmas",
+      "translations": {
+        "vi": "Giáng sinh",
+        "zh": "圣诞节",
+        "ru": "Рождество"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%ED%95%98%EA%B3%A0",
+      "ko": "하고",
+      "en": "with",
+      "translations": {
+        "vi": "với",
+        "zh": "和/跟",
+        "ru": "с"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%9A%B4%EC%A0%84%ED%95%98%EB%8B%A4",
+      "ko": "운전하다",
+      "en": "to drive",
+      "translations": {
+        "vi": "lái xe",
+        "zh": "开车",
+        "ru": "водить машину"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%B0%A9%ED%95%99",
+      "ko": "방학",
+      "en": "(school) break",
+      "translations": {
+        "vi": "kỳ nghỉ học",
+        "zh": "学校假期",
+        "ru": "каникулы"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EC%A0%90%EC%8B%AC-f3bb79e4",
+      "ko": "점심",
+      "en": "lunch",
+      "translations": {
+        "vi": "bữa trưa",
+        "zh": "午饭",
+        "ru": "обед"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%AA%A8%EB%91%90",
+      "ko": "모두",
+      "en": "all",
+      "translations": {
+        "vi": "tất cả",
+        "zh": "全部",
+        "ru": "всё"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%85%B8%EB%9E%98%ED%95%98%EB%8B%A4",
+      "ko": "노래하다",
+      "en": "to sing",
+      "translations": {
+        "vi": "hát",
+        "zh": "唱歌",
+        "ru": "петь"
+      }
+    },
+    {
+      "id": "1a-u6-hard-%EB%8F%8C%ED%95%98%EB%A5%B4%EB%B0%A9",
+      "ko": "돌하르방",
+      "en": "dolhareubang",
+      "translations": {
+        "vi": "tượng đá dolhareubang",
+        "zh": "石头爷爷像",
+        "ru": "каменная статуя тольхарубан"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%9D%BC%EC%96%B4%EB%82%98%EB%8B%A4",
+      "ko": "일어나다",
+      "en": "to get up",
+      "translations": {
+        "vi": "thức dậy",
+        "zh": "起床",
+        "ru": "вставать"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%84%B8%EC%88%98%ED%95%98%EB%8B%A4",
+      "ko": "세수하다",
+      "en": "to wash one's face",
+      "translations": {
+        "vi": "rửa mặt",
+        "zh": "洗脸",
+        "ru": "умываться"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%9D%B4%EB%A5%BC%20%EB%8B%A6%EB%8B%A4",
+      "ko": "이를 닦다",
+      "en": "to brush one's teeth",
+      "translations": {
+        "vi": "đánh răng",
+        "zh": "刷牙",
+        "ru": "чистить зубы"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%ED%99%94%EC%9E%A5%ED%95%98%EB%8B%A4",
+      "ko": "화장하다",
+      "en": "to put on makeup",
+      "translations": {
+        "vi": "trang điểm",
+        "zh": "化妆",
+        "ru": "краситься"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%98%B7%EC%9D%84%20%EC%9E%85%EB%8B%A4",
+      "ko": "옷을 입다",
+      "en": "to wear clothes",
+      "translations": {
+        "vi": "mặc quần áo",
+        "zh": "穿衣服",
+        "ru": "одеваться"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%83%A4%EC%9B%8C%ED%95%98%EB%8B%A4",
+      "ko": "샤워하다",
+      "en": "to shower",
+      "translations": {
+        "vi": "tắm vòi hoa sen",
+        "zh": "淋浴",
+        "ru": "принимать душ"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%9A%94%EB%A6%AC%ED%95%98%EB%8B%A4",
+      "ko": "요리하다",
+      "en": "to cook",
+      "translations": {
+        "vi": "nấu ăn",
+        "zh": "做饭",
+        "ru": "готовить еду"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EB%8B%A4",
+      "ko": "이야기하다",
+      "en": "to talk",
+      "translations": {
+        "vi": "trò chuyện",
+        "zh": "聊天",
+        "ru": "разговаривать"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%B9%A8%EB%A6%AC",
+      "ko": "빨리",
+      "en": "quickly",
+      "translations": {
+        "vi": "nhanh chóng",
+        "zh": "快",
+        "ru": "быстро"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%B2%9C%EC%B2%9C%ED%9E%88",
+      "ko": "천천히",
+      "en": "slowly",
+      "translations": {
+        "vi": "chậm rãi",
+        "zh": "慢慢地",
+        "ru": "медленно"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%A1%B0%EA%B8%88",
+      "ko": "조금",
+      "en": "a little",
+      "translations": {
+        "vi": "một ít",
+        "zh": "一点儿",
+        "ru": "немного"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%A7%8E%EC%9D%B4",
+      "ko": "많이",
+      "en": "a lot",
+      "translations": {
+        "vi": "rất nhiều",
+        "zh": "很多",
+        "ru": "много"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%9D%BC%EC%B0%8D",
+      "ko": "일찍",
+      "en": "early",
+      "translations": {
+        "vi": "sớm",
+        "zh": "早",
+        "ru": "рано"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%8A%A6%EA%B2%8C",
+      "ko": "늦게",
+      "en": "late",
+      "translations": {
+        "vi": "muộn",
+        "zh": "晚",
+        "ru": "поздно"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%AF%A4",
+      "ko": "쯤",
+      "en": "about/approximately",
+      "translations": {
+        "vi": "khoảng",
+        "zh": "大约",
+        "ru": "примерно"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%9A%94%EA%B0%80",
+      "ko": "요가",
+      "en": "yoga",
+      "translations": {
+        "vi": "yoga",
+        "zh": "瑜伽",
+        "ru": "йога"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%9A%8C%EC%9D%98%ED%95%98%EB%8B%A4",
+      "ko": "회의하다",
+      "en": "to hold a meeting",
+      "translations": {
+        "vi": "họp",
+        "zh": "开会",
+        "ru": "проводить собрание"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%88%98%EC%97%85",
+      "ko": "수업",
+      "en": "class",
+      "translations": {
+        "vi": "buổi học",
+        "zh": "课程",
+        "ru": "занятие"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%9A%94%EC%A6%98",
+      "ko": "요즘",
+      "en": "these days",
+      "translations": {
+        "vi": "dạo này",
+        "zh": "最近",
+        "ru": "в последнее время"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EA%B7%BC%EC%B2%98",
+      "ko": "근처",
+      "en": "nearby",
+      "translations": {
+        "vi": "gần đây/ở gần",
+        "zh": "附近",
+        "ru": "поблизости"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%83%9D%ED%99%9C",
+      "ko": "생활",
+      "en": "life",
+      "translations": {
+        "vi": "sinh hoạt/cuộc sống",
+        "zh": "生活",
+        "ru": "повседневная жизнь"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%88%98%EC%97%85%EC%9D%B4%20%EB%81%9D%EB%82%98%EB%8B%A4",
+      "ko": "수업이 끝나다",
+      "en": "class is over",
+      "translations": {
+        "vi": "kết thúc giờ học",
+        "zh": "下课",
+        "ru": "занятие заканчивается"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%8B%9C%ED%97%98%EC%9D%B4%20%EB%81%9D%EB%82%98%EB%8B%A4",
+      "ko": "시험이 끝나다",
+      "en": "test is over",
+      "translations": {
+        "vi": "kết thúc bài thi",
+        "zh": "考试结束",
+        "ru": "экзамен заканчивается"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%97%AC%ED%96%89%ED%95%98%EB%8B%A4",
+      "ko": "여행하다",
+      "en": "to travel",
+      "translations": {
+        "vi": "đi du lịch",
+        "zh": "旅行",
+        "ru": "путешествовать"
+      }
+    },
+    {
+      "id": "1a-u7-standard-%EC%BA%A0%ED%95%91%EC%9D%84%20%ED%95%98%EB%8B%A4",
+      "ko": "캠핑을 하다",
+      "en": "to go camping",
+      "translations": {
+        "vi": "đi cắm trại",
+        "zh": "露营",
+        "ru": "ходить в поход с палаткой"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%B6%95%EA%B5%AC%ED%95%98%EB%8B%A4",
+      "ko": "축구하다",
+      "en": "to play soccer",
+      "translations": {
+        "vi": "chơi bóng đá",
+        "zh": "踢足球",
+        "ru": "играть в футбол"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%86%8D%EA%B5%AC%ED%95%98%EB%8B%A4",
+      "ko": "농구하다",
+      "en": "to play basketball",
+      "translations": {
+        "vi": "chơi bóng rổ",
+        "zh": "打篮球",
+        "ru": "играть в баскетбол"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%95%BC%EA%B5%AC%ED%95%98%EB%8B%A4",
+      "ko": "야구하다",
+      "en": "to play baseball",
+      "translations": {
+        "vi": "chơi bóng chày",
+        "zh": "打棒球",
+        "ru": "играть в бейсбол"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%88%98%EC%98%81%ED%95%98%EB%8B%A4",
+      "ko": "수영하다",
+      "en": "to swim",
+      "translations": {
+        "vi": "bơi",
+        "zh": "游泳",
+        "ru": "плавать"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%85%8C%EB%8B%88%EC%8A%A4%20%EC%B9%98%EB%8B%A4",
+      "ko": "테니스 치다",
+      "en": "to play tennis",
+      "translations": {
+        "vi": "chơi quần vợt",
+        "zh": "打网球",
+        "ru": "играть в теннис"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EA%B3%A8%ED%94%84%20%EC%B9%98%EB%8B%A4",
+      "ko": "골프 치다",
+      "en": "to play golf",
+      "translations": {
+        "vi": "chơi gôn",
+        "zh": "打高尔夫球",
+        "ru": "играть в гольф"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%95%9C%EA%B0%95",
+      "ko": "한강",
+      "en": "Hangang/Han River",
+      "translations": {
+        "vi": "sông Hàn",
+        "zh": "汉江",
+        "ru": "река Ханган"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%BA%A0%ED%95%91%EC%9E%A5",
+      "ko": "캠핑장",
+      "en": "campsite",
+      "translations": {
+        "vi": "khu cắm trại",
+        "zh": "露营地",
+        "ru": "кемпинг"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%A0%95%EB%A7%90",
+      "ko": "정말",
+      "en": "really",
+      "translations": {
+        "vi": "thật sự",
+        "zh": "真的",
+        "ru": "действительно"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%A8%BC%EC%A0%80",
+      "ko": "먼저",
+      "en": "first",
+      "translations": {
+        "vi": "trước tiên",
+        "zh": "首先",
+        "ru": "сначала"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%95%9C%EB%B3%B5",
+      "ko": "한복",
+      "en": "hanbok",
+      "translations": {
+        "vi": "hanbok",
+        "zh": "韩服",
+        "ru": "ханбок"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%B9%8C%EB%A6%AC%EB%8B%A4",
+      "ko": "빌리다",
+      "en": "to rent",
+      "translations": {
+        "vi": "thuê/mượn",
+        "zh": "租借",
+        "ru": "брать напрокат"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EA%B2%BD%EB%B3%B5%EA%B6%81",
+      "ko": "경복궁",
+      "en": "Gyeongbokgung Palace",
+      "translations": {
+        "vi": "cung điện Gyeongbokgung",
+        "zh": "景福宫",
+        "ru": "дворец Кёнбоккун"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%B0%A4",
+      "ko": "밤",
+      "en": "night",
+      "translations": {
+        "vi": "ban đêm",
+        "zh": "夜晚",
+        "ru": "ночь"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%9E%98%EB%93%A4%EB%8B%A4",
+      "ko": "힘들다",
+      "en": "to be hard/tough",
+      "translations": {
+        "vi": "vất vả",
+        "zh": "费劲",
+        "ru": "тяжело"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%95%84%EC%A7%81",
+      "ko": "아직",
+      "en": "not yet",
+      "translations": {
+        "vi": "chưa",
+        "zh": "还没",
+        "ru": "ещё нет"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%B2%88",
+      "ko": "번",
+      "en": "time(s)",
+      "translations": {
+        "vi": "lần",
+        "zh": "次",
+        "ru": "раз"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%B3%B4%ED%86%B5",
+      "ko": "보통",
+      "en": "usually",
+      "translations": {
+        "vi": "thông thường",
+        "zh": "通常",
+        "ru": "обычно"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%B0%A5",
+      "ko": "밥",
+      "en": "rice",
+      "translations": {
+        "vi": "cơm",
+        "zh": "米饭",
+        "ru": "варёный рис"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%9A%8C%EC%9D%98",
+      "ko": "회의",
+      "en": "meeting",
+      "translations": {
+        "vi": "cuộc họp",
+        "zh": "会议",
+        "ru": "собрание"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%84%B8%EC%9D%BC",
+      "ko": "세일",
+      "en": "sale",
+      "translations": {
+        "vi": "đợt giảm giá",
+        "zh": "打折促销",
+        "ru": "распродажа"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%AA%BD",
+      "ko": "쪽",
+      "en": "page",
+      "translations": {
+        "vi": "trang",
+        "zh": "页",
+        "ru": "страница"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EA%B7%B8%EB%9F%BC",
+      "ko": "그럼",
+      "en": "then",
+      "translations": {
+        "vi": "vậy thì",
+        "zh": "那么",
+        "ru": "тогда"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%B6%80%EC%82%B0",
+      "ko": "부산",
+      "en": "Busan",
+      "translations": {
+        "vi": "Busan",
+        "zh": "釜山",
+        "ru": "Пусан"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%9E%90%EC%A3%BC",
+      "ko": "자주",
+      "en": "often",
+      "translations": {
+        "vi": "thường xuyên",
+        "zh": "经常",
+        "ru": "часто"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%A7%9E%EB%8B%A4",
+      "ko": "맞다",
+      "en": "to be right",
+      "translations": {
+        "vi": "đúng",
+        "zh": "正确",
+        "ru": "быть правильным"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EA%B7%B8%EB%9E%98%EC%84%9C",
+      "ko": "그래서",
+      "en": "so",
+      "translations": {
+        "vi": "vì vậy",
+        "zh": "所以",
+        "ru": "поэтому"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%93%A4",
+      "ko": "들",
+      "en": "plural particle",
+      "translations": {
+        "vi": "hậu tố chỉ số nhiều",
+        "zh": "复数后缀",
+        "ru": "суффикс множественного числа"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%A7%90%ED%95%98%EB%8B%A4",
+      "ko": "말하다",
+      "en": "to speak",
+      "translations": {
+        "vi": "nói",
+        "zh": "说话",
+        "ru": "говорить"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%8B%AB%EB%8B%A4",
+      "ko": "싫다",
+      "en": "to not like",
+      "translations": {
+        "vi": "không thích",
+        "zh": "不喜欢",
+        "ru": "не любить"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%A0%81%EB%8B%A4",
+      "ko": "적다",
+      "en": "to be few/little",
+      "translations": {
+        "vi": "ít",
+        "zh": "少",
+        "ru": "быть в небольшом количестве/мало"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EB%98%91%EB%98%91%ED%95%98%EB%8B%A4",
+      "ko": "똑똑하다",
+      "en": "to be smart",
+      "translations": {
+        "vi": "thông minh",
+        "zh": "聪明",
+        "ru": "умный"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%94%BC%EA%B3%A4%ED%95%98%EB%8B%A4",
+      "ko": "피곤하다",
+      "en": "to be tired",
+      "translations": {
+        "vi": "mệt mỏi",
+        "zh": "疲倦",
+        "ru": "уставший"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5",
+      "ko": "테니스장",
+      "en": "tennis court",
+      "translations": {
+        "vi": "sân quần vợt",
+        "zh": "网球场",
+        "ru": "теннисный корт"
+      }
+    },
+    {
+      "id": "1a-u7-hard-%EC%B6%95%ED%95%98%ED%95%98%EB%8B%A4",
+      "ko": "축하하다",
+      "en": "to congratulate",
+      "translations": {
+        "vi": "chúc mừng",
+        "zh": "祝贺",
+        "ru": "поздравлять"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EB%82%A0%EC%94%A8",
+      "ko": "날씨",
+      "en": "weather",
+      "translations": {
+        "vi": "thời tiết",
+        "zh": "天气",
+        "ru": "погода"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EB%A7%91%EB%8B%A4",
+      "ko": "맑다",
+      "en": "to be sunny",
+      "translations": {
+        "vi": "trời quang",
+        "zh": "晴朗",
+        "ru": "ясный"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%ED%9D%90%EB%A6%AC%EB%8B%A4",
+      "ko": "흐리다",
+      "en": "to be cloudy",
+      "translations": {
+        "vi": "nhiều mây",
+        "zh": "阴天",
+        "ru": "пасмурный"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EB%B9%84%EA%B0%80%20%EC%98%A4%EB%8B%A4",
+      "ko": "비가 오다",
+      "en": "to rain",
+      "translations": {
+        "vi": "mưa",
+        "zh": "下雨",
+        "ru": "идёт дождь"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EB%88%88%EC%9D%B4%20%EC%98%A4%EB%8B%A4",
+      "ko": "눈이 오다",
+      "en": "to snow",
+      "translations": {
+        "vi": "tuyết rơi",
+        "zh": "下雪",
+        "ru": "идёт снег"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EB%94%B0%EB%9C%BB%ED%95%98%EB%8B%A4",
+      "ko": "따뜻하다",
+      "en": "to be warm",
+      "translations": {
+        "vi": "ấm áp",
+        "zh": "温暖",
+        "ru": "тёплый"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EC%8B%9C%EC%9B%90%ED%95%98%EB%8B%A4",
+      "ko": "시원하다",
+      "en": "to be cool",
+      "translations": {
+        "vi": "mát mẻ",
+        "zh": "凉爽",
+        "ru": "прохладный"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EB%B0%94%EB%9E%8C%EC%9D%B4%20%EB%B6%88%EB%8B%A4",
+      "ko": "바람이 불다",
+      "en": "to be windy",
+      "translations": {
+        "vi": "có gió",
+        "zh": "刮风",
+        "ru": "дует ветер"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B3%84%EC%A0%88",
+      "ko": "계절",
+      "en": "season",
+      "translations": {
+        "vi": "mùa",
+        "zh": "季节",
+        "ru": "время года"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%B4%84",
+      "ko": "봄",
+      "en": "spring",
+      "translations": {
+        "vi": "mùa xuân",
+        "zh": "春天",
+        "ru": "весна"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%97%AC%EB%A6%84",
+      "ko": "여름",
+      "en": "summer",
+      "translations": {
+        "vi": "mùa hè",
+        "zh": "夏天",
+        "ru": "лето"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B0%80%EC%9D%84",
+      "ko": "가을",
+      "en": "fall/autumn",
+      "translations": {
+        "vi": "mùa thu",
+        "zh": "秋天",
+        "ru": "осень"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B2%A8%EC%9A%B8",
+      "ko": "겨울",
+      "en": "winter",
+      "translations": {
+        "vi": "mùa đông",
+        "zh": "冬天",
+        "ru": "зима"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%96%B4%EB%95%8C%EC%9A%94",
+      "ko": "어때요",
+      "en": "How is it",
+      "translations": {
+        "vi": "thế nào",
+        "zh": "怎么样",
+        "ru": "Как вам?"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%9D%B4%EB%94%B0",
+      "ko": "이따",
+      "en": "later",
+      "translations": {
+        "vi": "lát nữa",
+        "zh": "一会儿以后",
+        "ru": "позже"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5",
+      "ko": "테니스장",
+      "en": "tennis court",
+      "translations": {
+        "vi": "sân quần vợt",
+        "zh": "网球场",
+        "ru": "теннисный корт"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%8A%A4%ED%82%A4%EC%9E%A5",
+      "ko": "스키장",
+      "en": "ski resort",
+      "translations": {
+        "vi": "khu trượt tuyết",
+        "zh": "滑雪场",
+        "ru": "горнолыжный курорт"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B0%95%EC%9B%90%EB%8F%84",
+      "ko": "강원도",
+      "en": "Gangwon-do (Province)",
+      "translations": {
+        "vi": "tỉnh Gangwon",
+        "zh": "江原道",
+        "ru": "провинция Канвондо"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%98%88%EB%BB%90%EC%9A%94",
+      "ko": "예뻐요",
+      "en": "It's pretty",
+      "translations": {
+        "vi": "đẹp quá",
+        "zh": "很漂亮",
+        "ru": "красиво"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EC%B6%A5%EB%8B%A4",
+      "ko": "춥다",
+      "en": "to be cold",
+      "translations": {
+        "vi": "lạnh",
+        "zh": "冷",
+        "ru": "холодный"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EB%8D%A5%EB%8B%A4",
+      "ko": "덥다",
+      "en": "to be hot",
+      "translations": {
+        "vi": "nóng",
+        "zh": "热",
+        "ru": "жаркий"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EC%96%B4%EB%A0%B5%EB%8B%A4",
+      "ko": "어렵다",
+      "en": "to be difficult",
+      "translations": {
+        "vi": "khó",
+        "zh": "难",
+        "ru": "трудный"
+      }
+    },
+    {
+      "id": "1a-u8-standard-%EC%89%BD%EB%8B%A4",
+      "ko": "쉽다",
+      "en": "to be easy",
+      "translations": {
+        "vi": "dễ",
+        "zh": "容易",
+        "ru": "лёгкий по сложности"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%AC%B4%EA%B2%81%EB%8B%A4",
+      "ko": "무겁다",
+      "en": "to be heavy",
+      "translations": {
+        "vi": "nặng",
+        "zh": "重",
+        "ru": "тяжёлый"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B0%80%EB%B3%8D%EB%8B%A4",
+      "ko": "가볍다",
+      "en": "to be light",
+      "translations": {
+        "vi": "nhẹ",
+        "zh": "轻",
+        "ru": "лёгкий по весу"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%A7%B5%EB%8B%A4",
+      "ko": "맵다",
+      "en": "to be spicy",
+      "translations": {
+        "vi": "cay",
+        "zh": "辣",
+        "ru": "острый на вкус"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%AC%B4%EC%84%AD%EB%8B%A4",
+      "ko": "무섭다",
+      "en": "to be scary",
+      "translations": {
+        "vi": "đáng sợ",
+        "zh": "可怕",
+        "ru": "страшный"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B7%80%EC%97%BD%EB%8B%A4",
+      "ko": "귀엽다",
+      "en": "to be cute",
+      "translations": {
+        "vi": "dễ thương",
+        "zh": "可爱",
+        "ru": "милый"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%B0%A9%ED%95%99",
+      "ko": "방학",
+      "en": "(school) break",
+      "translations": {
+        "vi": "kỳ nghỉ học",
+        "zh": "学校假期",
+        "ru": "каникулы"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%8A%A4%ED%82%A4(%EB%A5%BC)%20%ED%83%80%EB%8B%A4",
+      "ko": "스키(를) 타다",
+      "en": "to ski",
+      "translations": {
+        "vi": "trượt tuyết",
+        "zh": "滑雪",
+        "ru": "кататься на лыжах"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%B2%98%EC%9D%8C",
+      "ko": "처음",
+      "en": "for the first time",
+      "translations": {
+        "vi": "lần đầu tiên",
+        "zh": "第一次",
+        "ru": "в первый раз"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%ED%95%98%EB%8A%98",
+      "ko": "하늘",
+      "en": "sky",
+      "translations": {
+        "vi": "bầu trời",
+        "zh": "天空",
+        "ru": "небо"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B0%95%EC%95%84%EC%A7%80",
+      "ko": "강아지",
+      "en": "puppy",
+      "translations": {
+        "vi": "chó con",
+        "zh": "小狗",
+        "ru": "щенок"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B3%84%EC%86%8D",
+      "ko": "계속",
+      "en": "continuously",
+      "translations": {
+        "vi": "liên tục",
+        "zh": "持续地",
+        "ru": "непрерывно"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%82%98%EA%B0%80%EB%8B%A4",
+      "ko": "나가다",
+      "en": "to go out",
+      "translations": {
+        "vi": "đi ra ngoài",
+        "zh": "出去",
+        "ru": "выходить"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%8B%9C%ED%97%98",
+      "ko": "시험",
+      "en": "test",
+      "translations": {
+        "vi": "bài thi",
+        "zh": "考试",
+        "ru": "экзамен"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%ED%95%98%EC%A7%80%EB%A7%8C",
+      "ko": "하지만",
+      "en": "but",
+      "translations": {
+        "vi": "nhưng",
+        "zh": "但是",
+        "ru": "но"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%B0%A9%EC%BD%95",
+      "ko": "방콕",
+      "en": "Bangkok",
+      "translations": {
+        "vi": "Bangkok",
+        "zh": "曼谷",
+        "ru": "Бангкок"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%8B%A4%EC%9D%8C",
+      "ko": "다음",
+      "en": "next",
+      "translations": {
+        "vi": "tiếp theo",
+        "zh": "接下来",
+        "ru": "следующий"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%95%84%EA%B9%8C",
+      "ko": "아까",
+      "en": "a minute/moment ago",
+      "translations": {
+        "vi": "vừa nãy",
+        "zh": "刚才",
+        "ru": "только что"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%BC%9C%EB%8B%A4",
+      "ko": "켜다",
+      "en": "to turn on",
+      "translations": {
+        "vi": "bật lên",
+        "zh": "打开（电器）",
+        "ru": "включать"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%96%B4%EB%95%A0%EC%96%B4%EC%9A%94",
+      "ko": "어땠어요",
+      "en": "How was it",
+      "translations": {
+        "vi": "lúc đó thế nào",
+        "zh": "当时怎么样",
+        "ru": "как было"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%9A%94%EC%A6%98",
+      "ko": "요즘",
+      "en": "these days",
+      "translations": {
+        "vi": "dạo này",
+        "zh": "最近",
+        "ru": "в последнее время"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%84%88%EB%AC%B4",
+      "ko": "너무",
+      "en": "very",
+      "translations": {
+        "vi": "rất/quá",
+        "zh": "太/非常",
+        "ru": "очень/слишком"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%8B%AC%EC%8B%AC%ED%95%98%EB%8B%A4",
+      "ko": "심심하다",
+      "en": "to be bored",
+      "translations": {
+        "vi": "buồn chán",
+        "zh": "无聊",
+        "ru": "скучать"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%9D%B8%EC%82%AC%EB%8F%99",
+      "ko": "인사동",
+      "en": "Insa-dong",
+      "translations": {
+        "vi": "Insa-dong",
+        "zh": "仁寺洞",
+        "ru": "Инсадон"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%95%89%EB%8B%A4",
+      "ko": "앉다",
+      "en": "to sit",
+      "translations": {
+        "vi": "ngồi",
+        "zh": "坐",
+        "ru": "садиться"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EB%AC%B8%EC%A0%9C",
+      "ko": "문제",
+      "en": "problem",
+      "translations": {
+        "vi": "vấn đề",
+        "zh": "问题",
+        "ru": "проблема"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EA%B7%B8%EB%9F%B0%EB%8D%B0",
+      "ko": "그런데",
+      "en": "but",
+      "translations": {
+        "vi": "nhưng",
+        "zh": "但是",
+        "ru": "но"
+      }
+    },
+    {
+      "id": "1a-u8-hard-%EC%9E%98",
+      "ko": "잘",
+      "en": "well",
+      "translations": {
+        "vi": "giỏi/tốt",
+        "zh": "好（如：做得好）",
+        "ru": "хорошо"
+      }
+    }
+  ]
+}
