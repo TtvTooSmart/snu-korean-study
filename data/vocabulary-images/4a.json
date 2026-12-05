@@ -6981,6 +6981,1036 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "4a",
+      "unit": 9,
+      "title": "스포츠의 세계",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "4a-u9-standard-%EC%8A%B9%EB%B6%80%EA%B0%80%20%EB%82%98%EB%8B%A4",
+          "ko": "승부가 나다",
+          "en": "win and loss is determined",
+          "key": "v-a401ed2fed4329",
+          "src": "assets/vocabulary/4a/u9/v-a401ed2fed4329.jpg",
+          "alt": "Illustration of 승부가 나다 — win and loss is determined.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%97%AD%EC%A0%84%ED%95%98%EB%8B%A4",
+          "ko": "역전하다",
+          "en": "to win from behind",
+          "key": "v-858aea77a0f9de",
+          "src": "assets/vocabulary/4a/u9/v-858aea77a0f9de.jpg",
+          "alt": "Illustration of 역전하다 — to win from behind.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%98%88%EC%84%A0%EC%97%90%EC%84%9C%20%ED%83%88%EB%9D%BD%ED%95%98%EB%8B%A4",
+          "ko": "예선에서 탈락하다",
+          "en": "to be knocked out in the qualifying round",
+          "key": "v-7668251d2baa90",
+          "src": "assets/vocabulary/4a/u9/v-7668251d2baa90.jpg",
+          "alt": "Illustration of 예선에서 탈락하다 — to be knocked out in the qualifying round.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%ED%9D%A5%EB%AF%B8%EC%A7%84%EC%A7%84%ED%95%98%EB%8B%A4",
+          "ko": "흥미진진하다",
+          "en": "to be exciting",
+          "key": "v-13fdda355eb830",
+          "src": "assets/vocabulary/4a/u9/v-13fdda355eb830.jpg",
+          "alt": "Illustration of 흥미진진하다 — to be exciting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EB%B9%84%EA%B8%B0%EB%8B%A4",
+          "ko": "비기다",
+          "en": "to tie",
+          "key": "v-0d850050e5e3cc",
+          "src": "assets/vocabulary/4a/u9/v-0d850050e5e3cc.jpg",
+          "alt": "Illustration of 비기다 — to tie.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%97%B0%EC%9E%A5%EC%A0%84%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "연장전을 하다",
+          "en": "to go into overtime",
+          "key": "v-53d455b724b26b",
+          "src": "assets/vocabulary/4a/u9/v-53d455b724b26b.jpg",
+          "alt": "Illustration of 연장전을 하다 — to go into overtime.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%A0%95%EC%A0%95%EB%8B%B9%EB%8B%B9%ED%95%98%EB%8B%A4",
+          "ko": "정정당당하다",
+          "en": "to be fair and square",
+          "key": "v-ee3d2a87fe45a0",
+          "src": "assets/vocabulary/4a/u9/v-ee3d2a87fe45a0.jpg",
+          "alt": "Illustration of 정정당당하다 — to be fair and square.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%9A%B0%EC%99%95%EC%A2%8C%EC%99%95%ED%95%98%EB%8B%A4",
+          "ko": "우왕좌왕하다",
+          "en": "to move in confusion",
+          "key": "v-42aa2ce68b0170",
+          "src": "assets/vocabulary/4a/u9/v-42aa2ce68b0170.jpg",
+          "alt": "Illustration of 우왕좌왕하다 — to move in confusion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EB%AC%B4%EC%8A%B9%EB%B6%80%EB%A1%9C%20%EB%81%9D%EB%82%98%EB%8B%A4",
+          "ko": "무승부로 끝나다",
+          "en": "to end in a draw",
+          "key": "v-80a9beac41386f",
+          "src": "assets/vocabulary/4a/u9/v-80a9beac41386f.jpg",
+          "alt": "Illustration of 무승부로 끝나다 — to end in a draw.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B2%B0%EC%8A%B9%EC%A0%84%EC%97%90%20%EC%A7%84%EC%B6%9C%ED%95%98%EB%8B%A4",
+          "ko": "결승전에 진출하다",
+          "en": "to make it to the finals",
+          "key": "v-d3a6b9fd98cbbc",
+          "src": "assets/vocabulary/4a/u9/v-d3a6b9fd98cbbc.jpg",
+          "alt": "Illustration of 결승전에 진출하다 — to make it to the finals.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%95%84%EC%8A%AC%EC%95%84%EC%8A%AC%ED%95%98%EB%8B%A4",
+          "ko": "아슬아슬하다",
+          "en": "to be a close call",
+          "key": "v-2442c93beec7fa",
+          "src": "assets/vocabulary/4a/u9/v-2442c93beec7fa.jpg",
+          "alt": "Illustration of 아슬아슬하다 — to be a close call.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B3%A0%EB%A7%8C%EA%B3%A0%EB%A7%8C%ED%95%98%EB%8B%A4",
+          "ko": "고만고만하다",
+          "en": "to be almost the same",
+          "key": "v-62a3ab8a0d659a",
+          "src": "assets/vocabulary/4a/u9/v-62a3ab8a0d659a.jpg",
+          "alt": "Illustration of 고만고만하다 — to be almost the same.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%82%B4%EA%B8%B0",
+          "ko": "내기",
+          "en": "bet",
+          "key": "v-b782ba973bdfe3",
+          "src": "assets/vocabulary/4a/u9/v-b782ba973bdfe3.jpg",
+          "alt": "Illustration of 내기 — bet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%8B%9C%ED%95%A9",
+          "ko": "시합",
+          "en": "match",
+          "key": "v-5bee952107fd5c",
+          "src": "assets/vocabulary/4a/u9/v-5bee952107fd5c.jpg",
+          "alt": "Illustration of 시합 — match.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B0%84%EC%8B%A0%ED%9E%88",
+          "ko": "간신히",
+          "en": "barely",
+          "key": "v-f71b7711a2c375",
+          "src": "assets/vocabulary/4a/u9/v-f71b7711a2c375.jpg",
+          "alt": "Illustration of 간신히 — barely.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B6%80%EC%83%81%EC%9D%84%20%EB%8B%B9%ED%95%98%EB%8B%A4",
+          "ko": "부상을 당하다",
+          "en": "to be injured",
+          "key": "v-7b49248ecb78b3",
+          "src": "assets/vocabulary/4a/u9/v-7b49248ecb78b3.jpg",
+          "alt": "Illustration of 부상을 당하다 — to be injured.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%BA%8F%EA%B8%B0%EB%8B%A4",
+          "ko": "뺏기다",
+          "en": "to be intercepted",
+          "key": "v-6637a4efb14370",
+          "src": "assets/vocabulary/4a/u9/v-6637a4efb14370.jpg",
+          "alt": "Illustration of 뺏기다 — to be intercepted.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B3%A8%EB%8C%80",
+          "ko": "골대",
+          "en": "goalpost",
+          "key": "v-9501dbe975c1a2",
+          "src": "assets/vocabulary/4a/u9/v-9501dbe975c1a2.jpg",
+          "alt": "Illustration of 골대 — goalpost.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%97%B0%EC%86%8D%EC%9C%BC%EB%A1%9C",
+          "ko": "연속으로",
+          "en": "consecutively",
+          "key": "v-9311e689b1479d",
+          "src": "assets/vocabulary/4a/u9/v-9311e689b1479d-v2.jpg",
+          "alt": "Illustration of 연속으로 — consecutively.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B3%A8%EC%9D%84%20%EB%84%A3%EB%8B%A4",
+          "ko": "골을 넣다",
+          "en": "to score a goal",
+          "key": "v-7a61f3bee92416",
+          "src": "assets/vocabulary/4a/u9/v-7a61f3bee92416.jpg",
+          "alt": "Illustration of 골을 넣다 — to score a goal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%A4%91%EA%B3%84",
+          "ko": "중계",
+          "en": "broadcast",
+          "key": "v-19c8897d3f9426",
+          "src": "assets/vocabulary/4a/u9/v-19c8897d3f9426.jpg",
+          "alt": "Illustration of 중계 — broadcast.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%9B%84%EB%B0%98%EC%A0%84",
+          "ko": "후반전",
+          "en": "second half",
+          "key": "v-ce8e899a09e2d3",
+          "src": "assets/vocabulary/4a/u9/v-ce8e899a09e2d3.jpg",
+          "alt": "Illustration of 후반전 — second half.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%B2%B4%EB%A0%A5%EC%9D%B4%20%EB%96%A8%EC%96%B4%EC%A7%80%EB%8B%A4",
+          "ko": "체력이 떨어지다",
+          "en": "lose strength",
+          "key": "v-6b39bf3f95059f",
+          "src": "assets/vocabulary/4a/u9/v-6b39bf3f95059f.jpg",
+          "alt": "Illustration of 체력이 떨어지다 — lose strength.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B2%B0%EC%A0%95%EC%A0%81%EC%9D%B4%EB%8B%A4",
+          "ko": "결정적이다",
+          "en": "to be crucial",
+          "key": "v-0550744b649a00",
+          "src": "assets/vocabulary/4a/u9/v-0550744b649a00.jpg",
+          "alt": "Illustration of 결정적이다 — to be crucial.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-8%EA%B0%95",
+          "ko": "8강",
+          "en": "quarterfinals",
+          "key": "v-529ed381e49a53",
+          "src": "assets/vocabulary/4a/u9/v-529ed381e49a53.jpg",
+          "alt": "Illustration of 8강 — quarterfinals.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%B6%9C%EC%A0%84%ED%95%98%EB%8B%A4",
+          "ko": "출전하다",
+          "en": "to participate in",
+          "key": "v-49ede2cd757de3",
+          "src": "assets/vocabulary/4a/u9/v-49ede2cd757de3.jpg",
+          "alt": "Illustration of 출전하다 — to participate in.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%95%B4%EC%84%A4%EC%9D%84%20%EB%A7%A1%EB%8B%A4",
+          "ko": "해설을 맡다",
+          "en": "to be in charge of commentary",
+          "key": "v-5f51608800f72b",
+          "src": "assets/vocabulary/4a/u9/v-5f51608800f72b-v2.jpg",
+          "alt": "Illustration of 해설을 맡다 — to be in charge of commentary.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B6%80%EB%8B%B4%EA%B0%90",
+          "ko": "부담감",
+          "en": "burden",
+          "key": "v-e53e376da3b78a",
+          "src": "assets/vocabulary/4a/u9/v-e53e376da3b78a.jpg",
+          "alt": "Illustration of 부담감 — burden.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B0%9C%ED%9C%98%ED%95%98%EB%8B%A4",
+          "ko": "발휘하다",
+          "en": "to display",
+          "key": "v-85273ab336c64a",
+          "src": "assets/vocabulary/4a/u9/v-85273ab336c64a.jpg",
+          "alt": "Illustration of 발휘하다 — to display.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%A2%85%EB%A3%8C",
+          "ko": "종료",
+          "en": "end",
+          "key": "v-b4d4f05991115c",
+          "src": "assets/vocabulary/4a/u9/v-b4d4f05991115c.jpg",
+          "alt": "Illustration of 종료 — end.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%B0%A8%EB%B6%84%ED%95%98%EB%8B%A4",
+          "ko": "차분하다",
+          "en": "to be calm",
+          "key": "v-b584a14027c203",
+          "src": "assets/vocabulary/4a/u9/v-b584a14027c203.jpg",
+          "alt": "Illustration of 차분하다 — to be calm.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B0%81%EC%98%A4",
+          "ko": "각오",
+          "en": "determination",
+          "key": "v-ea88b1710bbdbd",
+          "src": "assets/vocabulary/4a/u9/v-ea88b1710bbdbd.jpg",
+          "alt": "Illustration of 각오 — determination.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%A7%8C%EC%95%BD",
+          "ko": "만약",
+          "en": "if",
+          "key": "v-f7fac8c18f9f04",
+          "src": "assets/vocabulary/4a/u9/v-f7fac8c18f9f04.jpg",
+          "alt": "Illustration of 만약 — if.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%A7%9E%EB%B6%99%EB%8B%A4",
+          "ko": "맞붙다",
+          "en": "to play against",
+          "key": "v-37fea1a2a443da",
+          "src": "assets/vocabulary/4a/u9/v-37fea1a2a443da.jpg",
+          "alt": "Illustration of 맞붙다 — to play against.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EB%93%9D%EC%A0%90%ED%95%98%EB%8B%A4",
+          "ko": "득점하다",
+          "en": "to score a point",
+          "key": "v-b45e83455d1bec",
+          "src": "assets/vocabulary/4a/u9/v-b45e83455d1bec.jpg",
+          "alt": "Illustration of 득점하다 — to score a point.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B3%B5%EA%B2%A9%EC%9D%84%20%EB%A7%89%EB%8B%A4",
+          "ko": "공격을 막다",
+          "en": "to play defense",
+          "key": "v-cbe599be69e5f4",
+          "src": "assets/vocabulary/4a/u9/v-cbe599be69e5f4.jpg",
+          "alt": "Illustration of 공격을 막다 — to play defense.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%88%98%EB%B9%84%ED%95%98%EB%8B%A4",
+          "ko": "수비하다",
+          "en": "to defend",
+          "key": "v-4a6a0a751df4a3",
+          "src": "assets/vocabulary/4a/u9/v-4a6a0a751df4a3.jpg",
+          "alt": "Illustration of 수비하다 — to defend.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%A0%90%EC%88%98%EB%A5%BC%20%EB%A7%A4%EA%B8%B0%EB%8B%A4",
+          "ko": "점수를 매기다",
+          "en": "to give marks",
+          "key": "v-e12caf476a0876",
+          "src": "assets/vocabulary/4a/u9/v-e12caf476a0876.jpg",
+          "alt": "Illustration of 점수를 매기다 — to give marks.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B2%BD%EA%B3%A0%EB%A5%BC%20%EB%B0%9B%EB%8B%A4",
+          "ko": "경고를 받다",
+          "en": "to receive a warning",
+          "key": "v-6fb255dc0efc1c",
+          "src": "assets/vocabulary/4a/u9/v-6fb255dc0efc1c.jpg",
+          "alt": "Illustration of 경고를 받다 — to receive a warning.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B2%BD%EA%B3%A0%EB%A5%BC%20%EC%A3%BC%EB%8B%A4",
+          "ko": "경고를 주다",
+          "en": "to give a warning",
+          "key": "v-9666c6d275579d",
+          "src": "assets/vocabulary/4a/u9/v-9666c6d275579d.jpg",
+          "alt": "Illustration of 경고를 주다 — to give a warning.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B7%B8%EB%AC%BC(%EB%84%A4%ED%8A%B8)%EC%97%90%20%EB%8B%BF%EB%8B%A4",
+          "ko": "그물(네트)에 닿다",
+          "en": "to touch the net",
+          "key": "v-5eafb1aeb4a70c",
+          "src": "assets/vocabulary/4a/u9/v-5eafb1aeb4a70c.jpg",
+          "alt": "Illustration of 그물(네트)에 닿다 — to touch the net.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%8B%A4%EC%A0%90%ED%95%98%EB%8B%A4",
+          "ko": "실점하다",
+          "en": "to lose a point",
+          "key": "v-88b402ff71de2a",
+          "src": "assets/vocabulary/4a/u9/v-88b402ff71de2a.jpg",
+          "alt": "Illustration of 실점하다 — to lose a point.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B8%B0%EB%A1%9D%EC%9D%84%20%EC%B8%A1%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "기록을 측정하다",
+          "en": "to measure a record",
+          "key": "v-29fc7750e8d04e",
+          "src": "assets/vocabulary/4a/u9/v-29fc7750e8d04e.jpg",
+          "alt": "Illustration of 기록을 측정하다 — to measure a record.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B7%9C%EC%B9%99%EC%9D%84%20%EC%A7%80%ED%82%A4%EB%8B%A4",
+          "ko": "규칙을 지키다",
+          "en": "to obey the rules",
+          "key": "v-457e0d4261cbc2",
+          "src": "assets/vocabulary/4a/u9/v-457e0d4261cbc2.jpg",
+          "alt": "Illustration of 규칙을 지키다 — to obey the rules.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%ED%87%B4%EC%9E%A5%EC%9D%84%20%EB%8B%B9%ED%95%98%EB%8B%A4",
+          "ko": "퇴장을 당하다",
+          "en": "to be ejected",
+          "key": "v-e7547f657fd870",
+          "src": "assets/vocabulary/4a/u9/v-e7547f657fd870.jpg",
+          "alt": "Illustration of 퇴장을 당하다 — to be ejected.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B3%B5%EA%B2%A9%ED%95%98%EB%8B%A4",
+          "ko": "공격하다",
+          "en": "to play offense",
+          "key": "v-c94a3ece56dfe4",
+          "src": "assets/vocabulary/4a/u9/v-c94a3ece56dfe4.jpg",
+          "alt": "Illustration of 공격하다 — to play offense.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EA%B8%B0%EB%A1%9D%EC%9D%84%20%EB%B9%84%EA%B5%90%ED%95%98%EB%8B%A4",
+          "ko": "기록을 비교하다",
+          "en": "to compare records",
+          "key": "v-66d56ad7132b77",
+          "src": "assets/vocabulary/4a/u9/v-66d56ad7132b77.jpg",
+          "alt": "Illustration of 기록을 비교하다 — to compare records.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EB%B0%98%EC%B9%99%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "반칙을 하다",
+          "en": "to make a foul",
+          "key": "v-174f1558876f57",
+          "src": "assets/vocabulary/4a/u9/v-174f1558876f57.jpg",
+          "alt": "Illustration of 반칙을 하다 — to make a foul.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-standard-%EC%84%A0%EC%9D%84%20%EB%B0%9F%EB%8B%A4",
+          "ko": "선을 밟다",
+          "en": "to step on the line",
+          "key": "v-9d4019ebbc082e",
+          "src": "assets/vocabulary/4a/u9/v-9d4019ebbc082e.jpg",
+          "alt": "Illustration of 선을 밟다 — to step on the line.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%AC%B4%EC%88%A0",
+          "ko": "무술",
+          "en": "martial arts",
+          "key": "v-73ac2ff2ffba80",
+          "src": "assets/vocabulary/4a/u9/v-73ac2ff2ffba80.jpg",
+          "alt": "Illustration of 무술 — martial arts.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%83%9D%EA%B2%AC",
+          "ko": "택견",
+          "en": "traditional Korean martial arts",
+          "key": "v-69243d9845e4ee",
+          "src": "assets/vocabulary/4a/u9/v-69243d9845e4ee.jpg",
+          "alt": "Illustration of 택견 — traditional Korean martial arts.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%84%B8%EA%B3%84%EC%9D%B8",
+          "ko": "세계인",
+          "en": "people around the world",
+          "key": "v-806784cdb3e1c6",
+          "src": "assets/vocabulary/4a/u9/v-806784cdb3e1c6.jpg",
+          "alt": "Illustration of 세계인 — people around the world.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%98%95%EC%8B%9D",
+          "ko": "형식",
+          "en": "form",
+          "key": "v-ecb72a90aa6021",
+          "src": "assets/vocabulary/4a/u9/v-ecb72a90aa6021.jpg",
+          "alt": "Illustration of 형식 — form.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%A0%95%EC%8B%9D",
+          "ko": "정식",
+          "en": "official",
+          "key": "v-d00ec6df5ca93c",
+          "src": "assets/vocabulary/4a/u9/v-d00ec6df5ca93c.jpg",
+          "alt": "Illustration of 정식 — official.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%A2%85%EB%AA%A9",
+          "ko": "종목",
+          "en": "event",
+          "key": "v-929a57ff1ca253",
+          "src": "assets/vocabulary/4a/u9/v-929a57ff1ca253.jpg",
+          "alt": "Illustration of 종목 — event.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%84%B1%EC%9E%A5",
+          "ko": "성장",
+          "en": "growth",
+          "key": "v-deb09c7a974bf0",
+          "src": "assets/vocabulary/4a/u9/v-deb09c7a974bf0.jpg",
+          "alt": "Illustration of 성장 — growth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B0%95%ED%99%94",
+          "ko": "강화",
+          "en": "strengthening",
+          "key": "v-61db6588e9f0f1",
+          "src": "assets/vocabulary/4a/u9/v-61db6588e9f0f1.jpg",
+          "alt": "Illustration of 강화 — strengthening.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%95%B4%EC%86%8C",
+          "ko": "해소",
+          "en": "relief",
+          "key": "v-a6988443102bd0",
+          "src": "assets/vocabulary/4a/u9/v-a6988443102bd0.jpg",
+          "alt": "Illustration of 해소 — relief.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B2%A8%EB%A3%A8%EA%B8%B0",
+          "ko": "겨루기",
+          "en": "sparring",
+          "key": "v-a5c5d458f15920",
+          "src": "assets/vocabulary/4a/u9/v-a5c5d458f15920.jpg",
+          "alt": "Illustration of 겨루기 — sparring.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%92%88%EC%83%88",
+          "ko": "품새",
+          "en": "form",
+          "key": "v-3fc9f278f7403d",
+          "src": "assets/vocabulary/4a/u9/v-3fc9f278f7403d.jpg",
+          "alt": "Illustration of 품새 — form.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%9A%8C%EC%A0%84",
+          "ko": "회전",
+          "en": "round of a bout",
+          "key": "v-b8161d7c4698a1",
+          "src": "assets/vocabulary/4a/u9/v-b8161d7c4698a1.jpg",
+          "alt": "Illustration of 회전 — round of a bout.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%A5%90%EB%8B%A4",
+          "ko": "쥐다",
+          "en": "to grab",
+          "key": "v-225325cca42bf3",
+          "src": "assets/vocabulary/4a/u9/v-225325cca42bf3.jpg",
+          "alt": "Illustration of 쥐다 — to grab.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%AA%B8%ED%86%B5",
+          "ko": "몸통",
+          "en": "torso",
+          "key": "v-a2621b5ac5c4b4",
+          "src": "assets/vocabulary/4a/u9/v-a2621b5ac5c4b4.jpg",
+          "alt": "Illustration of 몸통 — torso.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B0%95%EC%A1%B0%ED%95%98%EB%8B%A4",
+          "ko": "강조하다",
+          "en": "to emphasize",
+          "key": "v-fbb529ab1570b3",
+          "src": "assets/vocabulary/4a/u9/v-fbb529ab1570b3.jpg",
+          "alt": "Illustration of 강조하다 — to emphasize.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%8A%B9%EB%B6%80%EC%B0%A8%EA%B8%B0",
+          "ko": "승부차기",
+          "en": "penalty shoot-out",
+          "key": "v-0cbf2f4f1e2132",
+          "src": "assets/vocabulary/4a/u9/v-0cbf2f4f1e2132.jpg",
+          "alt": "Illustration of 승부차기 — penalty shoot-out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B0%94%EB%91%91",
+          "ko": "바둑",
+          "en": "(the game of) go",
+          "key": "v-c0956c275a0912",
+          "src": "assets/vocabulary/4a/u9/v-c0956c275a0912.jpg",
+          "alt": "Illustration of 바둑 — (the game of) go.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B9%84%EC%83%81%EB%B2%A8",
+          "ko": "비상벨",
+          "en": "emergency bell",
+          "key": "v-43e394498b4b94",
+          "src": "assets/vocabulary/4a/u9/v-43e394498b4b94.jpg",
+          "alt": "Illustration of 비상벨 — emergency bell.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%9D%B4%EB%A6%AC%EC%A0%80%EB%A6%AC",
+          "ko": "이리저리",
+          "en": "here and there",
+          "key": "v-c2bd7cc55ce01d",
+          "src": "assets/vocabulary/4a/u9/v-c2bd7cc55ce01d.jpg",
+          "alt": "Illustration of 이리저리 — here and there.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%84%A0%EC%84%9C%ED%95%98%EB%8B%A4",
+          "ko": "선서하다",
+          "en": "to take an oath",
+          "key": "v-de981341cc3e60",
+          "src": "assets/vocabulary/4a/u9/v-de981341cc3e60.jpg",
+          "alt": "Illustration of 선서하다 — to take an oath.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%86%80%EC%9D%B4%ED%84%B0",
+          "ko": "놀이터",
+          "en": "playground",
+          "key": "v-4c6ec6b2a18432",
+          "src": "assets/vocabulary/4a/u9/v-4c6ec6b2a18432.jpg",
+          "alt": "Illustration of 놀이터 — playground.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B0%94%ED%80%B4",
+          "ko": "바퀴",
+          "en": "lap",
+          "key": "v-83f5cb70f407e6",
+          "src": "assets/vocabulary/4a/u9/v-83f5cb70f407e6.jpg",
+          "alt": "Illustration of 바퀴 — lap.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%AD%89%20%EB%82%B4%EB%B0%80%EB%8B%A4",
+          "ko": "쭉 내밀다",
+          "en": "to stretch out",
+          "key": "v-57a4701d9c80e3",
+          "src": "assets/vocabulary/4a/u9/v-57a4701d9c80e3.jpg",
+          "alt": "Illustration of 쭉 내밀다 — to stretch out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B1%B0%EC%A3%BC%ED%95%98%EB%8B%A4",
+          "ko": "거주하다",
+          "en": "to reside",
+          "key": "v-4421bd60a3efdc",
+          "src": "assets/vocabulary/4a/u9/v-4421bd60a3efdc.jpg",
+          "alt": "Illustration of 거주하다 — to reside.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B0%98%EC%A3%BD",
+          "ko": "반죽",
+          "en": "dough",
+          "key": "v-116dccc277fdc8",
+          "src": "assets/vocabulary/4a/u9/v-116dccc277fdc8.jpg",
+          "alt": "Illustration of 반죽 — dough.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%A0%84%EB%9D%BC%EB%B6%81%EB%8F%84",
+          "ko": "전라북도",
+          "en": "Jeollabuk-do",
+          "key": "v-0bdcddcdc93510",
+          "src": "assets/vocabulary/4a/u9/v-0bdcddcdc93510.jpg",
+          "alt": "Illustration of 전라북도 — Jeollabuk-do.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%AA%85%EC%B0%BD",
+          "ko": "명창",
+          "en": "master singer",
+          "key": "v-2ff73e6d7c7b5b",
+          "src": "assets/vocabulary/4a/u9/v-2ff73e6d7c7b5b.jpg",
+          "alt": "Illustration of 명창 — master singer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%86%8C%EC%86%8D%EB%90%98%EB%8B%A4",
+          "ko": "소속되다",
+          "en": "to belong to",
+          "key": "v-c7203ff251d86b",
+          "src": "assets/vocabulary/4a/u9/v-c7203ff251d86b.jpg",
+          "alt": "Illustration of 소속되다 — to belong to.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%9E%AC%ED%83%9D%EA%B7%BC%EB%AC%B4",
+          "ko": "재택근무",
+          "en": "work from home (WFH)",
+          "key": "v-9ec8631ef2eb28",
+          "src": "assets/vocabulary/4a/u9/v-9ec8631ef2eb28.jpg",
+          "alt": "Illustration of 재택근무 — work from home (WFH).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%ED%98%91%EC%A1%B0",
+          "ko": "협조",
+          "en": "cooperation",
+          "key": "v-d5fa028ec477bd",
+          "src": "assets/vocabulary/4a/u9/v-d5fa028ec477bd.jpg",
+          "alt": "Illustration of 협조 — cooperation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B0%80%EC%86%94%EB%A6%B0%20%EC%B0%A8",
+          "ko": "가솔린 차",
+          "en": "gas(oline) car",
+          "key": "v-6f35523d527475",
+          "src": "assets/vocabulary/4a/u9/v-6f35523d527475.jpg",
+          "alt": "Illustration of 가솔린 차 — gas(oline) car.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%A0%84%EA%B8%B0%20%EC%B0%A8",
+          "ko": "전기 차",
+          "en": "electric car",
+          "key": "v-1d5d527e73f025",
+          "src": "assets/vocabulary/4a/u9/v-1d5d527e73f025.jpg",
+          "alt": "Illustration of 전기 차 — electric car.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%9D%B8%EA%B5%AC",
+          "ko": "인구",
+          "en": "population",
+          "key": "v-82a7e646a45f34",
+          "src": "assets/vocabulary/4a/u9/v-82a7e646a45f34.jpg",
+          "alt": "Illustration of 인구 — population.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%88%98%EC%9E%85%EB%9F%89",
+          "ko": "수입량",
+          "en": "import volume",
+          "key": "v-d48e20aa03987b",
+          "src": "assets/vocabulary/4a/u9/v-d48e20aa03987b.jpg",
+          "alt": "Illustration of 수입량 — import volume.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%97%AD%EB%AC%B4%EC%9B%90",
+          "ko": "역무원",
+          "en": "station employee",
+          "key": "v-73d7b70cfa2776",
+          "src": "assets/vocabulary/4a/u9/v-73d7b70cfa2776.jpg",
+          "alt": "Illustration of 역무원 — station employee.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%9D%BC%ED%9A%8C%EC%9A%A9",
+          "ko": "일회용",
+          "en": "single-use",
+          "key": "v-f8718b77bf710c",
+          "src": "assets/vocabulary/4a/u9/v-f8718b77bf710c.jpg",
+          "alt": "Illustration of 일회용 — single-use.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B6%8C%EC%9C%A0",
+          "ko": "권유",
+          "en": "suggestion",
+          "key": "v-e648c4c9098a3d",
+          "src": "assets/vocabulary/4a/u9/v-e648c4c9098a3d.jpg",
+          "alt": "Illustration of 권유 — suggestion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%84%A0%EC%88%98%EA%B6%8C%20%EB%8C%80%ED%9A%8C",
+          "ko": "선수권 대회",
+          "en": "championship",
+          "key": "v-e1ce23195d8347",
+          "src": "assets/vocabulary/4a/u9/v-e1ce23195d8347.jpg",
+          "alt": "Illustration of 선수권 대회 — championship.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%B2%B4%EA%B8%89",
+          "ko": "체급",
+          "en": "weight class",
+          "key": "v-d1d426d2110c50",
+          "src": "assets/vocabulary/4a/u9/v-d1d426d2110c50.jpg",
+          "alt": "Illustration of 체급 — weight class.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%B9%98%EB%9F%AC%EC%A7%80%EB%8B%A4",
+          "ko": "치러지다",
+          "en": "to take place",
+          "key": "v-49df88de284409",
+          "src": "assets/vocabulary/4a/u9/v-49df88de284409-v2.jpg",
+          "alt": "Illustration of 치러지다 — to take place.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%9D%B8%EC%83%81%EB%A5%A0",
+          "ko": "인상률",
+          "en": "increase rate",
+          "key": "v-d82e23f474fb9e",
+          "src": "assets/vocabulary/4a/u9/v-d82e23f474fb9e.jpg",
+          "alt": "Illustration of 인상률 — increase rate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%8C%80%EC%B1%85",
+          "ko": "대책",
+          "en": "measures",
+          "key": "v-0782fdaa5be347",
+          "src": "assets/vocabulary/4a/u9/v-0782fdaa5be347.jpg",
+          "alt": "Illustration of 대책 — measures.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%9D%B4%EC%82%BF%EC%A7%90%20%EC%97%85%EC%B2%B4",
+          "ko": "이삿짐 업체",
+          "en": "moving company",
+          "key": "v-8165ba554847f4",
+          "src": "assets/vocabulary/4a/u9/v-8165ba554847f4.jpg",
+          "alt": "Illustration of 이삿짐 업체 — moving company.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%96%A0%EC%98%AC%EB%A6%AC%EB%8B%A4",
+          "ko": "떠올리다",
+          "en": "to think of",
+          "key": "v-780000440f7d73",
+          "src": "assets/vocabulary/4a/u9/v-780000440f7d73.jpg",
+          "alt": "Illustration of 떠올리다 — to think of.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%B6%94%EC%B2%A8",
+          "ko": "추첨",
+          "en": "draw",
+          "key": "v-ed1539ab893b11",
+          "src": "assets/vocabulary/4a/u9/v-ed1539ab893b11.jpg",
+          "alt": "Illustration of 추첨 — draw.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%82%98%EB%88%94",
+          "ko": "나눔",
+          "en": "sharing; giving things away",
+          "key": "v-5347c1e6a9a5a4",
+          "src": "assets/vocabulary/4a/u9/v-5347c1e6a9a5a4.jpg",
+          "alt": "Illustration of 나눔 — sharing; giving things away.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%B2%88%EA%B1%B0%EB%A1%AD%EB%8B%A4",
+          "ko": "번거롭다",
+          "en": "to be cumbersome",
+          "key": "v-f0d1220869861c",
+          "src": "assets/vocabulary/4a/u9/v-f0d1220869861c.jpg",
+          "alt": "Illustration of 번거롭다 — to be cumbersome.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EA%B5%90%EB%A5%98%ED%95%98%EB%8B%A4",
+          "ko": "교류하다",
+          "en": "to interact and connect with others",
+          "key": "v-38783ce7e19071",
+          "src": "assets/vocabulary/4a/u9/v-38783ce7e19071.jpg",
+          "alt": "Illustration of 교류하다 — to interact and connect with others.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%95%88%ED%8C%8E",
+          "ko": "안팎",
+          "en": "inside and outside",
+          "key": "v-5c20de1ad6db26",
+          "src": "assets/vocabulary/4a/u9/v-5c20de1ad6db26.jpg",
+          "alt": "Illustration of 안팎 — inside and outside.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%9D%B8%EC%84%B1",
+          "ko": "인성",
+          "en": "moral character",
+          "key": "v-0ac7acff11529a",
+          "src": "assets/vocabulary/4a/u9/v-0ac7acff11529a.jpg",
+          "alt": "Illustration of 인성 — moral character.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EB%AC%B4%EB%8A%A5%EB%A0%A5%ED%95%98%EB%8B%A4",
+          "ko": "무능력하다",
+          "en": "to be incompetent",
+          "key": "v-fc2f13b8c6a592",
+          "src": "assets/vocabulary/4a/u9/v-fc2f13b8c6a592.jpg",
+          "alt": "Illustration of 무능력하다 — to be incompetent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%95%A1%EC%88%98",
+          "ko": "액수",
+          "en": "amount",
+          "key": "v-c9871d8d9c8e7b",
+          "src": "assets/vocabulary/4a/u9/v-c9871d8d9c8e7b.jpg",
+          "alt": "Illustration of 액수 — amount.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "4a-u9-hard-%EC%B6%9C%EC%82%B0%EC%9C%A8",
+          "ko": "출산율",
+          "en": "birth rate",
+          "key": "v-b7753d0aec230e",
+          "src": "assets/vocabulary/4a/u9/v-b7753d0aec230e.jpg",
+          "alt": "Illustration of 출산율 — birth rate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
