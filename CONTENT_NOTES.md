@@ -639,3 +639,8 @@ Added 82 reviewed card illustrations from the interrupted local image work. Exac
 ### 3A chapter 3 illustrations — 2026-12-06
 
 Added 103 reviewed card illustrations from the interrupted local image work. Exact Korean/English senses and original card IDs are preserved. Images contain no written labels; the existing centered image layout is used. Prompts and review records are stored alongside the image pack. Other 3A chapters remain in progress.
+
+
+### 3A chapter 4 illustrations — 2026-12-06
+
+Added 55 reviewed card illustrations from the interrupted local image work. Exact Korean/English senses and original card IDs are preserved. Images contain no written labels; the existing centered image layout is used. Prompts and review records are stored alongside the image pack. Other 3A chapters remain in progress.

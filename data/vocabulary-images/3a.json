@@ -2415,6 +2415,570 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 4,
+      "title": "약속과 만남",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u4-standard-%ED%95%9C%EC%82%B0%ED%95%98%EB%8B%A4",
+          "ko": "한산하다",
+          "en": "to be uncrowded",
+          "key": "v-383e8bb2941775",
+          "src": "assets/vocabulary/3a/u4/v-383e8bb2941775.jpg",
+          "alt": "Illustration of 한산하다 — to be uncrowded.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%ED%85%85%20%EB%B9%84%EB%8B%A4",
+          "ko": "텅 비다",
+          "en": "to be empty",
+          "key": "v-7f6b4419f3586b",
+          "src": "assets/vocabulary/3a/u4/v-7f6b4419f3586b.jpg",
+          "alt": "Illustration of 텅 비다 — to be empty.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%8B%9C%EA%B0%84%EC%9D%84%20%EC%96%B4%EA%B8%B0%EB%8B%A4",
+          "ko": "시간을 어기다",
+          "en": "to not be on time",
+          "key": "v-7d6843d2aee58c",
+          "src": "assets/vocabulary/3a/u4/v-7d6843d2aee58c.jpg",
+          "alt": "Illustration of 시간을 어기다 — to not be on time.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%95%BD%EC%86%8D%EC%9D%84%20%EC%9E%A1%EB%8B%A4",
+          "ko": "약속을 잡다",
+          "en": "to make plans",
+          "key": "v-04477a3eaa6f07",
+          "src": "assets/vocabulary/3a/u4/v-04477a3eaa6f07.jpg",
+          "alt": "Illustration of 약속을 잡다 — to make plans.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EB%B6%90%EB%B9%84%EB%8B%A4",
+          "ko": "붐비다",
+          "en": "to be crowded",
+          "key": "v-24d39bc45134ea",
+          "src": "assets/vocabulary/3a/u4/v-24d39bc45134ea.jpg",
+          "alt": "Illustration of 붐비다 — to be crowded.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%9E%A5%EC%86%8C%EB%A5%BC%20%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "장소를 정하다",
+          "en": "to decide on a place",
+          "key": "v-b983d4b99d9783",
+          "src": "assets/vocabulary/3a/u4/v-b983d4b99d9783.jpg",
+          "alt": "Illustration of 장소를 정하다 — to decide on a place.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EB%AA%A8%EC%9E%84%EC%9D%B4%20%EC%97%B0%EA%B8%B0%EB%90%98%EB%8B%A4",
+          "ko": "모임이 연기되다",
+          "en": "gathering is postponed",
+          "key": "v-da2158c7033b9b",
+          "src": "assets/vocabulary/3a/u4/v-da2158c7033b9b.jpg",
+          "alt": "Illustration of 모임이 연기되다 — gathering is postponed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%9D%BC%EC%A0%95%EC%9D%84%20%EB%AF%B8%EB%A3%A8%EB%8B%A4",
+          "ko": "일정을 미루다",
+          "en": "to postpone an appointment",
+          "key": "v-641a30861b6315",
+          "src": "assets/vocabulary/3a/u4/v-641a30861b6315.jpg",
+          "alt": "Illustration of 일정을 미루다 — to postpone an appointment.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EA%B0%80%EB%93%9D%ED%95%98%EB%8B%A4",
+          "ko": "가득하다",
+          "en": "to be full",
+          "key": "v-dcfc530e10d229",
+          "src": "assets/vocabulary/3a/u4/v-dcfc530e10d229.jpg",
+          "alt": "Illustration of 가득하다 — to be full.",
+          "status": "ready",
+          "reuseFrom": "3a-u3-hard-%EA%B0%80%EB%93%9D%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/3a/u3/v-dcfc530e10d229.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%95%BD%EC%86%8D%EC%9D%84%20%EC%A7%80%ED%82%A4%EB%8B%A4",
+          "ko": "약속을 지키다",
+          "en": "to keep one's promise",
+          "key": "v-69ab5826b9c192",
+          "src": "assets/vocabulary/3a/u4/v-69ab5826b9c192.jpg",
+          "alt": "Illustration of 약속을 지키다 — to keep one's promise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EA%B3%84%ED%9A%8D%EC%9D%B4%20%EC%B7%A8%EC%86%8C%EB%90%98%EB%8B%A4",
+          "ko": "계획이 취소되다",
+          "en": "plan is canceled",
+          "key": "v-8e134cf59c257c",
+          "src": "assets/vocabulary/3a/u4/v-8e134cf59c257c.jpg",
+          "alt": "Illustration of 계획이 취소되다 — plan is canceled.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%B9%9C%EA%B5%AC%EB%A5%BC%20%EB%B6%80%EB%A5%B4%EB%8B%A4",
+          "ko": "친구를 부르다",
+          "en": "to ask a friend to come out",
+          "key": "v-74ecdc4391fdbf",
+          "src": "assets/vocabulary/3a/u4/v-74ecdc4391fdbf.jpg",
+          "alt": "Illustration of 친구를 부르다 — to ask a friend to come out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%ED%9C%B4%EA%B4%80",
+          "ko": "휴관",
+          "en": "closure",
+          "key": "v-5f9f82fbf8b44f",
+          "src": "assets/vocabulary/3a/u4/v-5f9f82fbf8b44f.jpg",
+          "alt": "Illustration of 휴관 — closure.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-2%EC%9D%B8%EC%9A%A9",
+          "ko": "2인용",
+          "en": "two-person",
+          "key": "v-8773ac1d9fff4f",
+          "src": "assets/vocabulary/3a/u4/v-8773ac1d9fff4f.jpg",
+          "alt": "Illustration of 2인용 — two-person.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%A7%A4%EC%8B%9C%EA%B0%84",
+          "ko": "매시간",
+          "en": "every hour",
+          "key": "v-cfadd4566a021e",
+          "src": "assets/vocabulary/3a/u4/v-cfadd4566a021e.jpg",
+          "alt": "Illustration of 매시간 — every hour.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%A0%95%EA%B0%81",
+          "ko": "정각",
+          "en": "sharp",
+          "key": "v-85a24666f7dc95",
+          "src": "assets/vocabulary/3a/u4/v-85a24666f7dc95.jpg",
+          "alt": "Illustration of 정각 — sharp.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%A0%95%ED%95%B4%EC%A7%80%EB%8B%A4",
+          "ko": "정해지다",
+          "en": "to be determined",
+          "key": "v-4ee9f6d7176d77",
+          "src": "assets/vocabulary/3a/u4/v-4ee9f6d7176d77.jpg",
+          "alt": "Illustration of 정해지다 — to be determined.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%9E%85%EC%97%90%20%EB%A7%9E%EB%8B%A4",
+          "ko": "입에 맞다",
+          "en": "to be palatable",
+          "key": "v-384b3036c41886",
+          "src": "assets/vocabulary/3a/u4/v-384b3036c41886.jpg",
+          "alt": "Illustration of 입에 맞다 — to be palatable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%A0%80%EB%A0%B4%ED%95%98%EB%8B%A4",
+          "ko": "저렴하다",
+          "en": "to be cheap",
+          "key": "v-64ae4796866b0f",
+          "src": "assets/vocabulary/3a/u4/v-64ae4796866b0f.jpg",
+          "alt": "Illustration of 저렴하다 — to be cheap.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EA%B9%94%EB%81%94%ED%95%98%EB%8B%A4",
+          "ko": "깔끔하다",
+          "en": "to be clean",
+          "key": "v-88f0ad8b6944a4",
+          "src": "assets/vocabulary/3a/u4/v-88f0ad8b6944a4.jpg",
+          "alt": "Illustration of 깔끔하다 — to be clean.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%ED%8F%89%EB%B2%94%ED%95%98%EB%8B%A4",
+          "ko": "평범하다",
+          "en": "to be ordinary",
+          "key": "v-f860ddf59c693f",
+          "src": "assets/vocabulary/3a/u4/v-f860ddf59c693f.jpg",
+          "alt": "Illustration of 평범하다 — to be ordinary.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EB%8B%A4%EC%96%91%ED%95%98%EB%8B%A4",
+          "ko": "다양하다",
+          "en": "to be various",
+          "key": "v-44e0d2a7f18237",
+          "src": "assets/vocabulary/3a/u4/v-44e0d2a7f18237.jpg",
+          "alt": "Illustration of 다양하다 — to be various.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%ED%8A%B9%EC%9D%B4%ED%95%98%EB%8B%A4",
+          "ko": "특이하다",
+          "en": "to be unique",
+          "key": "v-ebfa3b4b29a883",
+          "src": "assets/vocabulary/3a/u4/v-ebfa3b4b29a883.jpg",
+          "alt": "Illustration of 특이하다 — to be unique.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%95%84%EB%8A%91%ED%95%98%EB%8B%A4",
+          "ko": "아늑하다",
+          "en": "to be cozy",
+          "key": "v-1383f13e747aa0",
+          "src": "assets/vocabulary/3a/u4/v-1383f13e747aa0.jpg",
+          "alt": "Illustration of 아늑하다 — to be cozy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%EC%8B%A0%EC%84%A0%ED%95%98%EB%8B%A4",
+          "ko": "신선하다",
+          "en": "to be fresh",
+          "key": "v-59e68577fba3a6",
+          "src": "assets/vocabulary/3a/u4/v-59e68577fba3a6.jpg",
+          "alt": "Illustration of 신선하다 — to be fresh.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%ED%8E%B8%EC%95%88%ED%95%98%EB%8B%A4",
+          "ko": "편안하다",
+          "en": "to be comfortable",
+          "key": "v-217299a838481b",
+          "src": "assets/vocabulary/3a/u4/v-217299a838481b.jpg",
+          "alt": "Illustration of 편안하다 — to be comfortable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-standard-%ED%9B%8C%EB%A5%AD%ED%95%98%EB%8B%A4",
+          "ko": "훌륭하다",
+          "en": "to be excellent",
+          "key": "v-cc8a1eca61abd4",
+          "src": "assets/vocabulary/3a/u4/v-cc8a1eca61abd4.jpg",
+          "alt": "Illustration of 훌륭하다 — to be excellent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%9E%A5%EC%8B%9D%EB%90%98%EB%8B%A4",
+          "ko": "장식되다",
+          "en": "to be decorated",
+          "key": "v-89c678c42537fc",
+          "src": "assets/vocabulary/3a/u4/v-89c678c42537fc.jpg",
+          "alt": "Illustration of 장식되다 — to be decorated.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%A4%91%EC%95%99",
+          "ko": "중앙",
+          "en": "center",
+          "key": "v-d6114742b55d5b",
+          "src": "assets/vocabulary/3a/u4/v-d6114742b55d5b.jpg",
+          "alt": "Illustration of 중앙 — center.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4",
+          "ko": "스튜디오",
+          "en": "studio",
+          "key": "v-d9be89aa5517c5",
+          "src": "assets/vocabulary/3a/u4/v-d9be89aa5517c5-v2.jpg",
+          "alt": "Illustration of 스튜디오 — studio.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%82%AC%EC%A7%84%EC%82%AC",
+          "ko": "사진사",
+          "en": "photographer",
+          "key": "v-ffd8932ece9b8e",
+          "src": "assets/vocabulary/3a/u4/v-ffd8932ece9b8e.jpg",
+          "alt": "Illustration of 사진사 — photographer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%9D%B8%EB%AC%BC",
+          "ko": "인물",
+          "en": "portrait",
+          "key": "v-b983ec7bd97a0f",
+          "src": "assets/vocabulary/3a/u4/v-b983ec7bd97a0f-v2.jpg",
+          "alt": "Illustration of 인물 — portrait.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%9D%98%EC%83%81",
+          "ko": "의상",
+          "en": "costume",
+          "key": "v-f6bbe6472409cb",
+          "src": "assets/vocabulary/3a/u4/v-f6bbe6472409cb-v2.jpg",
+          "alt": "Illustration of 의상 — costume.",
+          "status": "ready",
+          "reuseFrom": "4a-u8-hard-%EC%9D%98%EC%83%81",
+          "sourceAsset": "assets/vocabulary/4a/u8/v-f6bbe6472409cb.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%8C%80%EC%97%AC%ED%95%98%EB%8B%A4",
+          "ko": "대여하다",
+          "en": "to rent",
+          "key": "v-ff97f2f60df62e",
+          "src": "assets/vocabulary/3a/u4/v-ff97f2f60df62e.jpg",
+          "alt": "Illustration of 대여하다 — to rent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%A7%9B%EB%B3%B4%EB%8B%A4",
+          "ko": "맛보다",
+          "en": "to taste",
+          "key": "v-9ee4b194b086cc",
+          "src": "assets/vocabulary/3a/u4/v-9ee4b194b086cc.jpg",
+          "alt": "Illustration of 맛보다 — to taste.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%A2%85%EA%B0%95",
+          "ko": "종강",
+          "en": "last day lecture",
+          "key": "v-04531fb25fc234",
+          "src": "assets/vocabulary/3a/u4/v-04531fb25fc234.jpg",
+          "alt": "Illustration of 종강 — last day lecture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%98%B7%EC%B0%A8%EB%A6%BC",
+          "ko": "옷차림",
+          "en": "attire",
+          "key": "v-3ca036aea8040b",
+          "src": "assets/vocabulary/3a/u4/v-3ca036aea8040b.jpg",
+          "alt": "Illustration of 옷차림 — attire.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%8B%AC%EB%A6%AC",
+          "ko": "심리",
+          "en": "psychology",
+          "key": "v-383e48a4e79d63",
+          "src": "assets/vocabulary/3a/u4/v-383e48a4e79d63.jpg",
+          "alt": "Illustration of 심리 — psychology.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%B0%A9%EA%B8%88",
+          "ko": "방금",
+          "en": "just now",
+          "key": "v-722cc6d2fdb421",
+          "src": "assets/vocabulary/3a/u4/v-722cc6d2fdb421.jpg",
+          "alt": "Illustration of 방금 — just now.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%9D%BC%EB%B6%80%EB%9F%AC",
+          "ko": "일부러",
+          "en": "deliberately",
+          "key": "v-e184763b619def",
+          "src": "assets/vocabulary/3a/u4/v-e184763b619def.jpg",
+          "alt": "Illustration of 일부러 — deliberately.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%ED%92%88%EC%A0%88%EC%9D%B4%20%EB%90%98%EB%8B%A4",
+          "ko": "품절이 되다",
+          "en": "to be sold out",
+          "key": "v-88f7bdb19fc809",
+          "src": "assets/vocabulary/3a/u4/v-88f7bdb19fc809.jpg",
+          "alt": "Illustration of 품절이 되다 — to be sold out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EA%B0%84%EB%8B%A8%ED%95%98%EB%8B%A4",
+          "ko": "간단하다",
+          "en": "to be simple",
+          "key": "v-a77bb4a53ff4f0",
+          "src": "assets/vocabulary/3a/u4/v-a77bb4a53ff4f0.jpg",
+          "alt": "Illustration of 간단하다 — to be simple.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%A0%95%EC%9B%90",
+          "ko": "정원",
+          "en": "garden",
+          "key": "v-d11d948fc03012",
+          "src": "assets/vocabulary/3a/u4/v-d11d948fc03012.jpg",
+          "alt": "Illustration of 정원 — garden.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4",
+          "ko": "인테리어",
+          "en": "interior",
+          "key": "v-8d31319d4d0273",
+          "src": "assets/vocabulary/3a/u4/v-8d31319d4d0273.jpg",
+          "alt": "Illustration of 인테리어 — interior.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%83%89%EA%B9%94%EC%9D%B4%20%ED%8A%80%EB%8B%A4",
+          "ko": "색깔이 튀다",
+          "en": "color stands out",
+          "key": "v-5371a77d8f1825",
+          "src": "assets/vocabulary/3a/u4/v-5371a77d8f1825.jpg",
+          "alt": "Illustration of 색깔이 튀다 — color stands out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%B7%94%ED%8E%98",
+          "ko": "뷔페",
+          "en": "buffet",
+          "key": "v-4786b7e19bbe69",
+          "src": "assets/vocabulary/3a/u4/v-4786b7e19bbe69.jpg",
+          "alt": "Illustration of 뷔페 — buffet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%8A%A5%EB%A0%A5",
+          "ko": "능력",
+          "en": "capability",
+          "key": "v-74f0b3a8b012ed",
+          "src": "assets/vocabulary/3a/u4/v-74f0b3a8b012ed.jpg",
+          "alt": "Illustration of 능력 — capability.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%85%B8%EB%B2%A8%20%EB%AC%B8%ED%95%99%EC%83%81",
+          "ko": "노벨 문학상",
+          "en": "Nobel Prize in Literature",
+          "key": "v-7eb6003f30cd89",
+          "src": "assets/vocabulary/3a/u4/v-7eb6003f30cd89.jpg",
+          "alt": "Illustration of 노벨 문학상 — Nobel Prize in Literature.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%AA%85%EC%83%81",
+          "ko": "명상",
+          "en": "meditation",
+          "key": "v-4d985e65bd25cc",
+          "src": "assets/vocabulary/3a/u4/v-4d985e65bd25cc.jpg",
+          "alt": "Illustration of 명상 — meditation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%AC%BC%EA%B3%A0%EA%B8%B0",
+          "ko": "물고기",
+          "en": "fish",
+          "key": "v-e76f8f20b7f3e0",
+          "src": "assets/vocabulary/3a/u4/v-e76f8f20b7f3e0.jpg",
+          "alt": "Illustration of 물고기 — fish.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%ED%98%84%EA%B4%80%EB%AC%B8",
+          "ko": "현관문",
+          "en": "front door",
+          "key": "v-7ae18faaab28b2",
+          "src": "assets/vocabulary/3a/u4/v-7ae18faaab28b2.jpg",
+          "alt": "Illustration of 현관문 — front door.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%95%84%EB%AC%B4%EB%9E%98%EB%8F%84",
+          "ko": "아무래도",
+          "en": "apparently/it looks like",
+          "key": "v-22bd91efded626",
+          "src": "assets/vocabulary/3a/u4/v-22bd91efded626.jpg",
+          "alt": "Illustration of 아무래도 — apparently/it looks like.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%8F%84%EB%91%91%EC%9D%B4%20%EB%93%A4%EB%8B%A4",
+          "ko": "도둑이 들다",
+          "en": "to be robbed",
+          "key": "v-3e2a84b8c12c98",
+          "src": "assets/vocabulary/3a/u4/v-3e2a84b8c12c98.jpg",
+          "alt": "Illustration of 도둑이 들다 — to be robbed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EC%84%9C%EB%9E%8D",
+          "ko": "서랍",
+          "en": "drawer",
+          "key": "v-ef43a79b6422ed",
+          "src": "assets/vocabulary/3a/u4/v-ef43a79b6422ed.jpg",
+          "alt": "Illustration of 서랍 — drawer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u4-hard-%EB%AA%A9%EA%B1%B8%EC%9D%B4",
+          "ko": "목걸이",
+          "en": "necklace",
+          "key": "v-5fb619b7e62221",
+          "src": "assets/vocabulary/3a/u4/v-5fb619b7e62221.jpg",
+          "alt": "Illustration of 목걸이 — necklace.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
