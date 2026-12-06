@@ -2295,6 +2295,878 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "5a",
+      "unit": 3,
+      "title": "언어와 학습",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "5a-u3-standard-%EA%B4%80%EC%9A%A9%EC%96%B4",
+          "ko": "관용어",
+          "en": "idiom",
+          "key": "v-ee7f1a909d46e5",
+          "src": "assets/vocabulary/5a/u3/v-ee7f1a909d46e5.jpg",
+          "alt": "Illustration of 관용어 — idiom.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EA%B7%80%EA%B0%80%20%EC%96%87%EB%8B%A4",
+          "ko": "귀가 얇다",
+          "en": "to be gullible",
+          "key": "v-7ec9dd685ca9ac",
+          "src": "assets/vocabulary/5a/u3/v-7ec9dd685ca9ac.jpg",
+          "alt": "Illustration of 귀가 얇다 — to be gullible.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%82%AB%20%EB%86%93%EA%B3%A0%20%EA%B8%B0%EC%97%AD%20%EC%9E%90%EB%8F%84%20%EB%AA%A8%EB%A5%B8%EB%8B%A4",
+          "ko": "낫 놓고 기역 자도 모른다",
+          "en": "to be completely ignorant",
+          "key": "v-ff321340c68d27",
+          "src": "assets/vocabulary/5a/u3/v-ff321340c68d27.jpg",
+          "alt": "Illustration of 낫 놓고 기역 자도 모른다 — to be completely ignorant.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%88%88%EC%9D%B4%20%EB%86%92%EB%8B%A4",
+          "ko": "눈이 높다",
+          "en": "to have a high standard",
+          "key": "v-a9ba07c8e9b970",
+          "src": "assets/vocabulary/5a/u3/v-a9ba07c8e9b970.jpg",
+          "alt": "Illustration of 눈이 높다 — to have a high standard.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%A8%B8%EB%A6%AC%EA%B0%80%20%EA%B5%B5%EB%8B%A4",
+          "ko": "머리가 굵다",
+          "en": "to be coming of age",
+          "key": "v-af1ee8a4d226f0",
+          "src": "assets/vocabulary/5a/u3/v-af1ee8a4d226f0.jpg",
+          "alt": "Illustration of 머리가 굵다 — to be coming of age.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B0%98%EC%A7%9D%EB%B0%98%EC%A7%9D",
+          "ko": "반짝반짝",
+          "en": "twinkling",
+          "key": "v-e02378f9dec4f8",
+          "src": "assets/vocabulary/5a/u3/v-e02378f9dec4f8.jpg",
+          "alt": "Illustration of 반짝반짝 — twinkling.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B0%9C%EC%9D%B4%20%EB%84%93%EB%8B%A4",
+          "ko": "발이 넓다",
+          "en": "to be a social butterfly",
+          "key": "v-9cc1d6166faaaa",
+          "src": "assets/vocabulary/5a/u3/v-9cc1d6166faaaa.jpg",
+          "alt": "Illustration of 발이 넓다 — to be a social butterfly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B0%9C%ED%86%B1%EC%9D%84%20%EB%93%9C%EB%9F%AC%EB%82%B4%EB%8B%A4",
+          "ko": "발톱을 드러내다",
+          "en": "to show one's claws",
+          "key": "v-e53801f6acd383",
+          "src": "assets/vocabulary/5a/u3/v-e53801f6acd383.jpg",
+          "alt": "Illustration of 발톱을 드러내다 — to show one's claws.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B9%88%20%EC%88%98%EB%A0%88%EA%B0%80%20%EC%9A%94%EB%9E%80%ED%95%98%EB%8B%A4",
+          "ko": "빈 수레가 요란하다",
+          "en": "empty vessels make the most noise",
+          "key": "v-7b4cd502b9fb82",
+          "src": "assets/vocabulary/5a/u3/v-7b4cd502b9fb82.jpg",
+          "alt": "Illustration of 빈 수레가 요란하다 — empty vessels make the most noise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%82%AC%EA%B3%B5%EC%9D%B4%20%EB%A7%8E%EC%9C%BC%EB%A9%B4%20%EB%B0%B0%EA%B0%80%20%EC%82%B0%EC%9C%BC%EB%A1%9C%20%EA%B0%84%EB%8B%A4",
+          "ko": "사공이 많으면 배가 산으로 간다",
+          "en": "too many cooks spoil the broth",
+          "key": "v-5a6f53ada3e666",
+          "src": "assets/vocabulary/5a/u3/v-5a6f53ada3e666.jpg",
+          "alt": "Illustration of 사공이 많으면 배가 산으로 간다 — too many cooks spoil the broth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%86%8C%20%EC%9E%83%EA%B3%A0%20%EC%99%B8%EC%96%91%EA%B0%84%20%EA%B3%A0%EC%B9%9C%EB%8B%A4",
+          "ko": "소 잃고 외양간 고친다",
+          "en": "to take precautions only after a loss",
+          "key": "v-f98fcffb891abd",
+          "src": "assets/vocabulary/5a/u3/v-f98fcffb891abd.jpg",
+          "alt": "Illustration of 소 잃고 외양간 고친다 — to take precautions only after a loss.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%86%8C%EA%B3%A4%EC%86%8C%EA%B3%A4",
+          "ko": "소곤소곤",
+          "en": "whispering (sound)",
+          "key": "v-4557e92612e8aa",
+          "src": "assets/vocabulary/5a/u3/v-4557e92612e8aa.jpg",
+          "alt": "Illustration of 소곤소곤 — whispering (sound).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%86%8D%EB%8B%B4",
+          "ko": "속담",
+          "en": "adage",
+          "key": "v-c1e80694fa91a4",
+          "src": "assets/vocabulary/5a/u3/v-c1e80694fa91a4.jpg",
+          "alt": "Illustration of 속담 — adage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%86%90%EC%9D%B4%20%ED%81%AC%EB%8B%A4",
+          "ko": "손이 크다",
+          "en": "to be generous",
+          "key": "v-748f9a615439ef",
+          "src": "assets/vocabulary/5a/u3/v-748f9a615439ef.jpg",
+          "alt": "Illustration of 손이 크다 — to be generous.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%9D%98%EC%84%B1%EC%96%B4",
+          "ko": "의성어",
+          "en": "onomatopoeia",
+          "key": "v-62f8878d1fabf5",
+          "src": "assets/vocabulary/5a/u3/v-62f8878d1fabf5.jpg",
+          "alt": "Illustration of 의성어 — onomatopoeia.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%9D%98%ED%83%9C%EC%96%B4",
+          "ko": "의태어",
+          "en": "mimetic word",
+          "key": "v-18de285c58b201",
+          "src": "assets/vocabulary/5a/u3/v-18de285c58b201.jpg",
+          "alt": "Illustration of 의태어 — mimetic word.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%BD%9C%EB%A1%9D%EC%BD%9C%EB%A1%9D",
+          "ko": "콜록콜록",
+          "en": "coughing (sound)",
+          "key": "v-46f542783157b3",
+          "src": "assets/vocabulary/5a/u3/v-46f542783157b3.jpg",
+          "alt": "Illustration of 콜록콜록 — coughing (sound).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%ED%97%88%EB%91%A5%EC%A7%80%EB%91%A5",
+          "ko": "허둥지둥",
+          "en": "in a hurry",
+          "key": "v-d6702dc145efe3",
+          "src": "assets/vocabulary/5a/u3/v-d6702dc145efe3.jpg",
+          "alt": "Illustration of 허둥지둥 — in a hurry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%86%8D%EA%B2%BD%20%EC%82%AC%ED%9A%8C",
+          "ko": "농경 사회",
+          "en": "agricultural society",
+          "key": "v-b3273fb36c97b3",
+          "src": "assets/vocabulary/5a/u3/v-b3273fb36c97b3.jpg",
+          "alt": "Illustration of 농경 사회 — agricultural society.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%8A%91%EB%8C%80",
+          "ko": "늑대",
+          "en": "wolf",
+          "key": "v-3c1bd4b1c34346",
+          "src": "assets/vocabulary/5a/u3/v-3c1bd4b1c34346.jpg",
+          "alt": "Illustration of 늑대 — wolf.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%8F%84%EB%91%91%EB%A7%9E%EB%8B%A4",
+          "ko": "도둑맞다",
+          "en": "to be stolen",
+          "key": "v-546ad0c7026d55",
+          "src": "assets/vocabulary/5a/u3/v-546ad0c7026d55.jpg",
+          "alt": "Illustration of 도둑맞다 — to be stolen.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%A7%88%EA%B5%AC%EA%B0%84",
+          "ko": "마구간",
+          "en": "stable",
+          "key": "v-8b863627867bf0",
+          "src": "assets/vocabulary/5a/u3/v-8b863627867bf0.jpg",
+          "alt": "Illustration of 마구간 — stable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B0%98%EC%98%81%ED%95%98%EB%8B%A4",
+          "ko": "반영하다",
+          "en": "to reflect",
+          "key": "v-76b920f8a24a74",
+          "src": "assets/vocabulary/5a/u3/v-76b920f8a24a74-v2.jpg",
+          "alt": "Illustration of 반영하다 — to reflect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%9A%B0%EB%A6%AC",
+          "ko": "우리",
+          "en": "cage",
+          "key": "v-a8fcfad7745512",
+          "src": "assets/vocabulary/5a/u3/v-a8fcfad7745512.jpg",
+          "alt": "Illustration of 우리 — cage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%B6%94%EC%B8%A1%ED%95%98%EB%8B%A4",
+          "ko": "추측하다",
+          "en": "to guess",
+          "key": "v-ecd97a2542f7a5",
+          "src": "assets/vocabulary/5a/u3/v-ecd97a2542f7a5.jpg",
+          "alt": "Illustration of 추측하다 — to guess.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%ED%9D%94%ED%95%98%EB%8B%A4",
+          "ko": "흔하다",
+          "en": "to be commonplace",
+          "key": "v-9c366b70b90006",
+          "src": "assets/vocabulary/5a/u3/v-9c366b70b90006.jpg",
+          "alt": "Illustration of 흔하다 — to be commonplace.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EA%B0%80%EC%B9%98%EA%B4%80",
+          "ko": "가치관",
+          "en": "values",
+          "key": "v-9fd6fb7aac9533",
+          "src": "assets/vocabulary/5a/u3/v-9fd6fb7aac9533.jpg",
+          "alt": "Illustration of 가치관 — values.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B0%80%EC%A0%91%ED%95%98%EB%8B%A4",
+          "ko": "밀접하다",
+          "en": "to be close",
+          "key": "v-3cbe6ad872faf4",
+          "src": "assets/vocabulary/5a/u3/v-3cbe6ad872faf4.jpg",
+          "alt": "Illustration of 밀접하다 — to be close.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B3%B8%EB%9E%98",
+          "ko": "본래",
+          "en": "original",
+          "key": "v-e6cdfcf1dc44eb",
+          "src": "assets/vocabulary/5a/u3/v-e6cdfcf1dc44eb.jpg",
+          "alt": "Illustration of 본래 — original.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B6%80%EC%9C%84",
+          "ko": "부위",
+          "en": "part",
+          "key": "v-25429fa7e79bf2",
+          "src": "assets/vocabulary/5a/u3/v-25429fa7e79bf2.jpg",
+          "alt": "Illustration of 부위 — part.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%9C%A0%EB%9E%98%ED%95%98%EB%8B%A4",
+          "ko": "유래하다",
+          "en": "to originate",
+          "key": "v-c166cb4345d043",
+          "src": "assets/vocabulary/5a/u3/v-c166cb4345d043.jpg",
+          "alt": "Illustration of 유래하다 — to originate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%9C%A1%EC%8B%9D%20%EB%8F%99%EB%AC%BC",
+          "ko": "육식 동물",
+          "en": "carnivore",
+          "key": "v-ad48f667b98c8a",
+          "src": "assets/vocabulary/5a/u3/v-ad48f667b98c8a.jpg",
+          "alt": "Illustration of 육식 동물 — carnivore.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%9D%B4%EB%B9%A8",
+          "ko": "이빨",
+          "en": "tooth/teeth",
+          "key": "v-166b94e238f1e9",
+          "src": "assets/vocabulary/5a/u3/v-166b94e238f1e9.jpg",
+          "alt": "Illustration of 이빨 — tooth/teeth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%9D%B8%EB%A7%A5",
+          "ko": "인맥",
+          "en": "personal connections",
+          "key": "v-90690f15030775",
+          "src": "assets/vocabulary/5a/u3/v-90690f15030775.jpg",
+          "alt": "Illustration of 인맥 — personal connections.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%B0%A8%EC%9D%B4%EC%A0%90",
+          "ko": "차이점",
+          "en": "difference",
+          "key": "v-51243d4b961eea",
+          "src": "assets/vocabulary/5a/u3/v-51243d4b961eea.jpg",
+          "alt": "Illustration of 차이점 — difference.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EA%B0%95%EC%9D%98%20%EB%82%B4%EC%9A%A9%EC%9D%84%20%ED%95%84%EA%B8%B0%ED%95%98%EB%8B%A4",
+          "ko": "강의 내용을 필기하다",
+          "en": "to take lecture notes",
+          "key": "v-b372a19c0024e2",
+          "src": "assets/vocabulary/5a/u3/v-b372a19c0024e2.jpg",
+          "alt": "Illustration of 강의 내용을 필기하다 — to take lecture notes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EA%B2%A9%EC%8B%9D%EC%A0%81%20%ED%91%9C%ED%98%84%EC%9D%84%20%EC%9D%B5%ED%9E%88%EB%8B%A4",
+          "ko": "격식적 표현을 익히다",
+          "en": "to learn formal expressions",
+          "key": "v-18ff5aee709cc9",
+          "src": "assets/vocabulary/5a/u3/v-18ff5aee709cc9.jpg",
+          "alt": "Illustration of 격식적 표현을 익히다 — to learn formal expressions.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EA%B3%A0%EA%B8%89",
+          "ko": "고급",
+          "en": "advanced level/high quality",
+          "key": "v-b69a3142d7c801",
+          "src": "assets/vocabulary/5a/u3/v-b69a3142d7c801.jpg",
+          "alt": "Illustration of 고급 — advanced level/high quality.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EA%B7%B8%EB%A3%B9%20%ED%99%9C%EB%8F%99%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "그룹 활동을 하다",
+          "en": "to do group activities",
+          "key": "v-4a130065232c78",
+          "src": "assets/vocabulary/5a/u3/v-4a130065232c78.jpg",
+          "alt": "Illustration of 그룹 활동을 하다 — to do group activities.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%8B%A4%EC%96%91%ED%95%9C%20%EC%96%B4%ED%9C%98%EB%A5%BC%20%EC%82%AC%EC%9A%A9%ED%95%98%EB%8B%A4",
+          "ko": "다양한 어휘를 사용하다",
+          "en": "to use a variety of vocabulary",
+          "key": "v-1d757046381c2e",
+          "src": "assets/vocabulary/5a/u3/v-1d757046381c2e.jpg",
+          "alt": "Illustration of 다양한 어휘를 사용하다 — to use a variety of vocabulary.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%8B%A8%EA%B3%84%EC%97%90%20%EB%8F%84%EB%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "단계에 도달하다",
+          "en": "to reach the stage",
+          "key": "v-995b21c437a42a",
+          "src": "assets/vocabulary/5a/u3/v-995b21c437a42a.jpg",
+          "alt": "Illustration of 단계에 도달하다 — to reach the stage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%8B%A8%EC%96%B4%EC%9E%A5%EC%9D%84%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+          "ko": "단어장을 만들다",
+          "en": "to make a vocabulary notebook",
+          "key": "v-a2e7d7952e942d",
+          "src": "assets/vocabulary/5a/u3/v-a2e7d7952e942d.jpg",
+          "alt": "Illustration of 단어장을 만들다 — to make a vocabulary notebook.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%AA%A8%EA%B5%AD%EC%96%B4",
+          "ko": "모국어",
+          "en": "mother tongue",
+          "key": "v-4c18c944c33c84",
+          "src": "assets/vocabulary/5a/u3/v-4c18c944c33c84.jpg",
+          "alt": "Illustration of 모국어 — mother tongue.",
+          "status": "ready",
+          "reuseFrom": "4a-u6-hard-%EB%AA%A8%EA%B5%AD%EC%96%B4",
+          "sourceAsset": "assets/vocabulary/4a/u6/v-4c18c944c33c84.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%AA%A8%EA%B5%AD%EC%96%B4%20%ED%99%94%EC%9E%90",
+          "ko": "모국어 화자",
+          "en": "native speaker",
+          "key": "v-7c941313df4393",
+          "src": "assets/vocabulary/5a/u3/v-7c941313df4393.jpg",
+          "alt": "Illustration of 모국어 화자 — native speaker.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%AC%B4%EC%9D%98%EC%8B%9D%EC%A0%81",
+          "ko": "무의식적",
+          "en": "unconscious",
+          "key": "v-66489e4c386035",
+          "src": "assets/vocabulary/5a/u3/v-66489e4c386035.jpg",
+          "alt": "Illustration of 무의식적 — unconscious.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%AC%B8%EC%9E%A5%EC%9D%84%20%ED%86%B5%EC%A7%B8%EB%A1%9C%20%EC%99%B8%EC%9A%B0%EB%8B%A4",
+          "ko": "문장을 통째로 외우다",
+          "en": "to memorize whole sentences",
+          "key": "v-250a5383c9dc9f",
+          "src": "assets/vocabulary/5a/u3/v-250a5383c9dc9f.jpg",
+          "alt": "Illustration of 문장을 통째로 외우다 — to memorize whole sentences.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B0%91%EC%A4%84%EC%9D%84%20%EA%B8%8B%EB%8B%A4",
+          "ko": "밑줄을 긋다",
+          "en": "to underline",
+          "key": "v-592d234e884ba8",
+          "src": "assets/vocabulary/5a/u3/v-592d234e884ba8.jpg",
+          "alt": "Illustration of 밑줄을 긋다 — to underline.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B0%98%EB%B3%B5%ED%95%B4%EC%84%9C%20%EC%95%94%EA%B8%B0%ED%95%98%EB%8B%A4",
+          "ko": "반복해서 암기하다",
+          "en": "to memorize repeatedly",
+          "key": "v-2575adad4e7535",
+          "src": "assets/vocabulary/5a/u3/v-2575adad4e7535.jpg",
+          "alt": "Illustration of 반복해서 암기하다 — to memorize repeatedly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B0%A9%EC%8B%9D%EC%9D%84%20%EC%84%A0%ED%98%B8%ED%95%98%EB%8B%A4",
+          "ko": "방식을 선호하다",
+          "en": "to prefer a method",
+          "key": "v-fcbc4c8f89a47d",
+          "src": "assets/vocabulary/5a/u3/v-fcbc4c8f89a47d.jpg",
+          "alt": "Illustration of 방식을 선호하다 — to prefer a method.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EB%B9%84%EA%B2%A9%EC%8B%9D%EC%A0%81%20%ED%91%9C%ED%98%84%EC%9D%84%20%EC%9D%B5%ED%9E%88%EB%8B%A4",
+          "ko": "비격식적 표현을 익히다",
+          "en": "to learn informal expressions",
+          "key": "v-5dc568de7c0206",
+          "src": "assets/vocabulary/5a/u3/v-5dc568de7c0206.jpg",
+          "alt": "Illustration of 비격식적 표현을 익히다 — to learn informal expressions.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%8B%9C%EA%B0%81%20%EC%9E%90%EB%A3%8C%EB%A5%BC%20%EC%9D%B4%EC%9A%A9%ED%95%98%EB%8B%A4",
+          "ko": "시각 자료를 이용하다",
+          "en": "to use visual aids",
+          "key": "v-97e3e2fd0ca00e",
+          "src": "assets/vocabulary/5a/u3/v-97e3e2fd0ca00e.jpg",
+          "alt": "Illustration of 시각 자료를 이용하다 — to use visual aids.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%99%B8%EA%B5%AD%EC%96%B4%EC%97%90%20%EB%8A%A5%ED%86%B5%ED%95%98%EB%8B%A4",
+          "ko": "외국어에 능통하다",
+          "en": "to be fluent in a foreign language",
+          "key": "v-266a4ebb241b1c",
+          "src": "assets/vocabulary/5a/u3/v-266a4ebb241b1c.jpg",
+          "alt": "Illustration of 외국어에 능통하다 — to be fluent in a foreign language.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%9A%94%EC%A0%90%EC%9D%84%20%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4",
+          "ko": "요점을 정리하다",
+          "en": "to summarize main points",
+          "key": "v-e8311cfb64db34",
+          "src": "assets/vocabulary/5a/u3/v-e8311cfb64db34.jpg",
+          "alt": "Illustration of 요점을 정리하다 — to summarize main points.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%9C%A0%EC%B0%BD%ED%95%98%EA%B2%8C%20%EA%B5%AC%EC%82%AC%ED%95%98%EB%8B%A4",
+          "ko": "유창하게 구사하다",
+          "en": "to speak fluently",
+          "key": "v-10b907af9aabaa",
+          "src": "assets/vocabulary/5a/u3/v-10b907af9aabaa.jpg",
+          "alt": "Illustration of 유창하게 구사하다 — to speak fluently.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%9D%98%EC%8B%9D%EC%A0%81",
+          "ko": "의식적",
+          "en": "conscious",
+          "key": "v-181c0cf5536075",
+          "src": "assets/vocabulary/5a/u3/v-181c0cf5536075.jpg",
+          "alt": "Illustration of 의식적 — conscious.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%A0%95%ED%99%95%ED%95%9C%20%EB%AC%B8%EB%B2%95%EC%9D%84%20%EC%82%AC%EC%9A%A9%ED%95%98%EB%8B%A4",
+          "ko": "정확한 문법을 사용하다",
+          "en": "to use correct grammar",
+          "key": "v-8810681322d155",
+          "src": "assets/vocabulary/5a/u3/v-8810681322d155.jpg",
+          "alt": "Illustration of 정확한 문법을 사용하다 — to use correct grammar.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%A4%91%EA%B8%89",
+          "ko": "중급",
+          "en": "intermediate",
+          "key": "v-5c454595bd7990",
+          "src": "assets/vocabulary/5a/u3/v-5c454595bd7990.jpg",
+          "alt": "Illustration of 중급 — intermediate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%A7%9D%20%ED%99%9C%EB%8F%99%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "짝 활동을 하다",
+          "en": "to partner up",
+          "key": "v-c43fb993caa8d4",
+          "src": "assets/vocabulary/5a/u3/v-c43fb993caa8d4.jpg",
+          "alt": "Illustration of 짝 활동을 하다 — to partner up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%EC%B4%88%EA%B8%89",
+          "ko": "초급",
+          "en": "beginner",
+          "key": "v-8b4e8f38800e6e",
+          "src": "assets/vocabulary/5a/u3/v-8b4e8f38800e6e.jpg",
+          "alt": "Illustration of 초급 — beginner.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-standard-%ED%98%BC%EC%9E%90%20%EC%A4%91%EC%96%BC%EA%B1%B0%EB%A6%AC%EB%8B%A4",
+          "ko": "혼자 중얼거리다",
+          "en": "to mutter to oneself",
+          "key": "v-a1ddba64aed181",
+          "src": "assets/vocabulary/5a/u3/v-a1ddba64aed181-v2.jpg",
+          "alt": "Illustration of 혼자 중얼거리다 — to mutter to oneself.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EA%B1%B8%EC%B9%98%EB%8B%A4",
+          "ko": "걸치다",
+          "en": "to span",
+          "key": "v-4457e644733a35",
+          "src": "assets/vocabulary/5a/u3/v-4457e644733a35.jpg",
+          "alt": "Illustration of 걸치다 — to span.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EA%B2%B0%EC%BD%94",
+          "ko": "결코",
+          "en": "never",
+          "key": "v-e4a6bb668feb86",
+          "src": "assets/vocabulary/5a/u3/v-e4a6bb668feb86.jpg",
+          "alt": "Illustration of 결코 — never.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EA%B6%81%EA%B8%88%EC%A6%9D",
+          "ko": "궁금증",
+          "en": "curiosity",
+          "key": "v-52f2151a16ba32",
+          "src": "assets/vocabulary/5a/u3/v-52f2151a16ba32.jpg",
+          "alt": "Illustration of 궁금증 — curiosity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B9%84%EB%A1%80%ED%95%98%EB%8B%A4",
+          "ko": "비례하다",
+          "en": "to be proportional",
+          "key": "v-095b8f91011ecf",
+          "src": "assets/vocabulary/5a/u3/v-095b8f91011ecf.jpg",
+          "alt": "Illustration of 비례하다 — to be proportional.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%88%98%EB%A7%8E%EB%8B%A4",
+          "ko": "수많다",
+          "en": "numerous",
+          "key": "v-48e4b099abc3c3",
+          "src": "assets/vocabulary/5a/u3/v-48e4b099abc3c3.jpg",
+          "alt": "Illustration of 수많다 — numerous.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%8A%B5%EB%93%9D%ED%95%98%EB%8B%A4",
+          "ko": "습득하다",
+          "en": "to acquire",
+          "key": "v-12fd82b9ee2bf1",
+          "src": "assets/vocabulary/5a/u3/v-12fd82b9ee2bf1.jpg",
+          "alt": "Illustration of 습득하다 — to acquire.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%9D%98%EC%8B%9D%ED%95%98%EB%8B%A4",
+          "ko": "의식하다",
+          "en": "to be conscious of",
+          "key": "v-bee0c018aef7c9",
+          "src": "assets/vocabulary/5a/u3/v-bee0c018aef7c9.jpg",
+          "alt": "Illustration of 의식하다 — to be conscious of.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%A0%90%EA%B2%80%ED%95%98%EB%8B%A4",
+          "ko": "점검하다",
+          "en": "to inspect",
+          "key": "v-604c8f8178d97f",
+          "src": "assets/vocabulary/5a/u3/v-604c8f8178d97f.jpg",
+          "alt": "Illustration of 점검하다 — to inspect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EA%B0%90%EA%B0%81",
+          "ko": "감각",
+          "en": "sense",
+          "key": "v-5e54747f0efe20",
+          "src": "assets/vocabulary/5a/u3/v-5e54747f0efe20.jpg",
+          "alt": "Illustration of 감각 — sense.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%8F%84%ED%91%9C",
+          "ko": "도표",
+          "en": "diagram",
+          "key": "v-e61011349d1ccb",
+          "src": "assets/vocabulary/5a/u3/v-e61011349d1ccb.jpg",
+          "alt": "Illustration of 도표 — diagram.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B3%B5%ED%95%A9%EC%A0%81",
+          "ko": "복합적",
+          "en": "complex",
+          "key": "v-c1fbbdde12a34e",
+          "src": "assets/vocabulary/5a/u3/v-c1fbbdde12a34e.jpg",
+          "alt": "Illustration of 복합적 — complex.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%A3%BC%EB%AA%A9%ED%95%98%EB%8B%A4",
+          "ko": "주목하다",
+          "en": "to pay attention",
+          "key": "v-192233fa693936",
+          "src": "assets/vocabulary/5a/u3/v-192233fa693936.jpg",
+          "alt": "Illustration of 주목하다 — to pay attention.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%A7%80%EC%8B%9C",
+          "ko": "지시",
+          "en": "instruction",
+          "key": "v-dff684e53e3c86",
+          "src": "assets/vocabulary/5a/u3/v-dff684e53e3c86.jpg",
+          "alt": "Illustration of 지시 — instruction.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%B2%AD%EA%B0%81",
+          "ko": "청각",
+          "en": "hearing",
+          "key": "v-b3c25c448d6a06",
+          "src": "assets/vocabulary/5a/u3/v-b3c25c448d6a06.jpg",
+          "alt": "Illustration of 청각 — hearing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%B4%88%EC%A1%B0%ED%95%98%EB%8B%A4",
+          "ko": "초조하다",
+          "en": "to be anxious",
+          "key": "v-33b6003f6b4d78",
+          "src": "assets/vocabulary/5a/u3/v-33b6003f6b4d78.jpg",
+          "alt": "Illustration of 초조하다 — to be anxious.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%B4%89%EA%B0%81",
+          "ko": "촉각",
+          "en": "sense of touch",
+          "key": "v-b0e275df91c858",
+          "src": "assets/vocabulary/5a/u3/v-b0e275df91c858.jpg",
+          "alt": "Illustration of 촉각 — sense of touch.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%ED%95%A9%EA%B3%84",
+          "ko": "합계",
+          "en": "total",
+          "key": "v-c1a10cbb240231",
+          "src": "assets/vocabulary/5a/u3/v-c1a10cbb240231.jpg",
+          "alt": "Illustration of 합계 — total.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EA%B5%AC%EB%B3%84%EB%90%98%EB%8B%A4",
+          "ko": "구별되다",
+          "en": "to be distinguished from",
+          "key": "v-326208efae32a5",
+          "src": "assets/vocabulary/5a/u3/v-326208efae32a5.jpg",
+          "alt": "Illustration of 구별되다 — to be distinguished from.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B3%84%ED%91%9C",
+          "ko": "별표",
+          "en": "asterisk",
+          "key": "v-052293eb198989",
+          "src": "assets/vocabulary/5a/u3/v-052293eb198989.jpg",
+          "alt": "Illustration of 별표 — asterisk.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%ED%99%94%EC%82%B4%ED%91%9C",
+          "ko": "화살표",
+          "en": "arrow",
+          "key": "v-a743fbe650222c",
+          "src": "assets/vocabulary/5a/u3/v-a743fbe650222c.jpg",
+          "alt": "Illustration of 화살표 — arrow.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%8B%A4%EC%86%8D",
+          "ko": "실속",
+          "en": "substance/practical value",
+          "key": "v-565ef901d116f5",
+          "src": "assets/vocabulary/5a/u3/v-565ef901d116f5.jpg",
+          "alt": "Illustration of 실속 — substance/practical value.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B3%B5%EC%88%98",
+          "ko": "복수",
+          "en": "revenge",
+          "key": "v-61d760a6838ba2",
+          "src": "assets/vocabulary/5a/u3/v-61d760a6838ba2.jpg",
+          "alt": "Illustration of 복수 — revenge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%88%98%EB%82%A9%EA%B3%B5%EA%B0%84",
+          "ko": "수납공간",
+          "en": "storage space",
+          "key": "v-48459ff2148a51",
+          "src": "assets/vocabulary/5a/u3/v-48459ff2148a51.jpg",
+          "alt": "Illustration of 수납공간 — storage space.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EA%B0%9C%EC%84%A4%EB%90%98%EB%8B%A4",
+          "ko": "개설되다",
+          "en": "to be newly established/opened",
+          "key": "v-6bb82f5d7cc0f5",
+          "src": "assets/vocabulary/5a/u3/v-6bb82f5d7cc0f5.jpg",
+          "alt": "Illustration of 개설되다 — to be newly established/opened.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EB%B2%84%EC%8A%A4%20%EC%A0%84%EC%9A%A9%20%EC%B0%A8%EB%A1%9C",
+          "ko": "버스 전용 차로",
+          "en": "bus-only lane",
+          "key": "v-623114e1d57da5",
+          "src": "assets/vocabulary/5a/u3/v-623114e1d57da5.jpg",
+          "alt": "Illustration of 버스 전용 차로 — bus-only lane.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u3-hard-%EC%A7%84%ED%86%B5%EC%A0%9C",
+          "ko": "진통제",
+          "en": "painkiller",
+          "key": "v-a027ab5415bf6b",
+          "src": "assets/vocabulary/5a/u3/v-a027ab5415bf6b.jpg",
+          "alt": "Illustration of 진통제 — painkiller.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
