@@ -531,6 +531,846 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 2,
+      "title": "날씨와 여행",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u2-standard-%EC%86%8C%EB%82%98%EA%B8%B0%EA%B0%80%20%EB%82%B4%EB%A6%AC%EB%8B%A4",
+          "ko": "소나기가 내리다",
+          "en": "sudden shower falls",
+          "key": "v-c0c7a7d165351e",
+          "src": "assets/vocabulary/3a/u2/v-c0c7a7d165351e.jpg",
+          "alt": "Illustration of 소나기가 내리다 — sudden shower falls.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%ED%83%9C%ED%92%8D%EC%9D%B4%20%EC%98%AC%EB%9D%BC%EC%98%A4%EB%8B%A4",
+          "ko": "태풍이 올라오다",
+          "en": "a typhoon approaches from the south",
+          "key": "v-f6a230d57bd05b",
+          "src": "assets/vocabulary/3a/u2/v-f6a230d57bd05b.jpg",
+          "alt": "Illustration of 태풍이 올라오다 — a typhoon approaches from the south.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%95%88%EA%B0%9C%EA%B0%80%20%EB%81%BC%EB%8B%A4",
+          "ko": "안개가 끼다",
+          "en": "to be foggy",
+          "key": "v-e80972346178d8",
+          "src": "assets/vocabulary/3a/u2/v-e80972346178d8.jpg",
+          "alt": "Illustration of 안개가 끼다 — to be foggy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%98%81%EC%83%81",
+          "ko": "영상",
+          "en": "above 0°C",
+          "key": "v-ef2cf7c2505e10",
+          "src": "assets/vocabulary/3a/u2/v-ef2cf7c2505e10.jpg",
+          "alt": "Illustration of 영상 — above 0°C.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%98%81%ED%95%98",
+          "ko": "영하",
+          "en": "below 0°C",
+          "key": "v-ed5c92319ad3c1",
+          "src": "assets/vocabulary/3a/u2/v-ed5c92319ad3c1.jpg",
+          "alt": "Illustration of 영하 — below 0°C.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-(%EC%B0%BD%EB%AC%B8%EC%9D%B4)%20%EB%B6%80%EC%84%9C%EC%A7%80%EB%8B%A4",
+          "ko": "(창문이) 부서지다",
+          "en": "(window) to shatter",
+          "key": "v-194e9a6552a1b9",
+          "src": "assets/vocabulary/3a/u2/v-194e9a6552a1b9.jpg",
+          "alt": "Illustration of (창문이) 부서지다 — (window) to shatter.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EB%88%88%EC%9D%B4%20%EA%B7%B8%EC%B9%98%EB%8B%A4",
+          "ko": "눈이 그치다",
+          "en": "snowing stops",
+          "key": "v-e8f798a692ef11",
+          "src": "assets/vocabulary/3a/u2/v-e8f798a692ef11.jpg",
+          "alt": "Illustration of 눈이 그치다 — snowing stops.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%B2%9C%EB%91%A5%EC%9D%B4%20%EC%B9%98%EB%8B%A4",
+          "ko": "천둥이 치다",
+          "en": "thunder roars",
+          "key": "v-292ddaece5d5a1",
+          "src": "assets/vocabulary/3a/u2/v-292ddaece5d5a1.jpg",
+          "alt": "Illustration of 천둥이 치다 — thunder roars.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%B5%9C%EA%B3%A0%20%EA%B8%B0%EC%98%A8",
+          "ko": "최고 기온",
+          "en": "highest temperature",
+          "key": "v-3173c42022252d",
+          "src": "assets/vocabulary/3a/u2/v-3173c42022252d.jpg",
+          "alt": "Illustration of 최고 기온 — highest temperature.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%B5%9C%EC%A0%80%20%EA%B8%B0%EC%98%A8",
+          "ko": "최저 기온",
+          "en": "lowest temperature",
+          "key": "v-ff96cf40c3266d",
+          "src": "assets/vocabulary/3a/u2/v-ff96cf40c3266d.jpg",
+          "alt": "Illustration of 최저 기온 — lowest temperature.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-(%EB%82%98%EB%AC%B4%EA%B0%80)%20%EC%93%B0%EB%9F%AC%EC%A7%80%EB%8B%A4",
+          "ko": "(나무가) 쓰러지다",
+          "en": "(tree) to fall down",
+          "key": "v-63b5656d6e8890",
+          "src": "assets/vocabulary/3a/u2/v-63b5656d6e8890.jpg",
+          "alt": "Illustration of (나무가) 쓰러지다 — (tree) to fall down.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-(%EA%B1%B4%EB%AC%BC%EC%9D%B4)%20%EB%AC%B4%EB%84%88%EC%A7%80%EB%8B%A4",
+          "ko": "(건물이) 무너지다",
+          "en": "(building) to collapse",
+          "key": "v-3db517cb45c498",
+          "src": "assets/vocabulary/3a/u2/v-3db517cb45c498.jpg",
+          "alt": "Illustration of (건물이) 무너지다 — (building) to collapse.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EB%82%A0%EC%94%A8%EA%B0%80%20%EA%B0%9C%EB%8B%A4",
+          "ko": "날씨가 개다",
+          "en": "weather clears up",
+          "key": "v-751d36be8ef235",
+          "src": "assets/vocabulary/3a/u2/v-751d36be8ef235.jpg",
+          "alt": "Illustration of 날씨가 개다 — weather clears up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EB%B2%88%EA%B0%9C%EA%B0%80%20%EC%B9%98%EB%8B%A4",
+          "ko": "번개가 치다",
+          "en": "lightning strikes",
+          "key": "v-f16eefa36408e5",
+          "src": "assets/vocabulary/3a/u2/v-f16eefa36408e5.jpg",
+          "alt": "Illustration of 번개가 치다 — lightning strikes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-(%EA%B0%84%ED%8C%90%EC%9D%B4)%20%EB%96%A8%EC%96%B4%EC%A7%80%EB%8B%A4",
+          "ko": "(간판이) 떨어지다",
+          "en": "(sign) to fall",
+          "key": "v-92cafc8caf2cc5",
+          "src": "assets/vocabulary/3a/u2/v-92cafc8caf2cc5.jpg",
+          "alt": "Illustration of (간판이) 떨어지다 — (sign) to fall.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%A7%A4%EC%A7%84",
+          "ko": "매진",
+          "en": "sold out",
+          "key": "v-32eb3b8e4cb191",
+          "src": "assets/vocabulary/3a/u2/v-32eb3b8e4cb191.jpg",
+          "alt": "Illustration of 매진 — sold out.",
+          "status": "ready",
+          "reuseFrom": "4a-u6-hard-%EB%A7%A4%EC%A7%84",
+          "sourceAsset": "assets/vocabulary/4a/u6/v-32eb3b8e4cb191.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%94%B8%EA%B8%B0%EB%A5%BC%20%EB%94%B0%EB%8B%A4",
+          "ko": "딸기를 따다",
+          "en": "to pick strawberries",
+          "key": "v-411dd4b87819a6",
+          "src": "assets/vocabulary/3a/u2/v-411dd4b87819a6.jpg",
+          "alt": "Illustration of 딸기를 따다 — to pick strawberries.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EA%B2%89%EC%98%B7",
+          "ko": "겉옷",
+          "en": "outerwear",
+          "key": "v-22d793ea04011f",
+          "src": "assets/vocabulary/3a/u2/v-22d793ea04011f.jpg",
+          "alt": "Illustration of 겉옷 — outerwear.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%88%88%EC%8D%B0%EB%A7%A4",
+          "ko": "눈썰매",
+          "en": "snow sled",
+          "key": "v-b80d379ef4e1be",
+          "src": "assets/vocabulary/3a/u2/v-b80d379ef4e1be.jpg",
+          "alt": "Illustration of 눈썰매 — snow sled.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%AC%BC%EC%9D%84%20%EB%BF%8C%EB%A6%AC%EB%8B%A4",
+          "ko": "물을 뿌리다",
+          "en": "to spray water",
+          "key": "v-5fe7052b01f2c8",
+          "src": "assets/vocabulary/3a/u2/v-5fe7052b01f2c8.jpg",
+          "alt": "Illustration of 물을 뿌리다 — to spray water.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%A6%90%EA%B8%B0%EB%8B%A4",
+          "ko": "즐기다",
+          "en": "to enjoy",
+          "key": "v-6c3cc816cd0473",
+          "src": "assets/vocabulary/3a/u2/v-6c3cc816cd0473.jpg",
+          "alt": "Illustration of 즐기다 — to enjoy.",
+          "status": "ready",
+          "reuseFrom": "4a-u3-standard-%EC%A6%90%EA%B8%B0%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u3/v-6c3cc816cd0473.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%AC%B4%EC%B2%99",
+          "ko": "무척",
+          "en": "extremely",
+          "key": "v-ed86c6e086c2d2",
+          "src": "assets/vocabulary/3a/u2/v-ed86c6e086c2d2.jpg",
+          "alt": "Illustration of 무척 — extremely.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%A0%84%EA%B5%AD%EC%A0%81",
+          "ko": "전국적",
+          "en": "national",
+          "key": "v-658ac994777820",
+          "src": "assets/vocabulary/3a/u2/v-658ac994777820.jpg",
+          "alt": "Illustration of 전국적 — national.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%98%81%ED%96%A5",
+          "ko": "영향",
+          "en": "influence",
+          "key": "v-b3ee2d667466d3",
+          "src": "assets/vocabulary/3a/u2/v-b3ee2d667466d3.jpg",
+          "alt": "Illustration of 영향 — influence.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "심하다",
+          "en": "to be severe",
+          "key": "v-358cde16bee5b3",
+          "src": "assets/vocabulary/3a/u2/v-358cde16bee5b3.jpg",
+          "alt": "Illustration of 심하다 — to be severe.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%94%BC%ED%95%98%EB%8B%A4",
+          "ko": "피하다",
+          "en": "to avoid",
+          "key": "v-f0b38409d372ce",
+          "src": "assets/vocabulary/3a/u2/v-f0b38409d372ce.jpg",
+          "alt": "Illustration of 피하다 — to avoid.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EA%B0%80%EB%8A%A5%ED%95%98%EB%8B%A4",
+          "ko": "가능하다",
+          "en": "to be possible",
+          "key": "v-59fd9a80718131",
+          "src": "assets/vocabulary/3a/u2/v-59fd9a80718131.jpg",
+          "alt": "Illustration of 가능하다 — to be possible.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%8B%A4%EB%82%B4",
+          "ko": "실내",
+          "en": "indoors",
+          "key": "v-2169f6126a3f83",
+          "src": "assets/vocabulary/3a/u2/v-2169f6126a3f83.jpg",
+          "alt": "Illustration of 실내 — indoors.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%8F%99%EC%B0%BD",
+          "ko": "동창",
+          "en": "alumnus/alumna(alum)",
+          "key": "v-4a7aaa085402cc",
+          "src": "assets/vocabulary/3a/u2/v-4a7aaa085402cc.jpg",
+          "alt": "Illustration of 동창 — alumnus/alumna(alum).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%B0%9C%EB%A6%AC",
+          "ko": "발리",
+          "en": "Bali",
+          "key": "v-d358aed75f9b64",
+          "src": "assets/vocabulary/3a/u2/v-d358aed75f9b64.jpg",
+          "alt": "Illustration of 발리 — Bali.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%99%9C%EC%A7%9D",
+          "ko": "활짝",
+          "en": "fully",
+          "key": "v-b70ecd491c8819",
+          "src": "assets/vocabulary/3a/u2/v-b70ecd491c8819.jpg",
+          "alt": "Illustration of 활짝 — fully.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%92%8D%EA%B2%BD",
+          "ko": "풍경",
+          "en": "scenery",
+          "key": "v-cf65c05f2fbe5a",
+          "src": "assets/vocabulary/3a/u2/v-cf65c05f2fbe5a.jpg",
+          "alt": "Illustration of 풍경 — scenery.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EA%B5%AD%EB%82%B4%20%EC%97%AC%ED%96%89",
+          "ko": "국내 여행",
+          "en": "domestic travel",
+          "key": "v-6e736166854599",
+          "src": "assets/vocabulary/3a/u2/v-6e736166854599.jpg",
+          "alt": "Illustration of 국내 여행 — domestic travel.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%84%B1%EC%88%98%EA%B8%B0",
+          "ko": "성수기",
+          "en": "peak season",
+          "key": "v-4bc41d177ecfd1",
+          "src": "assets/vocabulary/3a/u2/v-4bc41d177ecfd1.jpg",
+          "alt": "Illustration of 성수기 — peak season.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%8E%9C%EC%85%98",
+          "ko": "펜션",
+          "en": "vacation rental",
+          "key": "v-df2c3f16209e63",
+          "src": "assets/vocabulary/3a/u2/v-df2c3f16209e63.jpg",
+          "alt": "Illustration of 펜션 — vacation rental.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EA%B2%B0%ED%95%AD%ED%95%98%EB%8B%A4",
+          "ko": "결항하다",
+          "en": "to be canceled",
+          "key": "v-d0ba278aa71fc8",
+          "src": "assets/vocabulary/3a/u2/v-d0ba278aa71fc8.jpg",
+          "alt": "Illustration of 결항하다 — to be canceled.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EA%B3%A0%EA%B8%B0%EA%B5%AD%EC%88%98",
+          "ko": "고기국수",
+          "en": "pork noodle soup",
+          "key": "v-0a2828d2a239ff",
+          "src": "assets/vocabulary/3a/u2/v-0a2828d2a239ff.jpg",
+          "alt": "Illustration of 고기국수 — pork noodle soup.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%9A%B0%EB%8F%84",
+          "ko": "우도",
+          "en": "Udo Island",
+          "key": "v-1b4be348eb442c",
+          "src": "assets/vocabulary/3a/u2/v-1b4be348eb442c.jpg",
+          "alt": "Illustration of 우도 — Udo Island.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%97%AC%ED%96%89%EC%A7%80",
+          "ko": "여행지",
+          "en": "travel destination",
+          "key": "v-8ec20dc7740bd5",
+          "src": "assets/vocabulary/3a/u2/v-8ec20dc7740bd5.jpg",
+          "alt": "Illustration of 여행지 — travel destination.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%ED%9C%B4%EA%B0%80%EB%A5%BC%20%EB%96%A0%EB%82%98%EB%8B%A4",
+          "ko": "휴가를 떠나다",
+          "en": "to go on a vacation",
+          "key": "v-21e352c42dce30",
+          "src": "assets/vocabulary/3a/u2/v-21e352c42dce30.jpg",
+          "alt": "Illustration of 휴가를 떠나다 — to go on a vacation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EA%B3%84%ED%9A%8D%EC%9D%84%20%EB%B3%80%EA%B2%BD%ED%95%98%EB%8B%A4",
+          "ko": "계획을 변경하다",
+          "en": "to change plans",
+          "key": "v-e453772592a93a",
+          "src": "assets/vocabulary/3a/u2/v-e453772592a93a.jpg",
+          "alt": "Illustration of 계획을 변경하다 — to change plans.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%9C%A0%EB%9E%8C%EC%84%A0%EC%9D%84%20%ED%83%80%EB%8B%A4",
+          "ko": "유람선을 타다",
+          "en": "to go on a cruise",
+          "key": "v-f5767971dc671d",
+          "src": "assets/vocabulary/3a/u2/v-f5767971dc671d.jpg",
+          "alt": "Illustration of 유람선을 타다 — to go on a cruise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EA%B7%B8%EB%A6%BC%EC%9D%84%20%EA%B0%90%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "그림을 감상하다",
+          "en": "to admire a painting",
+          "key": "v-6c50472a5ab19b",
+          "src": "assets/vocabulary/3a/u2/v-6c50472a5ab19b.jpg",
+          "alt": "Illustration of 그림을 감상하다 — to admire a painting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EA%B5%AD%EB%82%B4%20%EC%97%AC%ED%96%89",
+          "ko": "국내 여행",
+          "en": "domestic travel",
+          "key": "v-6e736166854599",
+          "src": "assets/vocabulary/3a/u2/v-6e736166854599.jpg",
+          "alt": "Illustration of 국내 여행 — domestic travel.",
+          "status": "ready",
+          "reuseFrom": "3a-u2-hard-%EA%B5%AD%EB%82%B4%20%EC%97%AC%ED%96%89",
+          "sourceAsset": "assets/vocabulary/3a/u2/v-6e736166854599.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%AC%ED%96%89",
+          "ko": "패키지여행",
+          "en": "package tour",
+          "key": "v-1132418a19273d",
+          "src": "assets/vocabulary/3a/u2/v-1132418a19273d.jpg",
+          "alt": "Illustration of 패키지여행 — package tour.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EB%AC%B8%ED%99%94%EB%A5%BC%20%EC%B2%B4%ED%97%98%ED%95%98%EB%8B%A4",
+          "ko": "문화를 체험하다",
+          "en": "to experience the culture",
+          "key": "v-cfff1219171eba",
+          "src": "assets/vocabulary/3a/u2/v-cfff1219171eba.jpg",
+          "alt": "Illustration of 문화를 체험하다 — to experience the culture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%ED%95%B4%EC%99%B8%EC%97%AC%ED%96%89",
+          "ko": "해외여행",
+          "en": "international travel",
+          "key": "v-a642bc8c156b08",
+          "src": "assets/vocabulary/3a/u2/v-a642bc8c156b08.jpg",
+          "alt": "Illustration of 해외여행 — international travel.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%9E%90%EC%9C%A0%20%EC%97%AC%ED%96%89",
+          "ko": "자유 여행",
+          "en": "independent travel",
+          "key": "v-00c46997c8a3b9",
+          "src": "assets/vocabulary/3a/u2/v-00c46997c8a3b9.jpg",
+          "alt": "Illustration of 자유 여행 — independent travel.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-standard-%EC%A0%84%EC%8B%9C%EB%A5%BC%20%EA%B4%80%EB%9E%8C%ED%95%98%EB%8B%A4",
+          "ko": "전시를 관람하다",
+          "en": "to see an exhibition",
+          "key": "v-d44619ed08da47",
+          "src": "assets/vocabulary/3a/u2/v-d44619ed08da47.jpg",
+          "alt": "Illustration of 전시를 관람하다 — to see an exhibition.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%9C%A0%EC%A0%81%EC%A7%80",
+          "ko": "유적지",
+          "en": "historic site",
+          "key": "v-7cc569c6ed8db3",
+          "src": "assets/vocabulary/3a/u2/v-7cc569c6ed8db3.jpg",
+          "alt": "Illustration of 유적지 — historic site.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%B6%94%EC%B2%9C%ED%95%98%EB%8B%A4",
+          "ko": "추천하다",
+          "en": "to recommend",
+          "key": "v-11e5d5e38e75e3",
+          "src": "assets/vocabulary/3a/u2/v-11e5d5e38e75e3.jpg",
+          "alt": "Illustration of 추천하다 — to recommend.",
+          "status": "ready",
+          "reuseFrom": "3a-u1-hard-%EC%B6%94%EC%B2%9C%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/3a/u1/v-11e5d5e38e75e3.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%94%B1%20%EB%A7%9E%EB%8B%A4",
+          "ko": "딱 맞다",
+          "en": "to fit perfectly",
+          "key": "v-c1b3ee588d8e55",
+          "src": "assets/vocabulary/3a/u2/v-c1b3ee588d8e55.jpg",
+          "alt": "Illustration of 딱 맞다 — to fit perfectly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%9E%90%EC%97%B0",
+          "ko": "자연",
+          "en": "nature",
+          "key": "v-81a073a6fc39bc",
+          "src": "assets/vocabulary/3a/u2/v-81a073a6fc39bc.jpg",
+          "alt": "Illustration of 자연 — nature.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%98%A4%EB%A1%9C%EB%9D%BC",
+          "ko": "오로라",
+          "en": "aurora",
+          "key": "v-eda733d91bbb3d",
+          "src": "assets/vocabulary/3a/u2/v-eda733d91bbb3d.jpg",
+          "alt": "Illustration of 오로라 — aurora.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%B9%B4%ED%8E%AB",
+          "ko": "카펫",
+          "en": "carpet",
+          "key": "v-361ac18342408e",
+          "src": "assets/vocabulary/3a/u2/v-361ac18342408e.jpg",
+          "alt": "Illustration of 카펫 — carpet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%8E%BC%EC%B3%90%EC%A7%80%EB%8B%A4",
+          "ko": "펼쳐지다",
+          "en": "to spread out",
+          "key": "v-e3e46c93d977cb",
+          "src": "assets/vocabulary/3a/u2/v-e3e46c93d977cb.jpg",
+          "alt": "Illustration of 펼쳐지다 — to spread out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%98%90%EB%A1%9C%EB%82%98%EC%9D%B4%ED%94%84",
+          "ko": "옐로나이프",
+          "en": "Yellowknife",
+          "key": "v-b525adca3335e7",
+          "src": "assets/vocabulary/3a/u2/v-b525adca3335e7.jpg",
+          "alt": "Illustration of 옐로나이프 — Yellowknife.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%B9%84%EC%83%81%EC%95%BD",
+          "ko": "비상약",
+          "en": "first-aid medicine",
+          "key": "v-cf0eb16e172d27",
+          "src": "assets/vocabulary/3a/u2/v-cf0eb16e172d27.jpg",
+          "alt": "Illustration of 비상약 — first-aid medicine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%83%91%EC%8A%B9",
+          "ko": "탑승",
+          "en": "boarding",
+          "key": "v-557df1269bfc20",
+          "src": "assets/vocabulary/3a/u2/v-557df1269bfc20.jpg",
+          "alt": "Illustration of 탑승 — boarding.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%9D%BC%EC%A0%95",
+          "ko": "일정",
+          "en": "itinerary",
+          "key": "v-07061679e22581",
+          "src": "assets/vocabulary/3a/u2/v-07061679e22581.jpg",
+          "alt": "Illustration of 일정 — itinerary.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%84%B8%EA%B3%84%EB%AC%B8%ED%99%94%EC%9C%A0%EC%82%B0",
+          "ko": "세계문화유산",
+          "en": "World Heritage",
+          "key": "v-152ee6a142c211",
+          "src": "assets/vocabulary/3a/u2/v-152ee6a142c211.jpg",
+          "alt": "Illustration of 세계문화유산 — World Heritage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%99%94%EC%84%B1",
+          "ko": "화성",
+          "en": "Hwaseong Fortress",
+          "key": "v-fae5dc90b14782",
+          "src": "assets/vocabulary/3a/u2/v-fae5dc90b14782.jpg",
+          "alt": "Illustration of 화성 — Hwaseong Fortress.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%99%9C%EC%8F%98%EA%B8%B0",
+          "ko": "활쏘기",
+          "en": "archery",
+          "key": "v-d4898e64095e05",
+          "src": "assets/vocabulary/3a/u2/v-d4898e64095e05.jpg",
+          "alt": "Illustration of 활쏘기 — archery.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%A0%84%ED%86%B5%20%EA%B3%B5%EC%98%88%ED%92%88",
+          "ko": "전통 공예품",
+          "en": "traditional craft",
+          "key": "v-309629ff6e73f1",
+          "src": "assets/vocabulary/3a/u2/v-309629ff6e73f1.jpg",
+          "alt": "Illustration of 전통 공예품 — traditional craft.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%97%AC%EC%9C%A0%EB%A1%AD%EB%8B%A4",
+          "ko": "여유롭다",
+          "en": "to be easygoing",
+          "key": "v-e68f6d8c279a34",
+          "src": "assets/vocabulary/3a/u2/v-e68f6d8c279a34.jpg",
+          "alt": "Illustration of 여유롭다 — to be easygoing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%91%98%EB%9F%AC%EB%B3%B4%EB%8B%A4",
+          "ko": "둘러보다",
+          "en": "to look around",
+          "key": "v-8df8e0b2d53b65",
+          "src": "assets/vocabulary/3a/u2/v-8df8e0b2d53b65.jpg",
+          "alt": "Illustration of 둘러보다 — to look around.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%8B%9C%ED%8B%B0%20%ED%88%AC%EC%96%B4",
+          "ko": "시티 투어",
+          "en": "city tour",
+          "key": "v-8b1b4f426406ab",
+          "src": "assets/vocabulary/3a/u2/v-8b1b4f426406ab-v2.jpg",
+          "alt": "Illustration of 시티 투어 — city tour.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%8B%B9%EC%9D%BC%20(%EC%97%AC%ED%96%89)",
+          "ko": "당일 (여행)",
+          "en": "same-day (travel)",
+          "key": "v-4899214cd45595",
+          "src": "assets/vocabulary/3a/u2/v-4899214cd45595.jpg",
+          "alt": "Illustration of 당일 (여행) — same-day (travel).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%8B%B9%EC%9E%A5",
+          "ko": "당장",
+          "en": "immediately",
+          "key": "v-16244d49360617",
+          "src": "assets/vocabulary/3a/u2/v-16244d49360617.jpg",
+          "alt": "Illustration of 당장 — immediately.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%B9%84%EC%9A%A9",
+          "ko": "비용",
+          "en": "cost",
+          "key": "v-72e4259bf377b2",
+          "src": "assets/vocabulary/3a/u2/v-72e4259bf377b2.jpg",
+          "alt": "Illustration of 비용 — cost.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%B3%BC%EA%B1%B0%EB%A6%AC",
+          "ko": "볼거리",
+          "en": "things to see",
+          "key": "v-80010f264bfda3",
+          "src": "assets/vocabulary/3a/u2/v-80010f264bfda3-v2.jpg",
+          "alt": "Illustration of 볼거리 — things to see.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%98%A4%EB%A6%AC",
+          "ko": "오리",
+          "en": "duck",
+          "key": "v-6baca01c665887",
+          "src": "assets/vocabulary/3a/u2/v-6baca01c665887.jpg",
+          "alt": "Illustration of 오리 — duck.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%8C%80%EC%8C%80%ED%95%98%EB%8B%A4",
+          "ko": "쌀쌀하다",
+          "en": "to be chilly",
+          "key": "v-9c55a08e3d5321",
+          "src": "assets/vocabulary/3a/u2/v-9c55a08e3d5321.jpg",
+          "alt": "Illustration of 쌀쌀하다 — to be chilly.",
+          "status": "ready",
+          "reuseFrom": "4a-u4-standard-%EC%8C%80%EC%8C%80%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u4/v-9c55a08e3d5321.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%83%98%EB%82%B4%EB%8B%A4",
+          "ko": "샘내다",
+          "en": "to be jealous",
+          "key": "v-2cbf2ea3f8a108",
+          "src": "assets/vocabulary/3a/u2/v-2cbf2ea3f8a108.jpg",
+          "alt": "Illustration of 샘내다 — to be jealous.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%9D%BC%EA%B5%90%EC%B0%A8",
+          "ko": "일교차",
+          "en": "daily temperature difference",
+          "key": "v-b190d69e790f68",
+          "src": "assets/vocabulary/3a/u2/v-b190d69e790f68.jpg",
+          "alt": "Illustration of 일교차 — daily temperature difference.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%88%98%EB%8F%84%EA%B6%8C",
+          "ko": "수도권",
+          "en": "metropolitan area",
+          "key": "v-5885d72be9ba02",
+          "src": "assets/vocabulary/3a/u2/v-5885d72be9ba02.jpg",
+          "alt": "Illustration of 수도권 — metropolitan area.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%98%81%ED%96%A5%EC%9D%84%20%EB%B0%9B%EB%8B%A4",
+          "ko": "영향을 받다",
+          "en": "to be affected by",
+          "key": "v-be1f0f561e48d5",
+          "src": "assets/vocabulary/3a/u2/v-be1f0f561e48d5.jpg",
+          "alt": "Illustration of 영향을 받다 — to be affected by.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EA%B0%9C%EB%B0%9C%EB%90%98%EB%8B%A4",
+          "ko": "개발되다",
+          "en": "to be developed",
+          "key": "v-a5dd28f0177426",
+          "src": "assets/vocabulary/3a/u2/v-a5dd28f0177426.jpg",
+          "alt": "Illustration of 개발되다 — to be developed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EB%AF%B8%EB%81%84%EB%9F%BD%EB%8B%A4",
+          "ko": "미끄럽다",
+          "en": "to be slippery",
+          "key": "v-aa20eacc583947",
+          "src": "assets/vocabulary/3a/u2/v-aa20eacc583947.jpg",
+          "alt": "Illustration of 미끄럽다 — to be slippery.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%ED%9A%8C%EC%8B%9D",
+          "ko": "회식",
+          "en": "company meal",
+          "key": "v-600706213f20f4",
+          "src": "assets/vocabulary/3a/u2/v-600706213f20f4.jpg",
+          "alt": "Illustration of 회식 — company meal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EA%B0%80%EC%9D%B4%EB%93%9C",
+          "ko": "가이드",
+          "en": "guide",
+          "key": "v-de9c0862ebf78a",
+          "src": "assets/vocabulary/3a/u2/v-de9c0862ebf78a.jpg",
+          "alt": "Illustration of 가이드 — guide.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u2-hard-%EC%9B%90%EB%9E%98",
+          "ko": "원래",
+          "en": "originally",
+          "key": "v-c776d39a63128a",
+          "src": "assets/vocabulary/3a/u2/v-c776d39a63128a.jpg",
+          "alt": "Illustration of 원래 — originally.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
