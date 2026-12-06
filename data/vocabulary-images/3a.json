@@ -3857,6 +3857,1110 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 6,
+      "title": "여가 생활",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u6-standard-%EA%B0%80%EC%8A%B4%EC%9D%84%20%ED%8E%B4%EB%8B%A4",
+          "ko": "가슴을 펴다",
+          "en": "to straighten one's chest",
+          "key": "v-906670c2d7ddad",
+          "src": "assets/vocabulary/3a/u6/v-906670c2d7ddad.jpg",
+          "alt": "Illustration of 가슴을 펴다 — to straighten one's chest.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EB%AA%B8%EC%9D%84%20%EC%A0%96%ED%9E%88%EB%8B%A4",
+          "ko": "몸을 젖히다",
+          "en": "to lean back",
+          "key": "v-2585417b760e73",
+          "src": "assets/vocabulary/3a/u6/v-2585417b760e73.jpg",
+          "alt": "Illustration of 몸을 젖히다 — to lean back.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%86%90%EC%9D%84%20%ED%97%88%EB%A6%AC%EC%97%90%20%EB%8C%80%EB%8B%A4",
+          "ko": "손을 허리에 대다",
+          "en": "to stand arms akimbo",
+          "key": "v-be3c5c463cf903",
+          "src": "assets/vocabulary/3a/u6/v-be3c5c463cf903.jpg",
+          "alt": "Illustration of 손을 허리에 대다 — to stand arms akimbo.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EB%8B%A4%EB%A6%AC%EB%A5%BC%20%EB%B2%8C%EB%A6%AC%EB%8B%A4",
+          "ko": "다리를 벌리다",
+          "en": "to spread one's legs",
+          "key": "v-e87677fd0fc108",
+          "src": "assets/vocabulary/3a/u6/v-e87677fd0fc108.jpg",
+          "alt": "Illustration of 다리를 벌리다 — to spread one's legs.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%98%86%EA%B5%AC%EB%A6%AC%EB%A5%BC%20%EA%B5%BD%ED%9E%88%EB%8B%A4",
+          "ko": "옆구리를 굽히다",
+          "en": "to bend sideways",
+          "key": "v-dc7c50e72a0efc",
+          "src": "assets/vocabulary/3a/u6/v-dc7c50e72a0efc.jpg",
+          "alt": "Illustration of 옆구리를 굽히다 — to bend sideways.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EB%B0%9C%EB%92%A4%EA%BF%88%EC%B9%98%EB%A5%BC%20%EB%93%A4%EB%8B%A4",
+          "ko": "발뒤꿈치를 들다",
+          "en": "to lift one's heels",
+          "key": "v-7cf24f09c100e0",
+          "src": "assets/vocabulary/3a/u6/v-7cf24f09c100e0.jpg",
+          "alt": "Illustration of 발뒤꿈치를 들다 — to lift one's heels.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EB%AA%A9%EC%9D%84%20%EB%8F%8C%EB%A6%AC%EB%8B%A4",
+          "ko": "목을 돌리다",
+          "en": "to rotate one's neck",
+          "key": "v-17adeafb4a3589",
+          "src": "assets/vocabulary/3a/u6/v-17adeafb4a3589.jpg",
+          "alt": "Illustration of 목을 돌리다 — to rotate one's neck.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%86%90%EC%9D%84%20%EB%AA%A8%EC%9C%BC%EB%8B%A4",
+          "ko": "손을 모으다",
+          "en": "to gather one's hands",
+          "key": "v-b6a98ee39d3b44",
+          "src": "assets/vocabulary/3a/u6/v-b6a98ee39d3b44.jpg",
+          "alt": "Illustration of 손을 모으다 — to gather one's hands.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%ED%8C%94%EC%9D%84%20%EB%BB%97%EB%8B%A4",
+          "ko": "팔을 뻗다",
+          "en": "to stretch one's arms out",
+          "key": "v-05ca59004725e2",
+          "src": "assets/vocabulary/3a/u6/v-05ca59004725e2.jpg",
+          "alt": "Illustration of 팔을 뻗다 — to stretch one's arms out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%82%90%EB%8B%A4",
+          "ko": "삐다",
+          "en": "to sprain",
+          "key": "v-3e31a9dcc37553",
+          "src": "assets/vocabulary/3a/u6/v-3e31a9dcc37553.jpg",
+          "alt": "Illustration of 삐다 — to sprain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%8F%99%EC%9E%91",
+          "ko": "동작",
+          "en": "motion",
+          "key": "v-9016d10d08f0af",
+          "src": "assets/vocabulary/3a/u6/v-9016d10d08f0af.jpg",
+          "alt": "Illustration of 동작 — motion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%AD%89%EC%B9%98%EB%8B%A4",
+          "ko": "뭉치다",
+          "en": "to have a knot",
+          "key": "v-e596fd279e225d",
+          "src": "assets/vocabulary/3a/u6/v-e596fd279e225d.jpg",
+          "alt": "Illustration of 뭉치다 — to have a knot.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B7%BC%EC%9C%A1%EC%9D%84%20%ED%92%80%EB%8B%A4",
+          "ko": "근육을 풀다",
+          "en": "to relieve muscle tension",
+          "key": "v-573c33b1379a0b",
+          "src": "assets/vocabulary/3a/u6/v-573c33b1379a0b.jpg",
+          "alt": "Illustration of 근육을 풀다 — to relieve muscle tension.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%B6%A9%EB%B6%84%ED%9E%88",
+          "ko": "충분히",
+          "en": "sufficiently",
+          "key": "v-bd4e0ecd85b4df",
+          "src": "assets/vocabulary/3a/u6/v-bd4e0ecd85b4df.jpg",
+          "alt": "Illustration of 충분히 — sufficiently.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%9A%A8%EA%B3%BC%EA%B0%80%20%EC%9E%88%EB%8B%A4",
+          "ko": "효과가 있다",
+          "en": "to be effective",
+          "key": "v-c1191d57b014fa",
+          "src": "assets/vocabulary/3a/u6/v-c1191d57b014fa.jpg",
+          "alt": "Illustration of 효과가 있다 — to be effective.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%96%91%EC%86%90",
+          "ko": "양손",
+          "en": "both hands",
+          "key": "v-3ce59ec8055792",
+          "src": "assets/vocabulary/3a/u6/v-3ce59ec8055792.jpg",
+          "alt": "Illustration of 양손 — both hands.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%95%9C%20%EB%B0%94%ED%80%B4",
+          "ko": "한 바퀴",
+          "en": "one rotation",
+          "key": "v-eca089673c97b0",
+          "src": "assets/vocabulary/3a/u6/v-eca089673c97b0.jpg",
+          "alt": "Illustration of 한 바퀴 — one rotation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B0%98%EB%B3%B5%ED%95%98%EB%8B%A4",
+          "ko": "반복하다",
+          "en": "to repeat",
+          "key": "v-62112b3cbcce1e",
+          "src": "assets/vocabulary/3a/u6/v-62112b3cbcce1e.jpg",
+          "alt": "Illustration of 반복하다 — to repeat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%88%99%EC%9D%B4%EB%8B%A4",
+          "ko": "숙이다",
+          "en": "to lower/bow/bend",
+          "key": "v-1ffbbe91073db6",
+          "src": "assets/vocabulary/3a/u6/v-1ffbbe91073db6.jpg",
+          "alt": "Illustration of 숙이다 — to lower/bow/bend.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%AA%B8%EC%9D%B4%20%EA%B0%80%EB%B3%8D%EB%8B%A4",
+          "ko": "몸이 가볍다",
+          "en": "body feels light",
+          "key": "v-52305b77861306",
+          "src": "assets/vocabulary/3a/u6/v-52305b77861306.jpg",
+          "alt": "Illustration of 몸이 가볍다 — body feels light.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%A9%88%EC%B6%94%EB%8B%A4",
+          "ko": "멈추다",
+          "en": "to stop",
+          "key": "v-004c58b4234cf3",
+          "src": "assets/vocabulary/3a/u6/v-004c58b4234cf3.jpg",
+          "alt": "Illustration of 멈추다 — to stop.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B0%9C%EB%B0%94%EB%8B%A5",
+          "ko": "발바닥",
+          "en": "sole",
+          "key": "v-0049f45883b314",
+          "src": "assets/vocabulary/3a/u6/v-0049f45883b314.jpg",
+          "alt": "Illustration of 발바닥 — sole.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%88%88%EC%9D%84%20%EA%B0%90%EB%8B%A4",
+          "ko": "눈을 감다",
+          "en": "to close one's eyes",
+          "key": "v-fd2d336e772f86",
+          "src": "assets/vocabulary/3a/u6/v-fd2d336e772f86.jpg",
+          "alt": "Illustration of 눈을 감다 — to close one's eyes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%88%A8",
+          "ko": "숨",
+          "en": "breath",
+          "key": "v-61c0c147cc2d00",
+          "src": "assets/vocabulary/3a/u6/v-61c0c147cc2d00.jpg",
+          "alt": "Illustration of 숨 — breath.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B9%8A%EB%8B%A4",
+          "ko": "깊다",
+          "en": "to be deep",
+          "key": "v-03ad056fcb4e52",
+          "src": "assets/vocabulary/3a/u6/v-03ad056fcb4e52.jpg",
+          "alt": "Illustration of 깊다 — to be deep.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B1%89%EB%8B%A4",
+          "ko": "뱉다",
+          "en": "to exhale",
+          "key": "v-d710a531de746a",
+          "src": "assets/vocabulary/3a/u6/v-d710a531de746a.jpg",
+          "alt": "Illustration of 뱉다 — to exhale.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B0%94%EB%A5%B8%20%EC%9E%90%EC%84%B8",
+          "ko": "바른 자세",
+          "en": "correct posture",
+          "key": "v-f8fb77d5b0f829",
+          "src": "assets/vocabulary/3a/u6/v-f8fb77d5b0f829.jpg",
+          "alt": "Illustration of 바른 자세 — correct posture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B8%B4%EC%9E%A5%EC%9D%B4%20%ED%92%80%EB%A6%AC%EB%8B%A4",
+          "ko": "긴장이 풀리다",
+          "en": "tension eases",
+          "key": "v-d4fe9e296477c5",
+          "src": "assets/vocabulary/3a/u6/v-d4fe9e296477c5.jpg",
+          "alt": "Illustration of 긴장이 풀리다 — tension eases.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%AA%B8%EC%B9%98",
+          "ko": "몸치",
+          "en": "bad dancer",
+          "key": "v-cf11cfd6d4eee0",
+          "src": "assets/vocabulary/3a/u6/v-cf11cfd6d4eee0.jpg",
+          "alt": "Illustration of 몸치 — bad dancer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B0%98%EB%8C%80%EC%AA%BD",
+          "ko": "반대쪽",
+          "en": "opposite side",
+          "key": "v-4bcc5d789add8b",
+          "src": "assets/vocabulary/3a/u6/v-4bcc5d789add8b.jpg",
+          "alt": "Illustration of 반대쪽 — opposite side.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%9D%8C%EC%95%85%EC%97%90%20%EB%A7%9E%EC%B6%94%EB%8B%A4",
+          "ko": "음악에 맞추다",
+          "en": "to follow the music",
+          "key": "v-ddc9d5df343e85",
+          "src": "assets/vocabulary/3a/u6/v-ddc9d5df343e85.jpg",
+          "alt": "Illustration of 음악에 맞추다 — to follow the music.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%9D%91%EC%9B%90%20%EB%8F%99%EC%9E%91",
+          "ko": "응원 동작",
+          "en": "cheerleading motion",
+          "key": "v-8b988c77013d78",
+          "src": "assets/vocabulary/3a/u6/v-8b988c77013d78.jpg",
+          "alt": "Illustration of 응원 동작 — cheerleading motion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%83%81%ED%83%9C",
+          "ko": "상태",
+          "en": "condition",
+          "key": "v-cff59b2a352fb4",
+          "src": "assets/vocabulary/3a/u6/v-cff59b2a352fb4.jpg",
+          "alt": "Illustration of 상태 — condition.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B0%9C%EC%B0%A8%EA%B8%B0",
+          "ko": "발차기",
+          "en": "kick",
+          "key": "v-e307a721ecec3f",
+          "src": "assets/vocabulary/3a/u6/v-e307a721ecec3f.jpg",
+          "alt": "Illustration of 발차기 — kick.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%9E%AC%EB%8A%A5%EC%9D%B4%20%EC%9E%88%EB%8B%A4",
+          "ko": "재능이 있다",
+          "en": "to have talent",
+          "key": "v-43290ce1759081",
+          "src": "assets/vocabulary/3a/u6/v-43290ce1759081.jpg",
+          "alt": "Illustration of 재능이 있다 — to have talent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%9E%AC%EB%8A%A5%EC%9D%B4%20%EC%9E%88%EB%8B%A4",
+          "ko": "재능이 있다",
+          "en": "to have talent",
+          "key": "v-43290ce1759081",
+          "src": "assets/vocabulary/3a/u6/v-43290ce1759081.jpg",
+          "alt": "Illustration of 재능이 있다 — to have talent.",
+          "status": "ready",
+          "reuseFrom": "3a-u6-hard-%EC%9E%AC%EB%8A%A5%EC%9D%B4%20%EC%9E%88%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/3a/u6/v-43290ce1759081.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%9E%AC%EB%8A%A5%EC%9D%B4%20%EC%97%86%EB%8B%A4",
+          "ko": "재능이 없다",
+          "en": "to have no talent",
+          "key": "v-cf5eef3fd71ca7",
+          "src": "assets/vocabulary/3a/u6/v-cf5eef3fd71ca7.jpg",
+          "alt": "Illustration of 재능이 없다 — to have no talent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%86%90%EC%9E%AC%EC%A3%BC%EA%B0%80%20%EC%9E%88%EB%8B%A4",
+          "ko": "손재주가 있다",
+          "en": "to be dexterous",
+          "key": "v-4e4ad4b912c189",
+          "src": "assets/vocabulary/3a/u6/v-4e4ad4b912c189.jpg",
+          "alt": "Illustration of 손재주가 있다 — to be dexterous.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%86%90%EC%9E%AC%EC%A3%BC%EA%B0%80%20%EC%97%86%EB%8B%A4",
+          "ko": "손재주가 없다",
+          "en": "to not be dexterous",
+          "key": "v-097d66c74f63b6",
+          "src": "assets/vocabulary/3a/u6/v-097d66c74f63b6.jpg",
+          "alt": "Illustration of 손재주가 없다 — to not be dexterous.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EA%B3%B5%EC%98%88%EB%A5%BC%20%EB%B0%B0%EC%9A%B0%EB%8B%A4",
+          "ko": "공예를 배우다",
+          "en": "to learn crafts",
+          "key": "v-888b14d8fc5938",
+          "src": "assets/vocabulary/3a/u6/v-888b14d8fc5938.jpg",
+          "alt": "Illustration of 공예를 배우다 — to learn crafts.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%9E%85%EC%9C%BC%EB%A1%9C%20%EB%B6%88%EB%8B%A4",
+          "ko": "입으로 불다",
+          "en": "to blow with one's mouth",
+          "key": "v-b9c379e081e6ab",
+          "src": "assets/vocabulary/3a/u6/v-b9c379e081e6ab.jpg",
+          "alt": "Illustration of 입으로 불다 — to blow with one's mouth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%86%9C%EC%94%A8%EA%B0%80%20%EB%9B%B0%EC%96%B4%EB%82%98%EB%8B%A4",
+          "ko": "솜씨가 뛰어나다",
+          "en": "skills are extraordinary",
+          "key": "v-d9a7343086c2ce",
+          "src": "assets/vocabulary/3a/u6/v-d9a7343086c2ce.jpg",
+          "alt": "Illustration of 솜씨가 뛰어나다 — skills are extraordinary.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%83%89%EC%B9%A0%ED%95%98%EB%8B%A4",
+          "ko": "색칠하다",
+          "en": "to color",
+          "key": "v-505f83ced80ada",
+          "src": "assets/vocabulary/3a/u6/v-505f83ced80ada.jpg",
+          "alt": "Illustration of 색칠하다 — to color.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%95%85%EA%B8%B0%EB%A5%BC%20%EC%97%B0%EC%A3%BC%ED%95%98%EB%8B%A4",
+          "ko": "악기를 연주하다",
+          "en": "to play an instrument",
+          "key": "v-a96e957a885f4b",
+          "src": "assets/vocabulary/3a/u6/v-a96e957a885f4b.jpg",
+          "alt": "Illustration of 악기를 연주하다 — to play an instrument.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EC%A4%84%EC%9D%84%20%ED%8A%95%EA%B8%B0%EB%8B%A4",
+          "ko": "줄을 튕기다",
+          "en": "to pluck strings",
+          "key": "v-dd8227fa6e3640",
+          "src": "assets/vocabulary/3a/u6/v-dd8227fa6e3640.jpg",
+          "alt": "Illustration of 줄을 튕기다 — to pluck strings.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EB%82%98%EB%AC%B4%EB%A5%BC%20%EA%B9%8E%EB%8B%A4",
+          "ko": "나무를 깎다",
+          "en": "to carve wood",
+          "key": "v-2c7a41dfe6c62a",
+          "src": "assets/vocabulary/3a/u6/v-2c7a41dfe6c62a.jpg",
+          "alt": "Illustration of 나무를 깎다 — to carve wood.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EB%B0%94%EB%8A%90%EC%A7%88%ED%95%98%EB%8B%A4",
+          "ko": "바느질하다",
+          "en": "to sew",
+          "key": "v-485d878be4e9da",
+          "src": "assets/vocabulary/3a/u6/v-485d878be4e9da.jpg",
+          "alt": "Illustration of 바느질하다 — to sew.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-standard-%EA%B1%B4%EB%B0%98%EC%9D%84%20%EB%88%84%EB%A5%B4%EB%8B%A4",
+          "ko": "건반을 누르다",
+          "en": "to press keys",
+          "key": "v-8a9362b2929ac5",
+          "src": "assets/vocabulary/3a/u6/v-8a9362b2929ac5.jpg",
+          "alt": "Illustration of 건반을 누르다 — to press keys.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%9A%B0%EC%BF%A8%EB%A0%90%EB%A0%88",
+          "ko": "우쿨렐레",
+          "en": "ukulele",
+          "key": "v-6de0bdc84e3c87",
+          "src": "assets/vocabulary/3a/u6/v-6de0bdc84e3c87.jpg",
+          "alt": "Illustration of 우쿨렐레 — ukulele.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B0%80%EC%A3%BD",
+          "ko": "가죽",
+          "en": "leather",
+          "key": "v-d4251e1beadd6f",
+          "src": "assets/vocabulary/3a/u6/v-d4251e1beadd6f.jpg",
+          "alt": "Illustration of 가죽 — leather.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%AA%85%ED%99%94",
+          "ko": "명화",
+          "en": "famous painting",
+          "key": "v-04319ccd433a8c",
+          "src": "assets/vocabulary/3a/u6/v-04319ccd433a8c.jpg",
+          "alt": "Illustration of 명화 — famous painting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B2%80%EC%83%89%ED%95%98%EB%8B%A4",
+          "ko": "검색하다",
+          "en": "to search",
+          "key": "v-b3791c9e0df742",
+          "src": "assets/vocabulary/3a/u6/v-b3791c9e0df742.jpg",
+          "alt": "Illustration of 검색하다 — to search.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%99%9C%EB%8F%99%EC%A0%81%EC%9D%B4%EB%8B%A4",
+          "ko": "활동적이다",
+          "en": "to be active",
+          "key": "v-d536adb9a42b32",
+          "src": "assets/vocabulary/3a/u6/v-d536adb9a42b32.jpg",
+          "alt": "Illustration of 활동적이다 — to be active.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%9D%B8%EC%9B%90",
+          "ko": "인원",
+          "en": "number of persons",
+          "key": "v-22accbba5079df",
+          "src": "assets/vocabulary/3a/u6/v-22accbba5079df.jpg",
+          "alt": "Illustration of 인원 — number of persons.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%84%A0%EC%B0%A9%EC%88%9C",
+          "ko": "선착순",
+          "en": "first come, first serve",
+          "key": "v-4ba71dc98a8e8e",
+          "src": "assets/vocabulary/3a/u6/v-4ba71dc98a8e8e.jpg",
+          "alt": "Illustration of 선착순 — first come, first serve.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%9E%AC%EB%A3%8C%EB%B9%84",
+          "ko": "재료비",
+          "en": "material cost",
+          "key": "v-3194cbaca00327",
+          "src": "assets/vocabulary/3a/u6/v-3194cbaca00327.jpg",
+          "alt": "Illustration of 재료비 — material cost.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%B4%88%EB%B3%B4%EC%9E%90",
+          "ko": "초보자",
+          "en": "beginner",
+          "key": "v-6cc7861555f185",
+          "src": "assets/vocabulary/3a/u6/v-6cc7861555f185.jpg",
+          "alt": "Illustration of 초보자 — beginner.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%97%B4%EC%87%A0%EA%B3%A0%EB%A6%AC",
+          "ko": "열쇠고리",
+          "en": "key chain",
+          "key": "v-9ea038619dae07",
+          "src": "assets/vocabulary/3a/u6/v-9ea038619dae07.jpg",
+          "alt": "Illustration of 열쇠고리 — key chain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%A7%A4%EB%B2%88",
+          "ko": "매번",
+          "en": "every time",
+          "key": "v-f992e949196896",
+          "src": "assets/vocabulary/3a/u6/v-f992e949196896.jpg",
+          "alt": "Illustration of 매번 — every time.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%9E%91%ED%92%88",
+          "ko": "작품",
+          "en": "work (of art)",
+          "key": "v-239e38db4e8978",
+          "src": "assets/vocabulary/3a/u6/v-239e38db4e8978.jpg",
+          "alt": "Illustration of 작품 — work (of art).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%B4%88%EA%B8%89",
+          "ko": "초급",
+          "en": "beginning level",
+          "key": "v-34bd53d294a7d7",
+          "src": "assets/vocabulary/3a/u6/v-34bd53d294a7d7.jpg",
+          "alt": "Illustration of 초급 — beginning level.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%A4%91%EA%B8%89",
+          "ko": "중급",
+          "en": "intermediate level",
+          "key": "v-8925bf6a68c0db",
+          "src": "assets/vocabulary/3a/u6/v-8925bf6a68c0db.jpg",
+          "alt": "Illustration of 중급 — intermediate level.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B3%A0%EA%B8%89",
+          "ko": "고급",
+          "en": "advanced level",
+          "key": "v-b8eb41fc789b19",
+          "src": "assets/vocabulary/3a/u6/v-b8eb41fc789b19.jpg",
+          "alt": "Illustration of 고급 — advanced level.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%BC%80%EC%9D%B4%EC%8A%A4",
+          "ko": "케이스",
+          "en": "case",
+          "key": "v-d470873b575988",
+          "src": "assets/vocabulary/3a/u6/v-d470873b575988.jpg",
+          "alt": "Illustration of 케이스 — case.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%95%B8%EB%93%9C%EB%B0%B1",
+          "ko": "핸드백",
+          "en": "handbag",
+          "key": "v-7294148b0c3d77",
+          "src": "assets/vocabulary/3a/u6/v-7294148b0c3d77.jpg",
+          "alt": "Illustration of 핸드백 — handbag.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%B9%BC%EB%A6%BC%EB%B0%94",
+          "ko": "칼림바",
+          "en": "kalimba",
+          "key": "v-d7a8284d585ae7",
+          "src": "assets/vocabulary/3a/u6/v-d7a8284d585ae7.jpg",
+          "alt": "Illustration of 칼림바 — kalimba.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%A4%91%EC%95%99%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4",
+          "ko": "중앙아프리카",
+          "en": "Central Africa",
+          "key": "v-82dca8cfff7bd0",
+          "src": "assets/vocabulary/3a/u6/v-82dca8cfff7bd0.jpg",
+          "alt": "Illustration of 중앙아프리카 — Central Africa.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%AF%BC%EC%86%8D%20%EC%95%85%EA%B8%B0",
+          "ko": "민속 악기",
+          "en": "folk instrument",
+          "key": "v-cef816b2f6bd2d",
+          "src": "assets/vocabulary/3a/u6/v-cef816b2f6bd2d.jpg",
+          "alt": "Illustration of 민속 악기 — folk instrument.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%82%98%EB%AC%B4%ED%8C%90",
+          "ko": "나무판",
+          "en": "wooden board",
+          "key": "v-44e8e37554a434",
+          "src": "assets/vocabulary/3a/u6/v-44e8e37554a434.jpg",
+          "alt": "Illustration of 나무판 — wooden board.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B8%88%EC%86%8D",
+          "ko": "금속",
+          "en": "metal",
+          "key": "v-43329ce9810dcd",
+          "src": "assets/vocabulary/3a/u6/v-43329ce9810dcd.jpg",
+          "alt": "Illustration of 금속 — metal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B0%80%EB%8A%98%EB%8B%A4",
+          "ko": "가늘다",
+          "en": "to be thin",
+          "key": "v-79bfbbb191bc6b",
+          "src": "assets/vocabulary/3a/u6/v-79bfbbb191bc6b.jpg",
+          "alt": "Illustration of 가늘다 — to be thin.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%98%A4%EB%A5%B4%EA%B3%A8",
+          "ko": "오르골",
+          "en": "music box",
+          "key": "v-d03d51d732e27c",
+          "src": "assets/vocabulary/3a/u6/v-d03d51d732e27c.jpg",
+          "alt": "Illustration of 오르골 — music box.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B2%8C%EB%8B%A4%EA%B0%80",
+          "ko": "게다가",
+          "en": "moreover",
+          "key": "v-d09e9b64d0498c",
+          "src": "assets/vocabulary/3a/u6/v-d09e9b64d0498c.jpg",
+          "alt": "Illustration of 게다가 — moreover.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%98%A4%EC%B9%B4%EB%A6%AC%EB%82%98",
+          "ko": "오카리나",
+          "en": "ocarina",
+          "key": "v-af399396739bae",
+          "src": "assets/vocabulary/3a/u6/v-af399396739bae.jpg",
+          "alt": "Illustration of 오카리나 — ocarina.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%9D%99",
+          "ko": "흙",
+          "en": "soil",
+          "key": "v-0ad4589f0fe2cc",
+          "src": "assets/vocabulary/3a/u6/v-0ad4589f0fe2cc.jpg",
+          "alt": "Illustration of 흙 — soil.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B5%AC%EB%A9%8D",
+          "ko": "구멍",
+          "en": "hole",
+          "key": "v-3e88eb511de90f",
+          "src": "assets/vocabulary/3a/u6/v-3e88eb511de90f.jpg",
+          "alt": "Illustration of 구멍 — hole.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%A7%89%EB%8B%A4",
+          "ko": "막다",
+          "en": "to cover",
+          "key": "v-9238eafe8f2b61",
+          "src": "assets/vocabulary/3a/u6/v-9238eafe8f2b61.jpg",
+          "alt": "Illustration of 막다 — to cover.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%96%BC%EB%8B%A4",
+          "ko": "떼다",
+          "en": "to uncover",
+          "key": "v-6afbfd935b2b40",
+          "src": "assets/vocabulary/3a/u6/v-6afbfd935b2b40.jpg",
+          "alt": "Illustration of 떼다 — to uncover.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B9%84%EC%A6%88",
+          "ko": "비즈",
+          "en": "beads",
+          "key": "v-dfda10255e1191",
+          "src": "assets/vocabulary/3a/u6/v-dfda10255e1191.jpg",
+          "alt": "Illustration of 비즈 — beads.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%98%A4%EC%9D%BC%20%ED%8C%8C%EC%8A%A4%ED%85%94",
+          "ko": "오일 파스텔",
+          "en": "oil pastel",
+          "key": "v-cea9e59217655e",
+          "src": "assets/vocabulary/3a/u6/v-cea9e59217655e.jpg",
+          "alt": "Illustration of 오일 파스텔 — oil pastel.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%8A%A4%EC%BC%80%EC%B9%98%EB%B6%81",
+          "ko": "스케치북",
+          "en": "sketchbook",
+          "key": "v-0694e7c3becbfd",
+          "src": "assets/vocabulary/3a/u6/v-0694e7c3becbfd.jpg",
+          "alt": "Illustration of 스케치북 — sketchbook.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%AC%BC%EA%B0%90",
+          "ko": "물감",
+          "en": "paint",
+          "key": "v-2e6597630db18d",
+          "src": "assets/vocabulary/3a/u6/v-2e6597630db18d.jpg",
+          "alt": "Illustration of 물감 — paint.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%B9%B8",
+          "ko": "칸",
+          "en": "shelf",
+          "key": "v-9654bae7d1fd00",
+          "src": "assets/vocabulary/3a/u6/v-9654bae7d1fd00.jpg",
+          "alt": "Illustration of 칸 — shelf.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%BA%BC%EB%82%B4%EB%8B%A4",
+          "ko": "꺼내다",
+          "en": "to take out",
+          "key": "v-097d6c8f2a72ab",
+          "src": "assets/vocabulary/3a/u6/v-097d6c8f2a72ab.jpg",
+          "alt": "Illustration of 꺼내다 — to take out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B8%B0%EB%8F%84%ED%95%98%EB%8B%A4",
+          "ko": "기도하다",
+          "en": "to pray",
+          "key": "v-b684e6509bbc44",
+          "src": "assets/vocabulary/3a/u6/v-b684e6509bbc44.jpg",
+          "alt": "Illustration of 기도하다 — to pray.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%AA%A8%EC%9E%90%EB%9D%BC%EB%8B%A4",
+          "ko": "모자라다",
+          "en": "to be short (of)",
+          "key": "v-d8b253b12c1dc1",
+          "src": "assets/vocabulary/3a/u6/v-d8b253b12c1dc1.jpg",
+          "alt": "Illustration of 모자라다 — to be short (of).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B0%9A%EB%8B%A4",
+          "ko": "갚다",
+          "en": "to repay",
+          "key": "v-701f0c25cf2b1a",
+          "src": "assets/vocabulary/3a/u6/v-701f0c25cf2b1a-v2.jpg",
+          "alt": "Illustration of 갚다 — to repay.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%98%A4%EC%BC%80%EC%8A%A4%ED%8A%B8%EB%9D%BC",
+          "ko": "오케스트라",
+          "en": "orchestra",
+          "key": "v-c313a8e38b7ed8",
+          "src": "assets/vocabulary/3a/u6/v-c313a8e38b7ed8.jpg",
+          "alt": "Illustration of 오케스트라 — orchestra.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%8A%B8%EB%9F%BC%ED%8E%AB",
+          "ko": "트럼펫",
+          "en": "trumpet",
+          "key": "v-57c359651b1e09",
+          "src": "assets/vocabulary/3a/u6/v-57c359651b1e09.jpg",
+          "alt": "Illustration of 트럼펫 — trumpet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B0%80%EC%95%BC%EA%B8%88",
+          "ko": "가야금",
+          "en": "traditional Korean plucked zither",
+          "key": "v-1e98e481d0850b",
+          "src": "assets/vocabulary/3a/u6/v-1e98e481d0850b.jpg",
+          "alt": "Illustration of 가야금 — traditional Korean plucked zither.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%8B%AD%EC%9E%90%EC%88%98",
+          "ko": "십자수",
+          "en": "cross stitch",
+          "key": "v-0d2ae89ef7bd1a",
+          "src": "assets/vocabulary/3a/u6/v-0d2ae89ef7bd1a.jpg",
+          "alt": "Illustration of 십자수 — cross stitch.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%A3%BC%EC%82%AC%EB%A5%BC%20%EB%A7%9E%EB%8B%A4",
+          "ko": "주사를 맞다",
+          "en": "to get a shot",
+          "key": "v-a5192748737bb3",
+          "src": "assets/vocabulary/3a/u6/v-a5192748737bb3.jpg",
+          "alt": "Illustration of 주사를 맞다 — to get a shot.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EA%B0%80%ED%8F%89",
+          "ko": "가평",
+          "en": "Gapyeong",
+          "key": "v-ce260d59e83e94",
+          "src": "assets/vocabulary/3a/u6/v-ce260d59e83e94.jpg",
+          "alt": "Illustration of 가평 — Gapyeong.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%A7%80%EC%B9%98%EB%8B%A4",
+          "ko": "지치다",
+          "en": "to be worn out",
+          "key": "v-1a9d9352d52e74",
+          "src": "assets/vocabulary/3a/u6/v-1a9d9352d52e74.jpg",
+          "alt": "Illustration of 지치다 — to be worn out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%9E%98%EC%9D%B4%20%EB%90%98%EB%8B%A4",
+          "ko": "힘이 되다",
+          "en": "to be supportive",
+          "key": "v-dcbcc6cb4c2efd",
+          "src": "assets/vocabulary/3a/u6/v-dcbcc6cb4c2efd.jpg",
+          "alt": "Illustration of 힘이 되다 — to be supportive.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%96%B4%EB%AC%B5",
+          "ko": "어묵",
+          "en": "fish cake",
+          "key": "v-f3c3bf9d8ace3b",
+          "src": "assets/vocabulary/3a/u6/v-f3c3bf9d8ace3b.jpg",
+          "alt": "Illustration of 어묵 — fish cake.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B9%84%EB%B2%95",
+          "ko": "비법",
+          "en": "secret",
+          "key": "v-6cad2f4f31592b",
+          "src": "assets/vocabulary/3a/u6/v-6cad2f4f31592b.jpg",
+          "alt": "Illustration of 비법 — secret.",
+          "status": "ready",
+          "reuseFrom": "3a-u5-hard-%EB%B9%84%EB%B2%95",
+          "sourceAsset": "assets/vocabulary/3a/u5/v-6cad2f4f31592b.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%8B%B8%EB%8B%A4",
+          "ko": "싸다",
+          "en": "to wrap",
+          "key": "v-1c7d315d3cc830",
+          "src": "assets/vocabulary/3a/u6/v-1c7d315d3cc830.jpg",
+          "alt": "Illustration of 싸다 — to wrap.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%ED%86%B5%EC%A6%9D",
+          "ko": "통증",
+          "en": "pain",
+          "key": "v-600f435fe7f7c9",
+          "src": "assets/vocabulary/3a/u6/v-600f435fe7f7c9.jpg",
+          "alt": "Illustration of 통증 — pain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%A6%90%EA%B8%B8%20%EA%B1%B0%EB%A6%AC",
+          "ko": "즐길 거리",
+          "en": "things to enjoy",
+          "key": "v-f9c2bfeba4ad67",
+          "src": "assets/vocabulary/3a/u6/v-f9c2bfeba4ad67.jpg",
+          "alt": "Illustration of 즐길 거리 — things to enjoy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%88%9C%EB%8C%80",
+          "ko": "순대",
+          "en": "blood sausage",
+          "key": "v-467fca7d3a6581",
+          "src": "assets/vocabulary/3a/u6/v-467fca7d3a6581.jpg",
+          "alt": "Illustration of 순대 — blood sausage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%8B%A8%EC%86%8C",
+          "ko": "단소",
+          "en": "Korean flute",
+          "key": "v-d972a7fe4e6919",
+          "src": "assets/vocabulary/3a/u6/v-d972a7fe4e6919.jpg",
+          "alt": "Illustration of 단소 — Korean flute.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%A6%AC%EC%BD%94%EB%8D%94",
+          "ko": "리코더",
+          "en": "recorder",
+          "key": "v-0e6a9161eef0bf",
+          "src": "assets/vocabulary/3a/u6/v-0e6a9161eef0bf.jpg",
+          "alt": "Illustration of 리코더 — recorder.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%8B%9D%EB%AC%BC%EC%9B%90",
+          "ko": "식물원",
+          "en": "botanical garden",
+          "key": "v-7826d8774fc1d6",
+          "src": "assets/vocabulary/3a/u6/v-7826d8774fc1d6.jpg",
+          "alt": "Illustration of 식물원 — botanical garden.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%A7%91%EC%A4%91",
+          "ko": "집중",
+          "en": "concentration",
+          "key": "v-4bfd510fc19eca",
+          "src": "assets/vocabulary/3a/u6/v-4bfd510fc19eca.jpg",
+          "alt": "Illustration of 집중 — concentration.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%88%98%EC%A1%B1%EA%B4%80",
+          "ko": "수족관",
+          "en": "aquarium",
+          "key": "v-027e2b681c7e8e",
+          "src": "assets/vocabulary/3a/u6/v-027e2b681c7e8e.jpg",
+          "alt": "Illustration of 수족관 — aquarium.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%B2%9C%EC%9E%A5",
+          "ko": "천장",
+          "en": "ceiling",
+          "key": "v-ed1985745f92c0",
+          "src": "assets/vocabulary/3a/u6/v-ed1985745f92c0.jpg",
+          "alt": "Illustration of 천장 — ceiling.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EC%82%B4%EC%A7%9D",
+          "ko": "살짝",
+          "en": "slightly",
+          "key": "v-5f27c1eec3d1f1",
+          "src": "assets/vocabulary/3a/u6/v-5f27c1eec3d1f1.jpg",
+          "alt": "Illustration of 살짝 — slightly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u6-hard-%EB%B9%84%EB%B9%84%EB%8B%A4",
+          "ko": "비비다",
+          "en": "to mix",
+          "key": "v-7a8ef36578c73f",
+          "src": "assets/vocabulary/3a/u6/v-7a8ef36578c73f.jpg",
+          "alt": "Illustration of 비비다 — to mix.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
