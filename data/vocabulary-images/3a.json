@@ -5673,6 +5673,688 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 8,
+      "title": "한국 생활",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u8-standard-%EC%A7%91%EC%9D%84%20%EA%B3%84%EC%95%BD%ED%95%98%EB%8B%A4",
+          "ko": "집을 계약하다",
+          "en": "to sign a contract for a house",
+          "key": "v-e8a943a7c94a3f",
+          "src": "assets/vocabulary/3a/u8/v-e8a943a7c94a3f.jpg",
+          "alt": "Illustration of 집을 계약하다 — to sign a contract for a house.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EA%B3%B5%EA%B3%BC%EA%B8%88%EC%9D%84%20%EB%82%A9%EB%B6%80%ED%95%98%EB%8B%A4",
+          "ko": "공과금을 납부하다",
+          "en": "to pay the utility bill",
+          "key": "v-aa112941a9b246",
+          "src": "assets/vocabulary/3a/u8/v-aa112941a9b246-v2.jpg",
+          "alt": "Illustration of 공과금을 납부하다 — to pay the utility bill.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EB%AC%BC%EC%9D%B4%20%EC%83%88%EB%8B%A4",
+          "ko": "물이 새다",
+          "en": "water is leaking",
+          "key": "v-120d49594bfa15",
+          "src": "assets/vocabulary/3a/u8/v-120d49594bfa15.jpg",
+          "alt": "Illustration of 물이 새다 — water is leaking.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%86%8C%EC%9D%8C%EC%9D%B4%20%EC%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "소음이 심하다",
+          "en": "noise is too loud",
+          "key": "v-75d2a0fe99fd40",
+          "src": "assets/vocabulary/3a/u8/v-75d2a0fe99fd40.jpg",
+          "alt": "Illustration of 소음이 심하다 — noise is too loud.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%ED%95%98%EC%88%98%EA%B5%AC%EB%A5%BC%20%EB%9A%AB%EB%8B%A4",
+          "ko": "하수구를 뚫다",
+          "en": "to unclog the drain",
+          "key": "v-09b97cccf718cb",
+          "src": "assets/vocabulary/3a/u8/v-09b97cccf718cb.jpg",
+          "alt": "Illustration of 하수구를 뚫다 — to unclog the drain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%A7%91%EC%9D%84%20%EB%82%B4%EB%86%93%EB%8B%A4",
+          "ko": "집을 내놓다",
+          "en": "to put one's house on the market",
+          "key": "v-2505e86183b9ff",
+          "src": "assets/vocabulary/3a/u8/v-2505e86183b9ff.jpg",
+          "alt": "Illustration of 집을 내놓다 — to put one's house on the market.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%A0%84%EA%B8%B0%20%EC%9A%94%EA%B8%88%EC%9D%B4%20%ED%8F%AC%ED%95%A8%EB%90%98%EB%8B%A4",
+          "ko": "전기 요금이 포함되다",
+          "en": "electricity is included",
+          "key": "v-ed10301b56735e",
+          "src": "assets/vocabulary/3a/u8/v-ed10301b56735e.jpg",
+          "alt": "Illustration of 전기 요금이 포함되다 — electricity is included.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%84%B8%EB%A9%B4%EB%8C%80%EA%B0%80%20%EB%A7%89%ED%9E%88%EB%8B%A4",
+          "ko": "세면대가 막히다",
+          "en": "sink is clogged",
+          "key": "v-7474eb996ec1be",
+          "src": "assets/vocabulary/3a/u8/v-7474eb996ec1be.jpg",
+          "alt": "Illustration of 세면대가 막히다 — sink is clogged.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%A0%84%EA%B8%B0%EA%B0%80%20%EB%82%98%EA%B0%80%EB%8B%A4",
+          "ko": "전기가 나가다",
+          "en": "electricity goes out",
+          "key": "v-a0ee7d7179e85d",
+          "src": "assets/vocabulary/3a/u8/v-a0ee7d7179e85d.jpg",
+          "alt": "Illustration of 전기가 나가다 — electricity goes out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EB%B0%B0%EC%86%A1%EC%9D%B4%20%EC%95%88%20%EB%90%98%EB%8B%A4",
+          "ko": "배송이 안 되다",
+          "en": "delivery is not made",
+          "key": "v-eb6ed3950b8592",
+          "src": "assets/vocabulary/3a/u8/v-eb6ed3950b8592.jpg",
+          "alt": "Illustration of 배송이 안 되다 — delivery is not made.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%A0%84%EA%B5%AC%EB%A5%BC%20%EA%B0%88%EB%8B%A4",
+          "ko": "전구를 갈다",
+          "en": "to change the light bulb",
+          "key": "v-540d8ffc2a22b0",
+          "src": "assets/vocabulary/3a/u8/v-540d8ffc2a22b0.jpg",
+          "alt": "Illustration of 전구를 갈다 — to change the light bulb.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EA%B8%80%EC%9D%84%20%EC%98%AC%EB%A6%AC%EB%8B%A4",
+          "ko": "글을 올리다",
+          "en": "to post a review",
+          "key": "v-7825a0d1a9175d",
+          "src": "assets/vocabulary/3a/u8/v-7825a0d1a9175d.jpg",
+          "alt": "Illustration of 글을 올리다 — to post a review.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%84%B8%EC%9E%85%EC%9E%90",
+          "ko": "세입자",
+          "en": "tenant",
+          "key": "v-9d0d460e009c1c",
+          "src": "assets/vocabulary/3a/u8/v-9d0d460e009c1c.jpg",
+          "alt": "Illustration of 세입자 — tenant.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%A7%80%EB%B0%A9",
+          "ko": "지방",
+          "en": "province",
+          "key": "v-c466f4f8c21c3d",
+          "src": "assets/vocabulary/3a/u8/v-c466f4f8c21c3d.jpg",
+          "alt": "Illustration of 지방 — province.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%B9%9C%EB%B9%A1%EA%B1%B0%EB%A6%AC%EB%8B%A4",
+          "ko": "깜빡거리다",
+          "en": "to flicker",
+          "key": "v-5ce63b7ccf09a4",
+          "src": "assets/vocabulary/3a/u8/v-5ce63b7ccf09a4.jpg",
+          "alt": "Illustration of 깜빡거리다 — to flicker.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%82%9C%EB%B0%A9",
+          "ko": "난방",
+          "en": "heating system",
+          "key": "v-d8aae80ce06ce1",
+          "src": "assets/vocabulary/3a/u8/v-d8aae80ce06ce1.jpg",
+          "alt": "Illustration of 난방 — heating system.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%B3%B4%EC%9D%BC%EB%9F%AC",
+          "ko": "보일러",
+          "en": "boiler",
+          "key": "v-909ece004c8486",
+          "src": "assets/vocabulary/3a/u8/v-909ece004c8486.jpg",
+          "alt": "Illustration of 보일러 — boiler.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%88%98%EB%A6%AC%ED%95%98%EB%8B%A4",
+          "ko": "수리하다",
+          "en": "to repair",
+          "key": "v-d230ab23fb5953",
+          "src": "assets/vocabulary/3a/u8/v-d230ab23fb5953.jpg",
+          "alt": "Illustration of 수리하다 — to repair.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%81%BC%EC%9A%B0%EB%8B%A4",
+          "ko": "끼우다",
+          "en": "to screw",
+          "key": "v-72eb19ebff408e",
+          "src": "assets/vocabulary/3a/u8/v-72eb19ebff408e.jpg",
+          "alt": "Illustration of 끼우다 — to screw.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%A7%88%EB%A0%A8%EB%90%98%EB%8B%A4",
+          "ko": "마련되다",
+          "en": "to be provided",
+          "key": "v-38455e0e1aaf4c",
+          "src": "assets/vocabulary/3a/u8/v-38455e0e1aaf4c.jpg",
+          "alt": "Illustration of 마련되다 — to be provided.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%93%B0%EB%A0%88%EA%B8%B0%EB%B4%89%ED%88%AC",
+          "ko": "쓰레기봉투",
+          "en": "trash bag",
+          "key": "v-6ac04b6bb90221",
+          "src": "assets/vocabulary/3a/u8/v-6ac04b6bb90221.jpg",
+          "alt": "Illustration of 쓰레기봉투 — trash bag.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%B9%84%EC%83%81%EA%B5%AC",
+          "ko": "비상구",
+          "en": "emergency exit",
+          "key": "v-4722679e82211b",
+          "src": "assets/vocabulary/3a/u8/v-4722679e82211b.jpg",
+          "alt": "Illustration of 비상구 — emergency exit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%ED%94%BC%ED%95%B4%EB%A5%BC%20%EC%A3%BC%EB%8B%A4",
+          "ko": "피해를 주다",
+          "en": "to cause damage",
+          "key": "v-6bf669d2a64d1f",
+          "src": "assets/vocabulary/3a/u8/v-6bf669d2a64d1f.jpg",
+          "alt": "Illustration of 피해를 주다 — to cause damage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%B2%9C%EC%9E%A5",
+          "ko": "천장",
+          "en": "ceiling",
+          "key": "v-ed1985745f92c0",
+          "src": "assets/vocabulary/3a/u8/v-ed1985745f92c0.jpg",
+          "alt": "Illustration of 천장 — ceiling.",
+          "status": "ready",
+          "reuseFrom": "3a-u6-hard-%EC%B2%9C%EC%9E%A5",
+          "sourceAsset": "assets/vocabulary/3a/u6/v-ed1985745f92c0.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%B0%94%EB%8B%A5",
+          "ko": "바닥",
+          "en": "floor",
+          "key": "v-e216d3669fd8b5",
+          "src": "assets/vocabulary/3a/u8/v-e216d3669fd8b5.jpg",
+          "alt": "Illustration of 바닥 — floor.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%A0%96%EB%8B%A4",
+          "ko": "젖다",
+          "en": "to get wet",
+          "key": "v-fae1ab315a12f0",
+          "src": "assets/vocabulary/3a/u8/v-fae1ab315a12f0.jpg",
+          "alt": "Illustration of 젖다 — to get wet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%98%91%EB%98%91",
+          "ko": "똑똑",
+          "en": "drip, drip (sound)",
+          "key": "v-3da57b8c0c746b",
+          "src": "assets/vocabulary/3a/u8/v-3da57b8c0c746b.jpg",
+          "alt": "Illustration of 똑똑 — drip, drip (sound).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%88%98%EB%A6%AC%20%EA%B8%B0%EC%82%AC",
+          "ko": "수리 기사",
+          "en": "repairperson",
+          "key": "v-05aeaeeaa5ea05",
+          "src": "assets/vocabulary/3a/u8/v-05aeaeeaa5ea05.jpg",
+          "alt": "Illustration of 수리 기사 — repairperson.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%BC%AD%EB%8C%80%EA%B8%B0",
+          "ko": "꼭대기",
+          "en": "top",
+          "key": "v-fcc590d2d8a4fc",
+          "src": "assets/vocabulary/3a/u8/v-fcc590d2d8a4fc.jpg",
+          "alt": "Illustration of 꼭대기 — top.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%B8%B5%EA%B0%84%20%EC%86%8C%EC%9D%8C",
+          "ko": "층간 소음",
+          "en": "inter-floor noise",
+          "key": "v-693ccb3077ab1f",
+          "src": "assets/vocabulary/3a/u8/v-693ccb3077ab1f.jpg",
+          "alt": "Illustration of 층간 소음 — inter-floor noise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%B5%89%EC%9E%A5%ED%9E%88",
+          "ko": "굉장히",
+          "en": "extremely",
+          "key": "v-af6c62598f8c15",
+          "src": "assets/vocabulary/3a/u8/v-af6c62598f8c15.jpg",
+          "alt": "Illustration of 굉장히 — extremely.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%B0%A9%EA%B0%81%ED%95%98%EB%8B%A4",
+          "ko": "착각하다",
+          "en": "to be mistaken",
+          "key": "v-2b853577976263",
+          "src": "assets/vocabulary/3a/u8/v-2b853577976263.jpg",
+          "alt": "Illustration of 착각하다 — to be mistaken.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%82%AC%EA%B3%BC%ED%95%98%EB%8B%A4",
+          "ko": "사과하다",
+          "en": "to apologize",
+          "key": "v-f4267e4a8764a6",
+          "src": "assets/vocabulary/3a/u8/v-f4267e4a8764a6.jpg",
+          "alt": "Illustration of 사과하다 — to apologize.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%98%A4%ED%95%B4%EB%A5%BC%20%ED%92%80%EB%8B%A4",
+          "ko": "오해를 풀다",
+          "en": "to clear up a misunderstanding",
+          "key": "v-237d95e2a7247c",
+          "src": "assets/vocabulary/3a/u8/v-237d95e2a7247c.jpg",
+          "alt": "Illustration of 오해를 풀다 — to clear up a misunderstanding.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%8B%A4%EB%A7%9D%ED%95%98%EB%8B%A4",
+          "ko": "실망하다",
+          "en": "to be disappointed",
+          "key": "v-d8ff6267e89af7",
+          "src": "assets/vocabulary/3a/u8/v-d8ff6267e89af7.jpg",
+          "alt": "Illustration of 실망하다 — to be disappointed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%ED%99%94%ED%95%B4%ED%95%98%EB%8B%A4",
+          "ko": "화해하다",
+          "en": "to make up",
+          "key": "v-21b814a9cdae2d",
+          "src": "assets/vocabulary/3a/u8/v-21b814a9cdae2d.jpg",
+          "alt": "Illustration of 화해하다 — to make up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EB%8B%A4%ED%88%AC%EB%8B%A4",
+          "ko": "다투다",
+          "en": "to argue",
+          "key": "v-cab5ef8f67fb47",
+          "src": "assets/vocabulary/3a/u8/v-cab5ef8f67fb47.jpg",
+          "alt": "Illustration of 다투다 — to argue.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%82%AC%EC%9D%B4%EC%A2%8B%EB%8B%A4",
+          "ko": "사이좋다",
+          "en": "to get along with",
+          "key": "v-3933cfbdbb735a",
+          "src": "assets/vocabulary/3a/u8/v-3933cfbdbb735a.jpg",
+          "alt": "Illustration of 사이좋다 — to get along with.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%86%94%EC%A7%81%ED%9E%88%20%EB%A7%90%ED%95%98%EB%8B%A4",
+          "ko": "솔직히 말하다",
+          "en": "to speak frankly",
+          "key": "v-d47431818aa2ef",
+          "src": "assets/vocabulary/3a/u8/v-d47431818aa2ef.jpg",
+          "alt": "Illustration of 솔직히 말하다 — to speak frankly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%9D%B4%ED%95%B4%EA%B0%80%20%EB%90%98%EB%8B%A4",
+          "ko": "이해가 되다",
+          "en": "to make sense",
+          "key": "v-9ea5aebf7a8d53",
+          "src": "assets/vocabulary/3a/u8/v-9ea5aebf7a8d53.jpg",
+          "alt": "Illustration of 이해가 되다 — to make sense.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-standard-%EC%98%A4%ED%95%B4%ED%95%98%EB%8B%A4",
+          "ko": "오해하다",
+          "en": "to misunderstand",
+          "key": "v-134d600cbd6e7a",
+          "src": "assets/vocabulary/3a/u8/v-134d600cbd6e7a.jpg",
+          "alt": "Illustration of 오해하다 — to misunderstand.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%82%98%EB%88%A0%20%EB%A8%B9%EB%8B%A4",
+          "ko": "나눠 먹다",
+          "en": "to share (food)",
+          "key": "v-a105bb492e7c8d",
+          "src": "assets/vocabulary/3a/u8/v-a105bb492e7c8d.jpg",
+          "alt": "Illustration of 나눠 먹다 — to share (food).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%84%9C%EC%9A%B4%ED%95%98%EB%8B%A4",
+          "ko": "서운하다",
+          "en": "to be hurt",
+          "key": "v-0987190d2ddf6e",
+          "src": "assets/vocabulary/3a/u8/v-0987190d2ddf6e.jpg",
+          "alt": "Illustration of 서운하다 — to be hurt.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%8C%80%EC%83%81",
+          "ko": "대상",
+          "en": "grand prize",
+          "key": "v-85d5800daa8a4a",
+          "src": "assets/vocabulary/3a/u8/v-85d5800daa8a4a.jpg",
+          "alt": "Illustration of 대상 — grand prize.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%ED%8F%AC%EA%B8%B0%ED%95%98%EB%8B%A4",
+          "ko": "포기하다",
+          "en": "to give up",
+          "key": "v-efa87a8230912c",
+          "src": "assets/vocabulary/3a/u8/v-efa87a8230912c.jpg",
+          "alt": "Illustration of 포기하다 — to give up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%8F%85%EC%9E%90",
+          "ko": "독자",
+          "en": "reader",
+          "key": "v-4ecaac20b794e8",
+          "src": "assets/vocabulary/3a/u8/v-4ecaac20b794e8.jpg",
+          "alt": "Illustration of 독자 — reader.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%A1%B4%EC%A4%91%ED%95%98%EB%8B%A4",
+          "ko": "존중하다",
+          "en": "to respect",
+          "key": "v-5dc7c127ba0410",
+          "src": "assets/vocabulary/3a/u8/v-5dc7c127ba0410.jpg",
+          "alt": "Illustration of 존중하다 — to respect.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%ED%83%9C%EB%8F%84",
+          "ko": "태도",
+          "en": "attitude",
+          "key": "v-91c51d86470250",
+          "src": "assets/vocabulary/3a/u8/v-91c51d86470250.jpg",
+          "alt": "Illustration of 태도 — attitude.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%84%98%EB%8B%A4",
+          "ko": "넘다",
+          "en": "to pass",
+          "key": "v-8da114df1d3673",
+          "src": "assets/vocabulary/3a/u8/v-8da114df1d3673.jpg",
+          "alt": "Illustration of 넘다 — to pass.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%B7%B8%EB%8C%80%EB%A1%9C",
+          "ko": "그대로",
+          "en": "to be untouched",
+          "key": "v-179246dca5259d",
+          "src": "assets/vocabulary/3a/u8/v-179246dca5259d.jpg",
+          "alt": "Illustration of 그대로 — to be untouched.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%ED%8E%B8%EA%B2%AC",
+          "ko": "편견",
+          "en": "prejudice",
+          "key": "v-cba61e6d62be2e",
+          "src": "assets/vocabulary/3a/u8/v-cba61e6d62be2e.jpg",
+          "alt": "Illustration of 편견 — prejudice.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%A0%95%ED%99%95%ED%95%98%EB%8B%A4",
+          "ko": "정확하다",
+          "en": "to be accurate",
+          "key": "v-1fcc85a913f5b5",
+          "src": "assets/vocabulary/3a/u8/v-1fcc85a913f5b5.jpg",
+          "alt": "Illustration of 정확하다 — to be accurate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%82%AC%EC%8B%A4",
+          "ko": "사실",
+          "en": "fact",
+          "key": "v-3f55a301e46091",
+          "src": "assets/vocabulary/3a/u8/v-3f55a301e46091.jpg",
+          "alt": "Illustration of 사실 — fact.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%91%90%EB%93%9C%EB%A6%AC%EB%8B%A4",
+          "ko": "두드리다",
+          "en": "to knock",
+          "key": "v-0952bff6e390d4",
+          "src": "assets/vocabulary/3a/u8/v-0952bff6e390d4.jpg",
+          "alt": "Illustration of 두드리다 — to knock.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%B3%B5%EA%B0%84",
+          "ko": "공간",
+          "en": "space",
+          "key": "v-334d0810782b13",
+          "src": "assets/vocabulary/3a/u8/v-334d0810782b13.jpg",
+          "alt": "Illustration of 공간 — space.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D",
+          "ko": "공동주택",
+          "en": "multi-family residential",
+          "key": "v-3565c844318a7b",
+          "src": "assets/vocabulary/3a/u8/v-3565c844318a7b.jpg",
+          "alt": "Illustration of 공동주택 — multi-family residential.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%8A%B9%EB%A6%AC",
+          "ko": "승리",
+          "en": "victory",
+          "key": "v-a4ffea41cd51c7",
+          "src": "assets/vocabulary/3a/u8/v-a4ffea41cd51c7.jpg",
+          "alt": "Illustration of 승리 — victory.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%ED%96%89%EC%9A%B4",
+          "ko": "행운",
+          "en": "luck",
+          "key": "v-8fe5cf9786f2ce",
+          "src": "assets/vocabulary/3a/u8/v-8fe5cf9786f2ce.jpg",
+          "alt": "Illustration of 행운 — luck.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%94%B0%EB%A1%9C",
+          "ko": "따로",
+          "en": "separately",
+          "key": "v-e2a504a9202266",
+          "src": "assets/vocabulary/3a/u8/v-e2a504a9202266.jpg",
+          "alt": "Illustration of 따로 — separately.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EB%B6%88%EC%9D%B4%20%EB%93%A4%EC%96%B4%EC%98%A4%EB%8B%A4",
+          "ko": "불이 들어오다",
+          "en": "light turns on",
+          "key": "v-4f11a0a2f78fee",
+          "src": "assets/vocabulary/3a/u8/v-4f11a0a2f78fee.jpg",
+          "alt": "Illustration of 불이 들어오다 — light turns on.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%B2%AC%EA%B3%BC%EB%A5%98",
+          "ko": "견과류",
+          "en": "nut",
+          "key": "v-68c8b84f39596f",
+          "src": "assets/vocabulary/3a/u8/v-68c8b84f39596f.jpg",
+          "alt": "Illustration of 견과류 — nut.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0",
+          "ko": "알레르기",
+          "en": "allergy",
+          "key": "v-45ac64f7e05f7e",
+          "src": "assets/vocabulary/3a/u8/v-45ac64f7e05f7e.jpg",
+          "alt": "Illustration of 알레르기 — allergy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%9E%90%EB%A7%89",
+          "ko": "자막",
+          "en": "subtitles",
+          "key": "v-74c30d9f80caaa",
+          "src": "assets/vocabulary/3a/u8/v-74c30d9f80caaa.jpg",
+          "alt": "Illustration of 자막 — subtitles.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%82%AC%EB%A7%89",
+          "ko": "사막",
+          "en": "desert",
+          "key": "v-4d33800bfc3094",
+          "src": "assets/vocabulary/3a/u8/v-4d33800bfc3094.jpg",
+          "alt": "Illustration of 사막 — desert.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%9A%B0%EB%93%B1%EC%83%9D",
+          "ko": "우등생",
+          "en": "honor student",
+          "key": "v-6098de3aaf2b03",
+          "src": "assets/vocabulary/3a/u8/v-6098de3aaf2b03.jpg",
+          "alt": "Illustration of 우등생 — honor student.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EC%97%B0%EC%95%A0",
+          "ko": "연애",
+          "en": "dating",
+          "key": "v-dda77e975b5aff",
+          "src": "assets/vocabulary/3a/u8/v-dda77e975b5aff.jpg",
+          "alt": "Illustration of 연애 — dating.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u8-hard-%EA%B3%A0%EC%A0%95%20%EA%B4%80%EB%85%90",
+          "ko": "고정 관념",
+          "en": "stereotype",
+          "key": "v-83272babf32d6d",
+          "src": "assets/vocabulary/3a/u8/v-83272babf32d6d.jpg",
+          "alt": "Illustration of 고정 관념 — stereotype.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
