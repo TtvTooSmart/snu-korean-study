@@ -6355,6 +6355,1088 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 9,
+      "title": "사건과 사고",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u9-standard-%EB%AC%BC%EC%97%90%20%EB%B9%A0%EC%A7%80%EB%8B%A4",
+          "ko": "물에 빠지다",
+          "en": "to fall into the water",
+          "key": "v-323acb1d0918d2",
+          "src": "assets/vocabulary/3a/u9/v-323acb1d0918d2.jpg",
+          "alt": "Illustration of 물에 빠지다 — to fall into the water.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%AC%B8%EC%97%90%20%EB%81%BC%EC%9D%B4%EB%8B%A4",
+          "ko": "문에 끼이다",
+          "en": "to get stuck in between a door",
+          "key": "v-a2a1cae17668b4",
+          "src": "assets/vocabulary/3a/u9/v-a2a1cae17668b4.jpg",
+          "alt": "Illustration of 문에 끼이다 — to get stuck in between a door.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%B1%80%EC%97%90%EA%B2%8C%20%EB%AC%BC%EB%A6%AC%EB%8B%A4",
+          "ko": "뱀에게 물리다",
+          "en": "to be bitten by a snake",
+          "key": "v-49cf042734695e",
+          "src": "assets/vocabulary/3a/u9/v-49cf042734695e.jpg",
+          "alt": "Illustration of 뱀에게 물리다 — to be bitten by a snake.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0%EC%97%90%20%EA%B0%87%ED%9E%88%EB%8B%A4",
+          "ko": "엘리베이터에 갇히다",
+          "en": "to be trapped in an elevator",
+          "key": "v-f7e280bf404123",
+          "src": "assets/vocabulary/3a/u9/v-f7e280bf404123.jpg",
+          "alt": "Illustration of 엘리베이터에 갇히다 — to be trapped in an elevator.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EA%B5%90%ED%86%B5%EC%82%AC%EA%B3%A0%EA%B0%80%20%EB%82%98%EB%8B%A4",
+          "ko": "교통사고가 나다",
+          "en": "to get into a car accident",
+          "key": "v-516d9cff455926",
+          "src": "assets/vocabulary/3a/u9/v-516d9cff455926.jpg",
+          "alt": "Illustration of 교통사고가 나다 — to get into a car accident.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "음주 운전을 하다",
+          "en": "to drink and drive",
+          "key": "v-8ac6c5cca924a5",
+          "src": "assets/vocabulary/3a/u9/v-8ac6c5cca924a5.jpg",
+          "alt": "Illustration of 음주 운전을 하다 — to drink and drive.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EA%B3%BC%EC%86%8D%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "과속을 하다",
+          "en": "to speed",
+          "key": "v-a37ae7b0389d9b",
+          "src": "assets/vocabulary/3a/u9/v-a37ae7b0389d9b.jpg",
+          "alt": "Illustration of 과속을 하다 — to speed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%8B%A0%ED%98%B8%EB%A5%BC%20%EC%96%B4%EA%B8%B0%EB%8B%A4",
+          "ko": "신호를 어기다",
+          "en": "to run a red light",
+          "key": "v-f6dad9b69ff94e",
+          "src": "assets/vocabulary/3a/u9/v-f6dad9b69ff94e.jpg",
+          "alt": "Illustration of 신호를 어기다 — to run a red light.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%82%90%EB%8B%A4",
+          "ko": "삐다",
+          "en": "to sprain",
+          "key": "v-3e31a9dcc37553",
+          "src": "assets/vocabulary/3a/u9/v-3e31a9dcc37553.jpg",
+          "alt": "Illustration of 삐다 — to sprain.",
+          "status": "ready",
+          "reuseFrom": "3a-u6-hard-%EC%82%90%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/3a/u6/v-3e31a9dcc37553.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%B6%80%EB%9F%AC%EC%A7%80%EB%8B%A4",
+          "ko": "부러지다",
+          "en": "to break",
+          "key": "v-5abaf958581095",
+          "src": "assets/vocabulary/3a/u9/v-5abaf958581095-v2.jpg",
+          "alt": "Illustration of 부러지다 — to break.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%B0%A2%EC%96%B4%EC%A7%80%EB%8B%A4",
+          "ko": "찢어지다",
+          "en": "to be torn",
+          "key": "v-343480b9f932c7",
+          "src": "assets/vocabulary/3a/u9/v-343480b9f932c7.jpg",
+          "alt": "Illustration of 찢어지다 — to be torn.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EA%BF%B0%EB%A7%A4%EB%8B%A4",
+          "ko": "꿰매다",
+          "en": "to stitch",
+          "key": "v-1989909ac2d7b5",
+          "src": "assets/vocabulary/3a/u9/v-1989909ac2d7b5.jpg",
+          "alt": "Illustration of 꿰매다 — to stitch.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EA%B9%81%EC%8A%A4%EB%A5%BC%20%ED%95%98%EB%8B%A4",
+          "ko": "깁스를 하다",
+          "en": "to get a cast",
+          "key": "v-98c98b4f4e3a79",
+          "src": "assets/vocabulary/3a/u9/v-98c98b4f4e3a79.jpg",
+          "alt": "Illustration of 깁스를 하다 — to get a cast.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%88%98%EC%88%A0%ED%95%98%EB%8B%A4",
+          "ko": "수술하다",
+          "en": "to operate",
+          "key": "v-d4fd59787fc7cb",
+          "src": "assets/vocabulary/3a/u9/v-d4fd59787fc7cb.jpg",
+          "alt": "Illustration of 수술하다 — to operate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%B9%98%EC%9D%B4%EB%8B%A4",
+          "ko": "치이다",
+          "en": "to be run over",
+          "key": "v-ef0795e65c1525",
+          "src": "assets/vocabulary/3a/u9/v-ef0795e65c1525.jpg",
+          "alt": "Illustration of 치이다 — to be run over.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%9A%B4%EC%A0%84%EC%9E%90",
+          "ko": "운전자",
+          "en": "driver",
+          "key": "v-982dffe961128f",
+          "src": "assets/vocabulary/3a/u9/v-982dffe961128f.jpg",
+          "alt": "Illustration of 운전자 — driver.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%AC%B8%EB%B3%91(%EC%9D%84)%20%EA%B0%80%EB%8B%A4",
+          "ko": "문병(을) 가다",
+          "en": "to go visit a sick/injured person",
+          "key": "v-17e290905e0bbc",
+          "src": "assets/vocabulary/3a/u9/v-17e290905e0bbc.jpg",
+          "alt": "Illustration of 문병(을) 가다 — to go visit a sick/injured person.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%AA%B8%EC%A1%B0%EB%A6%AC",
+          "ko": "몸조리",
+          "en": "recuperation",
+          "key": "v-94bfd34760006c",
+          "src": "assets/vocabulary/3a/u9/v-94bfd34760006c.jpg",
+          "alt": "Illustration of 몸조리 — recuperation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B6%80%EB%94%AA%EC%B9%98%EB%8B%A4",
+          "ko": "부딪치다",
+          "en": "to bump into",
+          "key": "v-ee5a702530e703",
+          "src": "assets/vocabulary/3a/u9/v-ee5a702530e703.jpg",
+          "alt": "Illustration of 부딪치다 — to bump into.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%9B%90%EC%9D%B8",
+          "ko": "원인",
+          "en": "cause",
+          "key": "v-6ebf7f6a1bcafb",
+          "src": "assets/vocabulary/3a/u9/v-6ebf7f6a1bcafb.jpg",
+          "alt": "Illustration of 원인 — cause.",
+          "status": "ready",
+          "reuseFrom": "4a-u2-hard-%EC%9B%90%EC%9D%B8",
+          "sourceAsset": "assets/vocabulary/4a/u2/v-6ebf7f6a1bcafb.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A1%B8%EC%9D%8C%EC%9A%B4%EC%A0%84",
+          "ko": "졸음운전",
+          "en": "drowsy driving",
+          "key": "v-d8adcddd70840a",
+          "src": "assets/vocabulary/3a/u9/v-d8adcddd70840a.jpg",
+          "alt": "Illustration of 졸음운전 — drowsy driving.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B0%98%EB%93%9C%EC%8B%9C",
+          "ko": "반드시",
+          "en": "must",
+          "key": "v-a5d09ec5181a04",
+          "src": "assets/vocabulary/3a/u9/v-a5d09ec5181a04.jpg",
+          "alt": "Illustration of 반드시 — must.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%86%90%EC%9E%A1%EC%9D%B4",
+          "ko": "손잡이",
+          "en": "handrail",
+          "key": "v-b2b4fcf679fd9f",
+          "src": "assets/vocabulary/3a/u9/v-b2b4fcf679fd9f.jpg",
+          "alt": "Illustration of 손잡이 — handrail.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8B%A4",
+          "ko": "발생하다",
+          "en": "to occur",
+          "key": "v-471214db545fbf",
+          "src": "assets/vocabulary/3a/u9/v-471214db545fbf.jpg",
+          "alt": "Illustration of 발생하다 — to occur.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%85%B8%EC%95%BD%EC%9E%90",
+          "ko": "노약자",
+          "en": "the elderly and weak",
+          "key": "v-70fd0585a85001",
+          "src": "assets/vocabulary/3a/u9/v-70fd0585a85001.jpg",
+          "alt": "Illustration of 노약자 — the elderly and weak.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B3%B4%ED%98%B8%EC%9E%90",
+          "ko": "보호자",
+          "en": "guardian",
+          "key": "v-9dc8760245a0be",
+          "src": "assets/vocabulary/3a/u9/v-9dc8760245a0be.jpg",
+          "alt": "Illustration of 보호자 — guardian.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A3%BC%EC%9D%98%ED%95%98%EB%8B%A4",
+          "ko": "주의하다",
+          "en": "to be careful",
+          "key": "v-7149c918e2e5e4",
+          "src": "assets/vocabulary/3a/u9/v-7149c918e2e5e4.jpg",
+          "alt": "Illustration of 주의하다 — to be careful.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%9C%A0%EB%AA%A8%EC%B0%A8",
+          "ko": "유모차",
+          "en": "stroller",
+          "key": "v-fca6df797a518d",
+          "src": "assets/vocabulary/3a/u9/v-fca6df797a518d.jpg",
+          "alt": "Illustration of 유모차 — stroller.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A3%BC%EC%9D%98%20%EC%82%AC%ED%95%AD",
+          "ko": "주의 사항",
+          "en": "precaution",
+          "key": "v-1b217985662159",
+          "src": "assets/vocabulary/3a/u9/v-1b217985662159.jpg",
+          "alt": "Illustration of 주의 사항 — precaution.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B3%B5%EB%8F%84",
+          "ko": "복도",
+          "en": "hallway",
+          "key": "v-fb43a93075f013",
+          "src": "assets/vocabulary/3a/u9/v-fb43a93075f013.jpg",
+          "alt": "Illustration of 복도 — hallway.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%AC%B4%EB%8D%A5%EB%8B%A4",
+          "ko": "무덥다",
+          "en": "to be muggy",
+          "key": "v-39f5183b3d5dac",
+          "src": "assets/vocabulary/3a/u9/v-39f5183b3d5dac.jpg",
+          "alt": "Illustration of 무덥다 — to be muggy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%AC%BC%EB%86%80%EC%9D%B4",
+          "ko": "물놀이",
+          "en": "water play",
+          "key": "v-9290003f848f93",
+          "src": "assets/vocabulary/3a/u9/v-9290003f848f93.jpg",
+          "alt": "Illustration of 물놀이 — water play.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A0%84%EB%AC%B8%EA%B0%80",
+          "ko": "전문가",
+          "en": "expert",
+          "key": "v-6fb776aad27e5e",
+          "src": "assets/vocabulary/3a/u9/v-6fb776aad27e5e.jpg",
+          "alt": "Illustration of 전문가 — expert.",
+          "status": "ready",
+          "reuseFrom": "4a-u4-hard-%EC%A0%84%EB%AC%B8%EA%B0%80",
+          "sourceAsset": "assets/vocabulary/4a/u4/v-6fb776aad27e5e.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%97%AC%EB%A6%84%EC%B2%A0",
+          "ko": "여름철",
+          "en": "summertime",
+          "key": "v-c67b2bc42f29ad",
+          "src": "assets/vocabulary/3a/u9/v-c67b2bc42f29ad.jpg",
+          "alt": "Illustration of 여름철 — summertime.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "ko": "예방하다",
+          "en": "to prevent",
+          "key": "v-49e592c5891b7a",
+          "src": "assets/vocabulary/3a/u9/v-49e592c5891b7a.jpg",
+          "alt": "Illustration of 예방하다 — to prevent.",
+          "status": "ready",
+          "reuseFrom": "4a-u2-hard-%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u2/v-49e592c5891b7a.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A0%81%EC%8B%9C%EB%8B%A4",
+          "ko": "적시다",
+          "en": "to wet",
+          "key": "v-acebc5065605a4",
+          "src": "assets/vocabulary/3a/u9/v-acebc5065605a4.jpg",
+          "alt": "Illustration of 적시다 — to wet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A0%88%EB%8C%80%EB%A1%9C",
+          "ko": "절대로",
+          "en": "never",
+          "key": "v-8c96f1e4103433",
+          "src": "assets/vocabulary/3a/u9/v-8c96f1e4103433.jpg",
+          "alt": "Illustration of 절대로 — never.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%9C%84%ED%97%98%ED%95%98%EB%8B%A4",
+          "ko": "위험하다",
+          "en": "to be dangerous",
+          "key": "v-d0582911db89a8",
+          "src": "assets/vocabulary/3a/u9/v-d0582911db89a8.jpg",
+          "alt": "Illustration of 위험하다 — to be dangerous.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B0%9C%EA%B2%AC%ED%95%98%EB%8B%A4",
+          "ko": "발견하다",
+          "en": "to discover",
+          "key": "v-d60f9bcf864c76",
+          "src": "assets/vocabulary/3a/u9/v-d60f9bcf864c76.jpg",
+          "alt": "Illustration of 발견하다 — to discover.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EA%B5%AC%EC%A1%B0%ED%95%98%EB%8B%A4",
+          "ko": "구조하다",
+          "en": "to rescue",
+          "key": "v-28bedc2d67ae00",
+          "src": "assets/vocabulary/3a/u9/v-28bedc2d67ae00.jpg",
+          "alt": "Illustration of 구조하다 — to rescue.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A3%BC%EC%9C%84",
+          "ko": "주위",
+          "en": "surroundings",
+          "key": "v-1f26871b3077cb",
+          "src": "assets/vocabulary/3a/u9/v-1f26871b3077cb.jpg",
+          "alt": "Illustration of 주위 — surroundings.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%ED%8A%9C%EB%B8%8C",
+          "ko": "튜브",
+          "en": "tube",
+          "key": "v-d8eca19b271d27",
+          "src": "assets/vocabulary/3a/u9/v-d8eca19b271d27.jpg",
+          "alt": "Illustration of 튜브 — tube.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%A7%89%EB%8C%80%EA%B8%B0",
+          "ko": "막대기",
+          "en": "stick",
+          "key": "v-4e9424962df659",
+          "src": "assets/vocabulary/3a/u9/v-4e9424962df659.jpg",
+          "alt": "Illustration of 막대기 — stick.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%8F%84%EB%82%9C%EC%9D%84%20%EB%8B%B9%ED%95%98%EB%8B%A4",
+          "ko": "도난을 당하다",
+          "en": "to be robbed",
+          "key": "v-0e39cc58ff3c1f",
+          "src": "assets/vocabulary/3a/u9/v-0e39cc58ff3c1f.jpg",
+          "alt": "Illustration of 도난을 당하다 — to be robbed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%8F%8C%EB%A0%A4%EC%A3%BC%EB%8B%A4",
+          "ko": "돌려주다",
+          "en": "to return",
+          "key": "v-c868b748965507",
+          "src": "assets/vocabulary/3a/u9/v-c868b748965507.jpg",
+          "alt": "Illustration of 돌려주다 — to return.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%8F%99%EA%B7%B8%EB%9D%BC%EB%AF%B8",
+          "ko": "동그라미",
+          "en": "circle",
+          "key": "v-b0010e7914fa55",
+          "src": "assets/vocabulary/3a/u9/v-b0010e7914fa55.jpg",
+          "alt": "Illustration of 동그라미 — circle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%ED%8F%89%ED%8F%89%ED%95%98%EB%8B%A4",
+          "ko": "평평하다",
+          "en": "to be flat",
+          "key": "v-cfbd5b2c3a7e7a",
+          "src": "assets/vocabulary/3a/u9/v-cfbd5b2c3a7e7a.jpg",
+          "alt": "Illustration of 평평하다 — to be flat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%8B%A0%EA%B3%A0%ED%95%98%EB%8B%A4",
+          "ko": "신고하다",
+          "en": "to report",
+          "key": "v-7c83d48aa64157",
+          "src": "assets/vocabulary/3a/u9/v-7c83d48aa64157.jpg",
+          "alt": "Illustration of 신고하다 — to report.",
+          "status": "ready",
+          "reuseFrom": "3a-u3-hard-%EC%8B%A0%EA%B3%A0%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/3a/u3/v-7c83d48aa64157.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%84%B8%EB%AA%A8",
+          "ko": "세모",
+          "en": "triangle",
+          "key": "v-d1dc40f8775ed3",
+          "src": "assets/vocabulary/3a/u9/v-d1dc40f8775ed3.jpg",
+          "alt": "Illustration of 세모 — triangle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%91%A5%EA%B8%80%EB%8B%A4",
+          "ko": "둥글다",
+          "en": "to be round",
+          "key": "v-e0e3c2a294ee38",
+          "src": "assets/vocabulary/3a/u9/v-e0e3c2a294ee38.jpg",
+          "alt": "Illustration of 둥글다 — to be round.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%94%B1%EB%94%B1%ED%95%98%EB%8B%A4",
+          "ko": "딱딱하다",
+          "en": "to be hard",
+          "key": "v-b9299cd9761826",
+          "src": "assets/vocabulary/3a/u9/v-b9299cd9761826.jpg",
+          "alt": "Illustration of 딱딱하다 — to be hard.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%B6%84%EC%8B%A4%ED%95%98%EB%8B%A4",
+          "ko": "분실하다",
+          "en": "to lose",
+          "key": "v-dcecb77556a2b3",
+          "src": "assets/vocabulary/3a/u9/v-dcecb77556a2b3.jpg",
+          "alt": "Illustration of 분실하다 — to lose.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%84%A4%EB%AA%A8",
+          "ko": "네모",
+          "en": "square",
+          "key": "v-233eab80993089",
+          "src": "assets/vocabulary/3a/u9/v-233eab80993089.jpg",
+          "alt": "Illustration of 네모 — square.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%BE%B0%EC%A1%B1%ED%95%98%EB%8B%A4",
+          "ko": "뾰족하다",
+          "en": "to be sharp",
+          "key": "v-a70a0951540962",
+          "src": "assets/vocabulary/3a/u9/v-a70a0951540962.jpg",
+          "alt": "Illustration of 뾰족하다 — to be sharp.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EA%B1%B0%EC%B9%A0%EB%8B%A4",
+          "ko": "거칠다",
+          "en": "to be rough",
+          "key": "v-b2defdf253348f",
+          "src": "assets/vocabulary/3a/u9/v-b2defdf253348f.jpg",
+          "alt": "Illustration of 거칠다 — to be rough.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%B3%B4%EA%B4%80%ED%95%98%EB%8B%A4",
+          "ko": "보관하다",
+          "en": "to store",
+          "key": "v-a53598f9fc8a48",
+          "src": "assets/vocabulary/3a/u9/v-a53598f9fc8a48.jpg",
+          "alt": "Illustration of 보관하다 — to store.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%A7%88%EB%A6%84%EB%AA%A8",
+          "ko": "마름모",
+          "en": "rhombus",
+          "key": "v-fa162c28ccae69",
+          "src": "assets/vocabulary/3a/u9/v-fa162c28ccae69.jpg",
+          "alt": "Illustration of 마름모 — rhombus.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EC%9A%B8%ED%89%81%EB%B6%88%ED%89%81%ED%95%98%EB%8B%A4",
+          "ko": "울퉁불퉁하다",
+          "en": "to be bumpy",
+          "key": "v-cde168feef447e",
+          "src": "assets/vocabulary/3a/u9/v-cde168feef447e.jpg",
+          "alt": "Illustration of 울퉁불퉁하다 — to be bumpy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-standard-%EB%A7%A4%EB%81%84%EB%9F%BD%EB%8B%A4",
+          "ko": "매끄럽다",
+          "en": "to be smooth",
+          "key": "v-6516a3ba8804aa",
+          "src": "assets/vocabulary/3a/u9/v-6516a3ba8804aa.jpg",
+          "alt": "Illustration of 매끄럽다 — to be smooth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A7%9C%EB%A6%AC",
+          "ko": "짜리",
+          "en": "counter for something of such a number/amount",
+          "key": "v-9cec820842643b",
+          "src": "assets/vocabulary/3a/u9/v-9cec820842643b.jpg",
+          "alt": "Illustration of 짜리 — counter for something of such a number/amount.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%8B%9C%EA%B3%97%EC%A4%84",
+          "ko": "시곗줄",
+          "en": "watch strap",
+          "key": "v-7b61534ecff83e",
+          "src": "assets/vocabulary/3a/u9/v-7b61534ecff83e.jpg",
+          "alt": "Illustration of 시곗줄 — watch strap.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%8B%AC%EB%A6%AC%EB%8B%A4",
+          "ko": "달리다",
+          "en": "to be hung",
+          "key": "v-553013d4d2c54f",
+          "src": "assets/vocabulary/3a/u9/v-553013d4d2c54f.jpg",
+          "alt": "Illustration of 달리다 — to be hung.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%ED%9C%B4%EA%B2%8C%EC%8B%A4",
+          "ko": "휴게실",
+          "en": "lounge",
+          "key": "v-18e1a480685b41",
+          "src": "assets/vocabulary/3a/u9/v-18e1a480685b41.jpg",
+          "alt": "Illustration of 휴게실 — lounge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%B2%9C",
+          "ko": "천",
+          "en": "cloth",
+          "key": "v-73f3afe4b5ebb9",
+          "src": "assets/vocabulary/3a/u9/v-73f3afe4b5ebb9.jpg",
+          "alt": "Illustration of 천 — cloth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%84%B8%EC%9A%B0%EB%8B%A4",
+          "ko": "세우다",
+          "en": "to stand",
+          "key": "v-0aed8bef4598c5",
+          "src": "assets/vocabulary/3a/u9/v-0aed8bef4598c5.jpg",
+          "alt": "Illustration of 세우다 — to stand.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A3%BC%EB%A8%B9",
+          "ko": "주먹",
+          "en": "fist",
+          "key": "v-e07571fda64e3e",
+          "src": "assets/vocabulary/3a/u9/v-e07571fda64e3e.jpg",
+          "alt": "Illustration of 주먹 — fist.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%93%B1",
+          "ko": "등",
+          "en": "light",
+          "key": "v-a9cc58284529ae",
+          "src": "assets/vocabulary/3a/u9/v-a9cc58284529ae.jpg",
+          "alt": "Illustration of 등 — light.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B0%94%EA%B5%AC%EB%8B%88",
+          "ko": "바구니",
+          "en": "basket",
+          "key": "v-3ca8ff6d560867",
+          "src": "assets/vocabulary/3a/u9/v-3ca8ff6d560867.jpg",
+          "alt": "Illustration of 바구니 — basket.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%8F%8C%EB%A0%A4%EB%B0%9B%EB%8B%A4",
+          "ko": "돌려받다",
+          "en": "to recover",
+          "key": "v-696535e9e98338",
+          "src": "assets/vocabulary/3a/u9/v-696535e9e98338.jpg",
+          "alt": "Illustration of 돌려받다 — to recover.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%ED%95%84%EB%A6%84",
+          "ko": "필름",
+          "en": "film",
+          "key": "v-de9b647f80af78",
+          "src": "assets/vocabulary/3a/u9/v-de9b647f80af78.jpg",
+          "alt": "Illustration of 필름 — film.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%A7%A8",
+          "ko": "맨",
+          "en": "very",
+          "key": "v-100c2ed9ef0236",
+          "src": "assets/vocabulary/3a/u9/v-100c2ed9ef0236.jpg",
+          "alt": "Illustration of 맨 — very.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%9D%80%EC%83%89",
+          "ko": "은색",
+          "en": "silver",
+          "key": "v-4dafbe8ddf3554",
+          "src": "assets/vocabulary/3a/u9/v-4dafbe8ddf3554.jpg",
+          "alt": "Illustration of 은색 — silver.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%A0%8C%EC%A6%88",
+          "ko": "렌즈",
+          "en": "lens",
+          "key": "v-6abe356cfd4f28",
+          "src": "assets/vocabulary/3a/u9/v-6abe356cfd4f28.jpg",
+          "alt": "Illustration of 렌즈 — lens.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%81%88",
+          "ko": "끈",
+          "en": "strap",
+          "key": "v-d3cf1069746d06",
+          "src": "assets/vocabulary/3a/u9/v-d3cf1069746d06.jpg",
+          "alt": "Illustration of 끈 — strap.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%86%8C%EC%A4%91%ED%95%98%EB%8B%A4",
+          "ko": "소중하다",
+          "en": "to be precious",
+          "key": "v-849a8bcaee2193",
+          "src": "assets/vocabulary/3a/u9/v-849a8bcaee2193.jpg",
+          "alt": "Illustration of 소중하다 — to be precious.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%AA%85%ED%95%A8",
+          "ko": "명함",
+          "en": "business card",
+          "key": "v-2350595dfa11b4",
+          "src": "assets/vocabulary/3a/u9/v-2350595dfa11b4.jpg",
+          "alt": "Illustration of 명함 — business card.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%8D%B0%EB%8B%A4",
+          "ko": "데다",
+          "en": "to be burned",
+          "key": "v-d118dad5c65729",
+          "src": "assets/vocabulary/3a/u9/v-d118dad5c65729.jpg",
+          "alt": "Illustration of 데다 — to be burned.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EA%B5%AC%EB%AA%85%EC%A1%B0%EB%81%BC",
+          "ko": "구명조끼",
+          "en": "life jacket",
+          "key": "v-2810bdfb8fc25a",
+          "src": "assets/vocabulary/3a/u9/v-2810bdfb8fc25a.jpg",
+          "alt": "Illustration of 구명조끼 — life jacket.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%83%81%EC%B2%98",
+          "ko": "상처",
+          "en": "wound",
+          "key": "v-f2735dd082ade6",
+          "src": "assets/vocabulary/3a/u9/v-f2735dd082ade6.jpg",
+          "alt": "Illustration of 상처 — wound.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B0%94%EB%8A%98",
+          "ko": "바늘",
+          "en": "needle",
+          "key": "v-8e9b6f9e761700",
+          "src": "assets/vocabulary/3a/u9/v-8e9b6f9e761700.jpg",
+          "alt": "Illustration of 바늘 — needle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%95%84%EC%9D%B4%EC%8A%A4%EC%BB%A4%ED%94%BC",
+          "ko": "아이스커피",
+          "en": "iced coffee",
+          "key": "v-54e5109a6f2743",
+          "src": "assets/vocabulary/3a/u9/v-54e5109a6f2743.jpg",
+          "alt": "Illustration of 아이스커피 — iced coffee.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%ED%9C%B4%EA%B0%95",
+          "ko": "휴강",
+          "en": "canceled lecture",
+          "key": "v-9f48668b99d173",
+          "src": "assets/vocabulary/3a/u9/v-9f48668b99d173.jpg",
+          "alt": "Illustration of 휴강 — canceled lecture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B6%88%EA%BD%83%20%EC%B6%95%EC%A0%9C",
+          "ko": "불꽃 축제",
+          "en": "firework festival",
+          "key": "v-33ee062ad3909c",
+          "src": "assets/vocabulary/3a/u9/v-33ee062ad3909c.jpg",
+          "alt": "Illustration of 불꽃 축제 — firework festival.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%95%BC%EB%8B%A8%EB%A7%9E%EB%8B%A4",
+          "ko": "야단맞다",
+          "en": "to be scolded",
+          "key": "v-08c75d9719a63c",
+          "src": "assets/vocabulary/3a/u9/v-08c75d9719a63c.jpg",
+          "alt": "Illustration of 야단맞다 — to be scolded.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%86%90%EC%9D%84%20%EB%B2%A0%EC%9D%B4%EB%8B%A4",
+          "ko": "손을 베이다",
+          "en": "to cut one's hand",
+          "key": "v-5616af973f083d",
+          "src": "assets/vocabulary/3a/u9/v-5616af973f083d.jpg",
+          "alt": "Illustration of 손을 베이다 — to cut one's hand.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A5%90%EA%B0%80%20%EB%82%98%EB%8B%A4",
+          "ko": "쥐가 나다",
+          "en": "to have a muscle cramp",
+          "key": "v-30df1f1e2e02cf",
+          "src": "assets/vocabulary/3a/u9/v-30df1f1e2e02cf.jpg",
+          "alt": "Illustration of 쥐가 나다 — to have a muscle cramp.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%9A%B4%EC%9D%B4%20%EB%82%98%EC%81%98%EB%8B%A4",
+          "ko": "운이 나쁘다",
+          "en": "to be unlucky",
+          "key": "v-41f491fecbab36",
+          "src": "assets/vocabulary/3a/u9/v-41f491fecbab36.jpg",
+          "alt": "Illustration of 운이 나쁘다 — to be unlucky.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B0%94%EC%9C%84",
+          "ko": "바위",
+          "en": "boulder",
+          "key": "v-ac3e37d1954664",
+          "src": "assets/vocabulary/3a/u9/v-ac3e37d1954664.jpg",
+          "alt": "Illustration of 바위 — boulder.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%95%94%EB%B2%BD%20%EB%93%B1%EB%B0%98",
+          "ko": "암벽 등반",
+          "en": "rock climbing",
+          "key": "v-f29fed778692b3",
+          "src": "assets/vocabulary/3a/u9/v-f29fed778692b3.jpg",
+          "alt": "Illustration of 암벽 등반 — rock climbing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%9F%81%EB%B0%98",
+          "ko": "쟁반",
+          "en": "tray",
+          "key": "v-98406a670f3ee1",
+          "src": "assets/vocabulary/3a/u9/v-98406a670f3ee1.jpg",
+          "alt": "Illustration of 쟁반 — tray.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%86%9C%EC%82%AC%ED%83%95",
+          "ko": "솜사탕",
+          "en": "cotton candy",
+          "key": "v-bc982fda8257cb",
+          "src": "assets/vocabulary/3a/u9/v-bc982fda8257cb.jpg",
+          "alt": "Illustration of 솜사탕 — cotton candy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%88%98%EC%B2%A9",
+          "ko": "수첩",
+          "en": "notebook",
+          "key": "v-08ddef745768b0",
+          "src": "assets/vocabulary/3a/u9/v-08ddef745768b0.jpg",
+          "alt": "Illustration of 수첩 — notebook.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%84%B8%EC%A2%85%20%EB%8C%80%EC%99%95",
+          "ko": "세종 대왕",
+          "en": "King Sejong the Great",
+          "key": "v-b10a9652f89e8d",
+          "src": "assets/vocabulary/3a/u9/v-b10a9652f89e8d.jpg",
+          "alt": "Illustration of 세종 대왕 — King Sejong the Great.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%ED%94%BC%EB%9D%BC%EB%AF%B8%EB%93%9C",
+          "ko": "피라미드",
+          "en": "pyramid",
+          "key": "v-62f0bde620390c",
+          "src": "assets/vocabulary/3a/u9/v-62f0bde620390c.jpg",
+          "alt": "Illustration of 피라미드 — pyramid.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%93%B1%EC%82%B0%EA%B0%9D",
+          "ko": "등산객",
+          "en": "hiker",
+          "key": "v-b7f111b4c8b887",
+          "src": "assets/vocabulary/3a/u9/v-b7f111b4c8b887.jpg",
+          "alt": "Illustration of 등산객 — hiker.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B4%84%EC%B2%A0",
+          "ko": "봄철",
+          "en": "spring season",
+          "key": "v-89e20ce7bfa8e2",
+          "src": "assets/vocabulary/3a/u9/v-89e20ce7bfa8e2.jpg",
+          "alt": "Illustration of 봄철 — spring season.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%ED%95%B4%EA%B0%80%20%EC%A7%80%EB%8B%A4",
+          "ko": "해가 지다",
+          "en": "sun sets",
+          "key": "v-7a259a008b5248",
+          "src": "assets/vocabulary/3a/u9/v-7a259a008b5248.jpg",
+          "alt": "Illustration of 해가 지다 — sun sets.",
+          "status": "ready",
+          "reuseFrom": "4a-u5-standard-%ED%95%B4%EA%B0%80%20%EC%A7%80%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u5/v-7a259a008b5248.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%88%88%EC%9D%B4%20%EB%85%B9%EB%8B%A4",
+          "ko": "눈이 녹다",
+          "en": "snow melts",
+          "key": "v-b7dcbc61328eb9",
+          "src": "assets/vocabulary/3a/u9/v-b7dcbc61328eb9.jpg",
+          "alt": "Illustration of 눈이 녹다 — snow melts.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%93%B1%EC%82%B0%EB%A1%9C",
+          "ko": "등산로",
+          "en": "hiking trail",
+          "key": "v-b06664fb8afe11",
+          "src": "assets/vocabulary/3a/u9/v-b06664fb8afe11.jpg",
+          "alt": "Illustration of 등산로 — hiking trail.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B6%80%EC%83%81",
+          "ko": "부상",
+          "en": "injury",
+          "key": "v-58c137da59ed55",
+          "src": "assets/vocabulary/3a/u9/v-58c137da59ed55.jpg",
+          "alt": "Illustration of 부상 — injury.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%9C%A8%EA%B0%9C%EC%A7%88",
+          "ko": "뜨개질",
+          "en": "knitting",
+          "key": "v-7dd6b74520a044",
+          "src": "assets/vocabulary/3a/u9/v-7dd6b74520a044.jpg",
+          "alt": "Illustration of 뜨개질 — knitting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%88%98%EC%84%B8%EB%AF%B8",
+          "ko": "수세미",
+          "en": "sponge",
+          "key": "v-ec099dcefc142c",
+          "src": "assets/vocabulary/3a/u9/v-ec099dcefc142c.jpg",
+          "alt": "Illustration of 수세미 — sponge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EC%A1%B0%EB%A6%BD%ED%95%98%EB%8B%A4",
+          "ko": "조립하다",
+          "en": "to assemble",
+          "key": "v-f14e4168ecce85",
+          "src": "assets/vocabulary/3a/u9/v-f14e4168ecce85.jpg",
+          "alt": "Illustration of 조립하다 — to assemble.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%B3%B4%EB%A6%84",
+          "ko": "보름",
+          "en": "fifteen days/15th day of the lunar calendar",
+          "key": "v-8316354542470a",
+          "src": "assets/vocabulary/3a/u9/v-8316354542470a.jpg",
+          "alt": "Illustration of 보름 — fifteen days/15th day of the lunar calendar.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EB%8C%80%EC%9D%B8%20%EA%B4%80%EA%B3%84%EA%B0%80%20%EC%9B%90%EB%A7%8C%ED%95%98%EB%8B%A4",
+          "ko": "대인 관계가 원만하다",
+          "en": "to have good interpersonal relationships",
+          "key": "v-7978db17838de1",
+          "src": "assets/vocabulary/3a/u9/v-7978db17838de1.jpg",
+          "alt": "Illustration of 대인 관계가 원만하다 — to have good interpersonal relationships.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u9-hard-%EA%B3%BC%EC%9E%A5",
+          "ko": "과장",
+          "en": "manager",
+          "key": "v-44aedf9413f725",
+          "src": "assets/vocabulary/3a/u9/v-44aedf9413f725.jpg",
+          "alt": "Illustration of 과장 — manager.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
