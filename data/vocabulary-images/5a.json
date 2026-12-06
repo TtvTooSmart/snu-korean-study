@@ -1,0 +1,1268 @@
+{
+  "version": 1,
+  "book": "5a",
+  "chapters": [
+    {
+      "version": 1,
+      "book": "5a",
+      "unit": 1,
+      "title": "건강한 삶",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "5a-u1-standard-%EA%B3%A0%ED%98%88%EC%95%95%EC%9D%84%20%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "ko": "고혈압을 예방하다",
+          "en": "to prevent high blood pressure",
+          "key": "v-8ed053da6e2c28",
+          "src": "assets/vocabulary/5a/u1/v-8ed053da6e2c28.jpg",
+          "alt": "Illustration of 고혈압을 예방하다 — to prevent high blood pressure.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EA%B7%A0%ED%98%95%20%EC%9E%A1%ED%9E%8C%20%EC%8B%9D%EC%82%AC%EB%A5%BC%20%ED%95%98%EB%8B%A4",
+          "ko": "균형 잡힌 식사를 하다",
+          "en": "to have a balanced diet",
+          "key": "v-e815f4855ca7b7",
+          "src": "assets/vocabulary/5a/u1/v-e815f4855ca7b7.jpg",
+          "alt": "Illustration of 균형 잡힌 식사를 하다 — to have a balanced diet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%81%BC%EB%8B%88%EB%A5%BC%20%EA%B1%B0%EB%A5%B4%EB%8B%A4",
+          "ko": "끼니를 거르다",
+          "en": "to skip a meal",
+          "key": "v-74c64bb1597bc3",
+          "src": "assets/vocabulary/5a/u1/v-74c64bb1597bc3.jpg",
+          "alt": "Illustration of 끼니를 거르다 — to skip a meal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%85%B8%ED%99%94%EB%A5%BC%20%EB%B0%A9%EC%A7%80%ED%95%98%EB%8B%A4",
+          "ko": "노화를 방지하다",
+          "en": "to prevent aging",
+          "key": "v-4dc21c37bab2e3",
+          "src": "assets/vocabulary/5a/u1/v-4dc21c37bab2e3.jpg",
+          "alt": "Illustration of 노화를 방지하다 — to prevent aging.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%8B%A8%EB%B0%B1%EC%A7%88",
+          "ko": "단백질",
+          "en": "protein",
+          "key": "v-fc55cd11b5f614",
+          "src": "assets/vocabulary/5a/u1/v-fc55cd11b5f614.jpg",
+          "alt": "Illustration of 단백질 — protein.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%8B%B9%EB%87%A8%EB%A5%BC%20%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "ko": "당뇨를 예방하다",
+          "en": "to prevent diabetes",
+          "key": "v-1f44bcfb437774",
+          "src": "assets/vocabulary/5a/u1/v-1f44bcfb437774.jpg",
+          "alt": "Illustration of 당뇨를 예방하다 — to prevent diabetes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%A7%8C%EC%84%B1%20%EC%A7%88%ED%99%98%EC%97%90%20%EA%B1%B8%EB%A6%AC%EB%8B%A4",
+          "ko": "만성 질환에 걸리다",
+          "en": "to contract a chronic illness",
+          "key": "v-ff646f9cc7cb8e",
+          "src": "assets/vocabulary/5a/u1/v-ff646f9cc7cb8e.jpg",
+          "alt": "Illustration of 만성 질환에 걸리다 — to contract a chronic illness.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%A9%B4%EC%97%AD%EB%A0%A5%EC%9D%84%20%ED%82%A4%EC%9A%B0%EB%8B%A4",
+          "ko": "면역력을 키우다",
+          "en": "to strengthen immunity",
+          "key": "v-adbcbb4e8dccc4",
+          "src": "assets/vocabulary/5a/u1/v-adbcbb4e8dccc4.jpg",
+          "alt": "Illustration of 면역력을 키우다 — to strengthen immunity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%AC%B4%EA%B8%B0%EC%A7%88",
+          "ko": "무기질",
+          "en": "minerals",
+          "key": "v-86223abb4114bc",
+          "src": "assets/vocabulary/5a/u1/v-86223abb4114bc.jpg",
+          "alt": "Illustration of 무기질 — minerals.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%B9%84%ED%83%80%EB%AF%BC",
+          "ko": "비타민",
+          "en": "vitamin",
+          "key": "v-745a2f97cebb36",
+          "src": "assets/vocabulary/5a/u1/v-745a2f97cebb36.jpg",
+          "alt": "Illustration of 비타민 — vitamin.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%B9%88%ED%98%88%EC%9D%84%20%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "ko": "빈혈을 예방하다",
+          "en": "to prevent anemia",
+          "key": "v-2843f0a6518fd8",
+          "src": "assets/vocabulary/5a/u1/v-2843f0a6518fd8.jpg",
+          "alt": "Illustration of 빈혈을 예방하다 — to prevent anemia.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%98%81%EC%96%91%20%EB%B6%88%EA%B7%A0%ED%98%95%20%EC%83%81%ED%83%9C%EA%B0%80%20%EB%90%98%EB%8B%A4",
+          "ko": "영양 불균형 상태가 되다",
+          "en": "to be nutritionally imbalanced",
+          "key": "v-9d84eb182b6159",
+          "src": "assets/vocabulary/5a/u1/v-9d84eb182b6159.jpg",
+          "alt": "Illustration of 영양 불균형 상태가 되다 — to be nutritionally imbalanced.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%98%81%EC%96%91%EC%9D%B4%20%ED%92%8D%EB%B6%80%ED%95%98%EB%8B%A4",
+          "ko": "영양이 풍부하다",
+          "en": "to be nutrient rich",
+          "key": "v-c54b3b0237b5a0",
+          "src": "assets/vocabulary/5a/u1/v-c54b3b0237b5a0.jpg",
+          "alt": "Illustration of 영양이 풍부하다 — to be nutrient rich.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%A7%80%EB%B0%A9",
+          "ko": "지방",
+          "en": "fat",
+          "key": "v-d13ae2ce487f83",
+          "src": "assets/vocabulary/5a/u1/v-d13ae2ce487f83.jpg",
+          "alt": "Illustration of 지방 — fat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%A7%88%EB%B3%91%EC%97%90%20%EA%B1%B8%EB%A6%AC%EB%8B%A4",
+          "ko": "질병에 걸리다",
+          "en": "to contract a disease",
+          "key": "v-22e6536e41c3d9",
+          "src": "assets/vocabulary/5a/u1/v-22e6536e41c3d9.jpg",
+          "alt": "Illustration of 질병에 걸리다 — to contract a disease.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%B2%A0%EB%B6%84",
+          "ko": "철분",
+          "en": "iron",
+          "key": "v-5517ac05972cf4",
+          "src": "assets/vocabulary/5a/u1/v-5517ac05972cf4.jpg",
+          "alt": "Illustration of 철분 — iron.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%B9%BC%EC%8A%98",
+          "ko": "칼슘",
+          "en": "calcium",
+          "key": "v-58eca0e4d1ebf9",
+          "src": "assets/vocabulary/5a/u1/v-58eca0e4d1ebf9.jpg",
+          "alt": "Illustration of 칼슘 — calcium.",
+          "status": "ready",
+          "reuseFrom": "4a-u7-hard-%EC%B9%BC%EC%8A%98",
+          "sourceAsset": "assets/vocabulary/4a/u7/v-58eca0e4d1ebf9.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%ED%83%84%EC%88%98%ED%99%94%EB%AC%BC",
+          "ko": "탄수화물",
+          "en": "carbohydrate",
+          "key": "v-2f7d1cbebaefea",
+          "src": "assets/vocabulary/5a/u1/v-2f7d1cbebaefea.jpg",
+          "alt": "Illustration of 탄수화물 — carbohydrate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%ED%94%BC%EB%A1%9C%EB%A5%BC%20%ED%95%B4%EC%86%8C%ED%95%98%EB%8B%A4",
+          "ko": "피로를 해소하다",
+          "en": "to relieve one's fatigue",
+          "key": "v-9bfd2a629bea30",
+          "src": "assets/vocabulary/5a/u1/v-9bfd2a629bea30.jpg",
+          "alt": "Illustration of 피로를 해소하다 — to relieve one's fatigue.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%ED%98%88%EC%95%A1%20%EC%88%9C%ED%99%98%EC%9D%B4%20%EC%9E%98%EB%90%98%EB%8B%A4",
+          "ko": "혈액 순환이 잘되다",
+          "en": "to have good blood circulation",
+          "key": "v-ce6c1ee48fc4bf",
+          "src": "assets/vocabulary/5a/u1/v-ce6c1ee48fc4bf.jpg",
+          "alt": "Illustration of 혈액 순환이 잘되다 — to have good blood circulation.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B0%81%EC%A2%85",
+          "ko": "각종",
+          "en": "all kinds",
+          "key": "v-5830b7d9e82c2d",
+          "src": "assets/vocabulary/5a/u1/v-5830b7d9e82c2d.jpg",
+          "alt": "Illustration of 각종 — all kinds.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B3%A0%EB%8B%A8%EB%B0%B1",
+          "ko": "고단백",
+          "en": "high-protein",
+          "key": "v-ec3306b127f937",
+          "src": "assets/vocabulary/5a/u1/v-ec3306b127f937.jpg",
+          "alt": "Illustration of 고단백 — high-protein.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%8F%8C%EC%95%84%EB%B3%B4%EB%8B%A4",
+          "ko": "돌아보다",
+          "en": "to look back",
+          "key": "v-1038c750d19d32",
+          "src": "assets/vocabulary/5a/u1/v-1038c750d19d32.jpg",
+          "alt": "Illustration of 돌아보다 — to look back.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%95%8C%EC%9A%B0%EB%8B%A4",
+          "ko": "때우다",
+          "en": "to substitute (a meal with)",
+          "key": "v-9b74149f0d8535",
+          "src": "assets/vocabulary/5a/u1/v-9b74149f0d8535-v2.jpg",
+          "alt": "Illustration of 때우다 — to substitute (a meal with).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%A7%A4%EC%B6%9C",
+          "ko": "매출",
+          "en": "sales",
+          "key": "v-f4337a3ccf76bb",
+          "src": "assets/vocabulary/5a/u1/v-f4337a3ccf76bb.jpg",
+          "alt": "Illustration of 매출 — sales.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%84%AD%EC%B7%A8%EB%9F%89",
+          "ko": "섭취량",
+          "en": "intake amount",
+          "key": "v-2dc6424bdc713d",
+          "src": "assets/vocabulary/5a/u1/v-2dc6424bdc713d.jpg",
+          "alt": "Illustration of 섭취량 — intake amount.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%8B%9D%EC%8A%B5%EA%B4%80",
+          "ko": "식습관",
+          "en": "eating habit",
+          "key": "v-502eb41a6c74d5",
+          "src": "assets/vocabulary/5a/u1/v-502eb41a6c74d5.jpg",
+          "alt": "Illustration of 식습관 — eating habit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%98%81%EC%96%91%EC%86%8C",
+          "ko": "영양소",
+          "en": "nutrient",
+          "key": "v-7b1d5e3909c19b",
+          "src": "assets/vocabulary/5a/u1/v-7b1d5e3909c19b.jpg",
+          "alt": "Illustration of 영양소 — nutrient.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%9C%A0%EC%9A%A9%ED%95%98%EB%8B%A4",
+          "ko": "유용하다",
+          "en": "to be useful",
+          "key": "v-ca399dda6a5c3b",
+          "src": "assets/vocabulary/5a/u1/v-ca399dda6a5c3b.jpg",
+          "alt": "Illustration of 유용하다 — to be useful.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%A0%80%EC%97%B4%EB%9F%89",
+          "ko": "저열량",
+          "en": "low-calorie",
+          "key": "v-039ea730f79454",
+          "src": "assets/vocabulary/5a/u1/v-039ea730f79454.jpg",
+          "alt": "Illustration of 저열량 — low-calorie.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%A0%80%ED%83%84%EC%88%98%ED%99%94%EB%AC%BC",
+          "ko": "저탄수화물",
+          "en": "low-carbohydrate",
+          "key": "v-3118aea0cb98ea",
+          "src": "assets/vocabulary/5a/u1/v-3118aea0cb98ea.jpg",
+          "alt": "Illustration of 저탄수화물 — low-carbohydrate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%A6%89%EC%84%9D%EC%8B%9D%ED%92%88",
+          "ko": "즉석식품",
+          "en": "instant food",
+          "key": "v-cea4634778bbc7",
+          "src": "assets/vocabulary/5a/u1/v-cea4634778bbc7.jpg",
+          "alt": "Illustration of 즉석식품 — instant food.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%A7%80%EC%86%8D%EB%90%98%EB%8B%A4",
+          "ko": "지속되다",
+          "en": "to continue",
+          "key": "v-c22890485a3cec",
+          "src": "assets/vocabulary/5a/u1/v-c22890485a3cec.jpg",
+          "alt": "Illustration of 지속되다 — to continue.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%8C%A8%EC%8A%A4%ED%8A%B8%ED%91%B8%EB%93%9C",
+          "ko": "패스트푸드",
+          "en": "fast food",
+          "key": "v-bb426991bb1c1c",
+          "src": "assets/vocabulary/5a/u1/v-bb426991bb1c1c-v2.jpg",
+          "alt": "Illustration of 패스트푸드 — fast food.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%95%84%EC%9A%94%EB%9F%89",
+          "ko": "필요량",
+          "en": "required amount",
+          "key": "v-195c0a4680b842",
+          "src": "assets/vocabulary/5a/u1/v-195c0a4680b842.jpg",
+          "alt": "Illustration of 필요량 — required amount.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B0%80%EB%9D%BC%EC%95%84%EA%B2%8C",
+          "ko": "가라아게",
+          "en": "karaage (deep-fried food)",
+          "key": "v-e6c350c8584e65",
+          "src": "assets/vocabulary/5a/u1/v-e6c350c8584e65.jpg",
+          "alt": "Illustration of 가라아게 — karaage (deep-fried food).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B7%80%EB%A6%AC",
+          "ko": "귀리",
+          "en": "oat",
+          "key": "v-a8bc92b02195dc",
+          "src": "assets/vocabulary/5a/u1/v-a8bc92b02195dc.jpg",
+          "alt": "Illustration of 귀리 — oat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B8%B0%EC%9A%B4%EC%9D%84%20%EB%B6%81%EB%8F%8B%EC%9A%B0%EB%8B%A4",
+          "ko": "기운을 북돋우다",
+          "en": "to cheer up",
+          "key": "v-5f3ee17480592a",
+          "src": "assets/vocabulary/5a/u1/v-5f3ee17480592a.jpg",
+          "alt": "Illustration of 기운을 북돋우다 — to cheer up.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%8C%80%EC%B6%94",
+          "ko": "대추",
+          "en": "jujube",
+          "key": "v-19c30633e68e7a",
+          "src": "assets/vocabulary/5a/u1/v-19c30633e68e7a.jpg",
+          "alt": "Illustration of 대추 — jujube.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%AC%B4%EB%8D%A5%EB%8B%A4",
+          "ko": "무덥다",
+          "en": "to be sweltering",
+          "key": "v-dae5e17b279bdc",
+          "src": "assets/vocabulary/5a/u1/v-dae5e17b279bdc.jpg",
+          "alt": "Illustration of 무덥다 — to be sweltering.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B0%A5%EC%83%81",
+          "ko": "밥상",
+          "en": "dining table",
+          "key": "v-c90c68827d85cd",
+          "src": "assets/vocabulary/5a/u1/v-c90c68827d85cd.jpg",
+          "alt": "Illustration of 밥상 — dining table.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B3%B4%EC%B6%A9%ED%95%98%EB%8B%A4",
+          "ko": "보충하다",
+          "en": "to supplement",
+          "key": "v-3899226ca0e223",
+          "src": "assets/vocabulary/5a/u1/v-3899226ca0e223.jpg",
+          "alt": "Illustration of 보충하다 — to supplement.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B6%88%EB%A6%AC%EB%8B%A4",
+          "ko": "불리다",
+          "en": "to soak",
+          "key": "v-565311104281ba",
+          "src": "assets/vocabulary/5a/u1/v-565311104281ba.jpg",
+          "alt": "Illustration of 불리다 — to soak.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC",
+          "ko": "브로콜리",
+          "en": "broccoli",
+          "key": "v-78b4a1d9f9aab4",
+          "src": "assets/vocabulary/5a/u1/v-78b4a1d9f9aab4.jpg",
+          "alt": "Illustration of 브로콜리 — broccoli.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%8B%9D%EC%9E%AC%EB%A3%8C",
+          "ko": "식재료",
+          "en": "ingredient",
+          "key": "v-491167b15fe1b6",
+          "src": "assets/vocabulary/5a/u1/v-491167b15fe1b6.jpg",
+          "alt": "Illustration of 식재료 — ingredient.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%97%B0%EC%96%B4",
+          "ko": "연어",
+          "en": "salmon",
+          "key": "v-d4465d0bf1a8c3",
+          "src": "assets/vocabulary/5a/u1/v-d4465d0bf1a8c3.jpg",
+          "alt": "Illustration of 연어 — salmon.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%9D%B8%EC%82%BC",
+          "ko": "인삼",
+          "en": "ginseng",
+          "key": "v-9f7de76fbbc301",
+          "src": "assets/vocabulary/5a/u1/v-9f7de76fbbc301.jpg",
+          "alt": "Illustration of 인삼 — ginseng.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%B0%B9%EC%8C%80",
+          "ko": "찹쌀",
+          "en": "glutinous rice",
+          "key": "v-799b472c026a9b",
+          "src": "assets/vocabulary/5a/u1/v-799b472c026a9b.jpg",
+          "alt": "Illustration of 찹쌀 — glutinous rice.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%83%84%EB%91%90%EB%A6%AC%EC%B9%98%ED%82%A8",
+          "ko": "탄두리치킨",
+          "en": "tandoori chicken",
+          "key": "v-28f26a12919620",
+          "src": "assets/vocabulary/5a/u1/v-28f26a12919620.jpg",
+          "alt": "Illustration of 탄두리치킨 — tandoori chicken.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%95%A8%EC%9C%A0%EB%9F%89",
+          "ko": "함유량",
+          "en": "content amount",
+          "key": "v-ca2ae5a8fc9549",
+          "src": "assets/vocabulary/5a/u1/v-ca2ae5a8fc9549.jpg",
+          "alt": "Illustration of 함유량 — content amount.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%9A%A8%EB%8A%A5",
+          "ko": "효능",
+          "en": "efficacy",
+          "key": "v-14564115ac0aa0",
+          "src": "assets/vocabulary/5a/u1/v-14564115ac0aa0.jpg",
+          "alt": "Illustration of 효능 — efficacy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%98%A0%EC%96%91%EA%BF%8D",
+          "ko": "똠양꿍",
+          "en": "tom yum goong",
+          "key": "v-b7ed18362b47cd",
+          "src": "assets/vocabulary/5a/u1/v-b7ed18362b47cd.jpg",
+          "alt": "Illustration of 똠양꿍 — tom yum goong.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%AC%B4",
+          "ko": "무",
+          "en": "white radish",
+          "key": "v-287652c65156d5",
+          "src": "assets/vocabulary/5a/u1/v-287652c65156d5.jpg",
+          "alt": "Illustration of 무 — white radish.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%AC%BC%EA%B8%B0",
+          "ko": "물기",
+          "en": "moisture",
+          "key": "v-89194f84edaf06",
+          "src": "assets/vocabulary/5a/u1/v-89194f84edaf06.jpg",
+          "alt": "Illustration of 물기 — moisture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B0%9C%EC%82%AC%EB%AF%B9%EC%8B%9D%EC%B4%88",
+          "ko": "발사믹식초",
+          "en": "balsamic vinegar",
+          "key": "v-0e8b07eea9bb30",
+          "src": "assets/vocabulary/5a/u1/v-0e8b07eea9bb30.jpg",
+          "alt": "Illustration of 발사믹식초 — balsamic vinegar.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B0%B0%EC%B6%94",
+          "ko": "배추",
+          "en": "napa cabbage",
+          "key": "v-d801a5923b136c",
+          "src": "assets/vocabulary/5a/u1/v-d801a5923b136c.jpg",
+          "alt": "Illustration of 배추 — napa cabbage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B6%88%EB%8F%84%EC%9E%A5",
+          "ko": "불도장",
+          "en": "Buddha jumps over the wall (soup)",
+          "key": "v-0d831449f01c12",
+          "src": "assets/vocabulary/5a/u1/v-0d831449f01c12.jpg",
+          "alt": "Illustration of 불도장 — Buddha jumps over the wall (soup).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%96%91%EC%83%81%EC%B6%94",
+          "ko": "양상추",
+          "en": "lettuce",
+          "key": "v-474d3a04d10d57",
+          "src": "assets/vocabulary/5a/u1/v-474d3a04d10d57.jpg",
+          "alt": "Illustration of 양상추 — lettuce.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%A4%EC%9D%BC",
+          "ko": "올리브오일",
+          "en": "olive oil",
+          "key": "v-48bcd03631a94e",
+          "src": "assets/vocabulary/5a/u1/v-48bcd03631a94e.jpg",
+          "alt": "Illustration of 올리브오일 — olive oil.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%9A%94%EB%A6%AC%EB%B2%95",
+          "ko": "요리법",
+          "en": "recipe",
+          "key": "v-4f595edde52169",
+          "src": "assets/vocabulary/5a/u1/v-4f595edde52169.jpg",
+          "alt": "Illustration of 요리법 — recipe.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%9E%A5%EC%96%B4%EB%8D%AE%EB%B0%A5",
+          "ko": "장어덮밥",
+          "en": "grilled eel rice bowl (unadon)",
+          "key": "v-279444e328ceef",
+          "src": "assets/vocabulary/5a/u1/v-279444e328ceef.jpg",
+          "alt": "Illustration of 장어덮밥 — grilled eel rice bowl (unadon).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%A0%88%EC%9D%B4%EB%8B%A4",
+          "ko": "절이다",
+          "en": "to brine",
+          "key": "v-9065b03a352ce0",
+          "src": "assets/vocabulary/5a/u1/v-9065b03a352ce0.jpg",
+          "alt": "Illustration of 절이다 — to brine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%8F%AC%ED%86%A0%ED%91%80",
+          "ko": "포토푀",
+          "en": "pot-au-feu",
+          "key": "v-7c6473ec0d05b4",
+          "src": "assets/vocabulary/5a/u1/v-7c6473ec0d05b4.jpg",
+          "alt": "Illustration of 포토푀 — pot-au-feu.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EA%B4%80%EC%A0%88",
+          "ko": "관절",
+          "en": "joint",
+          "key": "v-9c822073567abb",
+          "src": "assets/vocabulary/5a/u1/v-9c822073567abb.jpg",
+          "alt": "Illustration of 관절 — joint.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EA%B7%BC%EB%A0%A5%20%EC%9A%B4%EB%8F%99",
+          "ko": "근력 운동",
+          "en": "muscle-strengthening exercise",
+          "key": "v-50edc2bffacba7",
+          "src": "assets/vocabulary/5a/u1/v-50edc2bffacba7.jpg",
+          "alt": "Illustration of 근력 운동 — muscle-strengthening exercise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EA%B7%BC%EB%A0%A5%EC%9D%84%20%EA%B8%B0%EB%A5%B4%EB%8B%A4",
+          "ko": "근력을 기르다",
+          "en": "to build muscle strength",
+          "key": "v-f7dc8da9a7c3d0",
+          "src": "assets/vocabulary/5a/u1/v-f7dc8da9a7c3d0.jpg",
+          "alt": "Illustration of 근력을 기르다 — to build muscle strength.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EA%B7%BC%EC%9C%A1",
+          "ko": "근육",
+          "en": "muscle",
+          "key": "v-4b1788cd3e8701",
+          "src": "assets/vocabulary/5a/u1/v-4b1788cd3e8701.jpg",
+          "alt": "Illustration of 근육 — muscle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EA%B7%BC%EC%9C%A1%EB%9F%89%EC%9D%84%20%EB%8A%98%EB%A6%AC%EB%8B%A4",
+          "ko": "근육량을 늘리다",
+          "en": "to increase muscle mass",
+          "key": "v-ce88d04d2f2080",
+          "src": "assets/vocabulary/5a/u1/v-ce88d04d2f2080.jpg",
+          "alt": "Illustration of 근육량을 늘리다 — to increase muscle mass.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%AA%A9%20%EB%94%94%EC%8A%A4%ED%81%AC%EB%A5%BC%20%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "ko": "목 디스크를 예방하다",
+          "en": "to prevent a herniated cervical disc",
+          "key": "v-954785941d0ecd",
+          "src": "assets/vocabulary/5a/u1/v-954785941d0ecd.jpg",
+          "alt": "Illustration of 목 디스크를 예방하다 — to prevent a herniated cervical disc.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%AD%89%EC%B9%9C%20%EA%B7%BC%EC%9C%A1%EC%9D%84%20%ED%92%80%EB%8B%A4",
+          "ko": "뭉친 근육을 풀다",
+          "en": "to loosen tight muscles",
+          "key": "v-b489fa42475db3",
+          "src": "assets/vocabulary/5a/u1/v-b489fa42475db3.jpg",
+          "alt": "Illustration of 뭉친 근육을 풀다 — to loosen tight muscles.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%B0%94%EB%A5%B8%20%EC%9E%90%EC%84%B8%EB%A5%BC%20%EC%9C%A0%EC%A7%80%ED%95%98%EB%8B%A4",
+          "ko": "바른 자세를 유지하다",
+          "en": "to maintain good posture",
+          "key": "v-c5a5bf61f8d2fa",
+          "src": "assets/vocabulary/5a/u1/v-c5a5bf61f8d2fa.jpg",
+          "alt": "Illustration of 바른 자세를 유지하다 — to maintain good posture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EB%BB%A3%EB%BB%A3%ED%95%B4%EC%A7%84%20%EB%AA%B8%EC%9D%84%20%ED%92%80%EB%8B%A4",
+          "ko": "뻣뻣해진 몸을 풀다",
+          "en": "to loosen one's stiff body",
+          "key": "v-ff617fcdd831c1",
+          "src": "assets/vocabulary/5a/u1/v-ff617fcdd831c1.jpg",
+          "alt": "Illustration of 뻣뻣해진 몸을 풀다 — to loosen one's stiff body.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%88%99%EB%A9%B4%EC%9D%84%20%EC%B7%A8%ED%95%98%EB%8B%A4",
+          "ko": "숙면을 취하다",
+          "en": "to have a good night's sleep",
+          "key": "v-1d46501942ad70",
+          "src": "assets/vocabulary/5a/u1/v-1d46501942ad70.jpg",
+          "alt": "Illustration of 숙면을 취하다 — to have a good night's sleep.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%8B%AC%EC%9E%A5",
+          "ko": "심장",
+          "en": "heart",
+          "key": "v-13b584d749f70a",
+          "src": "assets/vocabulary/5a/u1/v-13b584d749f70a.jpg",
+          "alt": "Illustration of 심장 — heart.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%8B%AC%ED%8F%90%20%EA%B8%B0%EB%8A%A5%EC%9D%B4%20%ED%96%A5%EC%83%81%EB%90%98%EB%8B%A4",
+          "ko": "심폐 기능이 향상되다",
+          "en": "cardiorespiratory function improves",
+          "key": "v-191032b15d729f",
+          "src": "assets/vocabulary/5a/u1/v-191032b15d729f.jpg",
+          "alt": "Illustration of 심폐 기능이 향상되다 — cardiorespiratory function improves.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%9C%84",
+          "ko": "위",
+          "en": "stomach",
+          "key": "v-13416816aa1b9b",
+          "src": "assets/vocabulary/5a/u1/v-13416816aa1b9b.jpg",
+          "alt": "Illustration of 위 — stomach.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%9C%A0%EC%82%B0%EC%86%8C%20%EC%9A%B4%EB%8F%99",
+          "ko": "유산소 운동",
+          "en": "cardio(vascular) exercise",
+          "key": "v-9ab50701a94590",
+          "src": "assets/vocabulary/5a/u1/v-9ab50701a94590.jpg",
+          "alt": "Illustration of 유산소 운동 — cardio(vascular) exercise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%9C%A0%EC%97%B0%EC%84%B1%EC%9D%84%20%EA%B8%B0%EB%A5%B4%EB%8B%A4",
+          "ko": "유연성을 기르다",
+          "en": "to develop flexibility",
+          "key": "v-9464be87f0e201",
+          "src": "assets/vocabulary/5a/u1/v-9464be87f0e201.jpg",
+          "alt": "Illustration of 유연성을 기르다 — to develop flexibility.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%9E%A5",
+          "ko": "장",
+          "en": "intestine",
+          "key": "v-2e456d552962d7",
+          "src": "assets/vocabulary/5a/u1/v-2e456d552962d7.jpg",
+          "alt": "Illustration of 장 — intestine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%A7%80%EA%B5%AC%EB%A0%A5%EC%9D%84%20%EA%B8%B0%EB%A5%B4%EB%8B%A4",
+          "ko": "지구력을 기르다",
+          "en": "to build physical endurance",
+          "key": "v-0fd34bed610c4f",
+          "src": "assets/vocabulary/5a/u1/v-0fd34bed610c4f.jpg",
+          "alt": "Illustration of 지구력을 기르다 — to build physical endurance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%B2%99%EC%B6%94",
+          "ko": "척추",
+          "en": "spine",
+          "key": "v-3630d42c9347de",
+          "src": "assets/vocabulary/5a/u1/v-3630d42c9347de.jpg",
+          "alt": "Illustration of 척추 — spine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%B2%B4%EB%A0%A5%EC%9D%84%20%EA%B8%B0%EB%A5%B4%EB%8B%A4",
+          "ko": "체력을 기르다",
+          "en": "to build physical strength",
+          "key": "v-6a49637332b9f2",
+          "src": "assets/vocabulary/5a/u1/v-6a49637332b9f2.jpg",
+          "alt": "Illustration of 체력을 기르다 — to build physical strength.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%B2%B4%EC%A4%91%EC%9D%84%20%EA%B0%90%EB%9F%89%ED%95%98%EB%8B%A4",
+          "ko": "체중을 감량하다",
+          "en": "to lose weight",
+          "key": "v-10960b21d6f161",
+          "src": "assets/vocabulary/5a/u1/v-10960b21d6f161.jpg",
+          "alt": "Illustration of 체중을 감량하다 — to lose weight.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%EC%B2%B4%EC%A7%80%EB%B0%A9%EC%9D%84%20%EC%A4%84%EC%9D%B4%EB%8B%A4",
+          "ko": "체지방을 줄이다",
+          "en": "to reduce one's body fat",
+          "key": "v-1714db3e04b8ea",
+          "src": "assets/vocabulary/5a/u1/v-1714db3e04b8ea.jpg",
+          "alt": "Illustration of 체지방을 줄이다 — to reduce one's body fat.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%ED%8F%90",
+          "ko": "폐",
+          "en": "lung",
+          "key": "v-c15739d1797c43",
+          "src": "assets/vocabulary/5a/u1/v-c15739d1797c43.jpg",
+          "alt": "Illustration of 폐 — lung.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-standard-%ED%97%88%EB%A6%AC%20%EB%94%94%EC%8A%A4%ED%81%AC%EB%A5%BC%20%EC%98%88%EB%B0%A9%ED%95%98%EB%8B%A4",
+          "ko": "허리 디스크를 예방하다",
+          "en": "to prevent a herniated lumbar disc",
+          "key": "v-ca9baf3f2fe4b6",
+          "src": "assets/vocabulary/5a/u1/v-ca9baf3f2fe4b6.jpg",
+          "alt": "Illustration of 허리 디스크를 예방하다 — to prevent a herniated lumbar disc.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B1%B0%EB%B6%81%EB%AA%A9%20%EC%A6%9D%ED%9B%84%EA%B5%B0",
+          "ko": "거북목 증후군",
+          "en": "forward head posture",
+          "key": "v-1f32ba79a63520",
+          "src": "assets/vocabulary/5a/u1/v-1f32ba79a63520.jpg",
+          "alt": "Illustration of 거북목 증후군 — forward head posture.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B3%A0%EA%B0%9C%EB%A5%BC%20%EB%93%A4%EB%8B%A4",
+          "ko": "고개를 들다",
+          "en": "to raise one's head",
+          "key": "v-96d367f87fec36",
+          "src": "assets/vocabulary/5a/u1/v-96d367f87fec36.jpg",
+          "alt": "Illustration of 고개를 들다 — to raise one's head.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B5%90%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "교정하다",
+          "en": "to correct",
+          "key": "v-ce475994d93ce5",
+          "src": "assets/vocabulary/5a/u1/v-ce475994d93ce5.jpg",
+          "alt": "Illustration of 교정하다 — to correct.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B5%B3%EC%96%B4%EC%A7%80%EB%8B%A4",
+          "ko": "굳어지다",
+          "en": "to harden",
+          "key": "v-7212062b3615d5",
+          "src": "assets/vocabulary/5a/u1/v-7212062b3615d5.jpg",
+          "alt": "Illustration of 굳어지다 — to harden.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B5%BD%EB%8B%A4",
+          "ko": "굽다",
+          "en": "to be curved",
+          "key": "v-c2dcbd5fb51a00",
+          "src": "assets/vocabulary/5a/u1/v-c2dcbd5fb51a00.jpg",
+          "alt": "Illustration of 굽다 — to be curved.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%88%88%EB%86%92%EC%9D%B4",
+          "ko": "눈높이",
+          "en": "eye level",
+          "key": "v-013d28a3adda88",
+          "src": "assets/vocabulary/5a/u1/v-013d28a3adda88.jpg",
+          "alt": "Illustration of 눈높이 — eye level.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%8B%B9%EA%B8%B0%EB%8B%A4",
+          "ko": "당기다",
+          "en": "to pull",
+          "key": "v-08f594b7576c6c",
+          "src": "assets/vocabulary/5a/u1/v-08f594b7576c6c.jpg",
+          "alt": "Illustration of 당기다 — to pull.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%92%A4%ED%86%B5%EC%88%98",
+          "ko": "뒤통수",
+          "en": "back of the head",
+          "key": "v-471a5789ea5959",
+          "src": "assets/vocabulary/5a/u1/v-471a5789ea5959.jpg",
+          "alt": "Illustration of 뒤통수 — back of the head.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B0%98%EB%93%AF%EC%9D%B4",
+          "ko": "반듯이",
+          "en": "straight",
+          "key": "v-02fbdfba1960e8",
+          "src": "assets/vocabulary/5a/u1/v-02fbdfba1960e8.jpg",
+          "alt": "Illustration of 반듯이 — straight.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%97%89%EB%8D%A9%EC%9D%B4",
+          "ko": "엉덩이",
+          "en": "butt",
+          "key": "v-b39511733fe551",
+          "src": "assets/vocabulary/5a/u1/v-b39511733fe551.jpg",
+          "alt": "Illustration of 엉덩이 — butt.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%84%B1",
+          "ko": "턱",
+          "en": "chin",
+          "key": "v-0445a5b481c8cf",
+          "src": "assets/vocabulary/5a/u1/v-0445a5b481c8cf.jpg",
+          "alt": "Illustration of 턱 — chin.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%8B%88%ED%8B%88%EC%9D%B4",
+          "ko": "틈틈이",
+          "en": "in one's spare time",
+          "key": "v-d58325206a491b",
+          "src": "assets/vocabulary/5a/u1/v-d58325206a491b.jpg",
+          "alt": "Illustration of 틈틈이 — in one's spare time.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B1%B4%EA%B0%95%20%EA%B2%80%EC%A7%84",
+          "ko": "건강 검진",
+          "en": "physical examination",
+          "key": "v-c987e26c68045d",
+          "src": "assets/vocabulary/5a/u1/v-c987e26c68045d.jpg",
+          "alt": "Illustration of 건강 검진 — physical examination.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B1%B8%EC%9D%8C",
+          "ko": "걸음",
+          "en": "step",
+          "key": "v-4efc1dcd96d000",
+          "src": "assets/vocabulary/5a/u1/v-4efc1dcd96d000.jpg",
+          "alt": "Illustration of 걸음 — step.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B3%A7%EB%8B%A4",
+          "ko": "곧다",
+          "en": "upright",
+          "key": "v-7cc142663523ab",
+          "src": "assets/vocabulary/5a/u1/v-7cc142663523ab.jpg",
+          "alt": "Illustration of 곧다 — upright.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B3%B5%EA%B8%89%EB%90%98%EB%8B%A4",
+          "ko": "공급되다",
+          "en": "to be supplied",
+          "key": "v-acd0177b820c57",
+          "src": "assets/vocabulary/5a/u1/v-acd0177b820c57.jpg",
+          "alt": "Illustration of 공급되다 — to be supplied.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B3%BC%EC%96%B8%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4",
+          "ko": "과언이 아니다",
+          "en": "to not be an exaggeration",
+          "key": "v-3ed0d434f53481",
+          "src": "assets/vocabulary/5a/u1/v-3ed0d434f53481.jpg",
+          "alt": "Illustration of 과언이 아니다 — to not be an exaggeration.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%8C%80%ED%91%9C%EC%A0%81",
+          "ko": "대표적",
+          "en": "representative",
+          "key": "v-71cf68fa81680e",
+          "src": "assets/vocabulary/5a/u1/v-71cf68fa81680e.jpg",
+          "alt": "Illustration of 대표적 — representative.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%93%A4%EC%9D%B4%EB%8B%A4",
+          "ko": "들이다",
+          "en": "to put something in",
+          "key": "v-a2985a802264a1",
+          "src": "assets/vocabulary/5a/u1/v-a2985a802264a1.jpg",
+          "alt": "Illustration of 들이다 — to put something in.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%B3%B4%ED%8F%AD",
+          "ko": "보폭",
+          "en": "step length",
+          "key": "v-04108dabf4ddb1",
+          "src": "assets/vocabulary/5a/u1/v-04108dabf4ddb1.jpg",
+          "alt": "Illustration of 보폭 — step length.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%82%B0%EC%86%8C",
+          "ko": "산소",
+          "en": "oxygen",
+          "key": "v-acc7d1a1c740b4",
+          "src": "assets/vocabulary/5a/u1/v-acc7d1a1c740b4.jpg",
+          "alt": "Illustration of 산소 — oxygen.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%83%81%EC%B2%B4",
+          "ko": "상체",
+          "en": "upper body",
+          "key": "v-a86d54bcffcced",
+          "src": "assets/vocabulary/5a/u1/v-a86d54bcffcced.jpg",
+          "alt": "Illustration of 상체 — upper body.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%A0%81%EC%A0%88%ED%95%98%EB%8B%A4",
+          "ko": "적절하다",
+          "en": "to be proper",
+          "key": "v-019d065cd40bd6",
+          "src": "assets/vocabulary/5a/u1/v-019d065cd40bd6.jpg",
+          "alt": "Illustration of 적절하다 — to be proper.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%95%B5%EC%8B%AC",
+          "ko": "핵심",
+          "en": "core",
+          "key": "v-aa6d4b8cdeaa07",
+          "src": "assets/vocabulary/5a/u1/v-aa6d4b8cdeaa07.jpg",
+          "alt": "Illustration of 핵심 — core.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B0%9C%EC%9A%94",
+          "ko": "개요",
+          "en": "outline",
+          "key": "v-b0bdcda1b8dc89",
+          "src": "assets/vocabulary/5a/u1/v-b0bdcda1b8dc89.jpg",
+          "alt": "Illustration of 개요 — outline.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B6%8C%ED%95%98%EB%8B%A4",
+          "ko": "권하다",
+          "en": "to recommend",
+          "key": "v-9820c8d19a6676",
+          "src": "assets/vocabulary/5a/u1/v-9820c8d19a6676.jpg",
+          "alt": "Illustration of 권하다 — to recommend.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%A3%BC%EC%9D%98%EC%A0%90",
+          "ko": "주의점",
+          "en": "precaution",
+          "key": "v-130097a2fdb8dd",
+          "src": "assets/vocabulary/5a/u1/v-130097a2fdb8dd.jpg",
+          "alt": "Illustration of 주의점 — precaution.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%88%AC%EC%9E%90%ED%95%98%EB%8B%A4",
+          "ko": "투자하다",
+          "en": "to invest",
+          "key": "v-b5d69add93774d",
+          "src": "assets/vocabulary/5a/u1/v-b5d69add93774d.jpg",
+          "alt": "Illustration of 투자하다 — to invest.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%98%84%EC%8B%A4",
+          "ko": "현실",
+          "en": "reality",
+          "key": "v-85409b17b2f096",
+          "src": "assets/vocabulary/5a/u1/v-85409b17b2f096.jpg",
+          "alt": "Illustration of 현실 — reality.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%83%9D%EB%AA%85",
+          "ko": "생명",
+          "en": "life",
+          "key": "v-0621cc37e88a06",
+          "src": "assets/vocabulary/5a/u1/v-0621cc37e88a06.jpg",
+          "alt": "Illustration of 생명 — life.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%AC%BC%ED%92%88",
+          "ko": "물품",
+          "en": "goods/articles",
+          "key": "v-dc15ff833016a4",
+          "src": "assets/vocabulary/5a/u1/v-dc15ff833016a4.jpg",
+          "alt": "Illustration of 물품 — goods/articles.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%88%99%EB%A9%B4",
+          "ko": "숙면",
+          "en": "deep sleep",
+          "key": "v-0b08714b49a0ec",
+          "src": "assets/vocabulary/5a/u1/v-0b08714b49a0ec.jpg",
+          "alt": "Illustration of 숙면 — deep sleep.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%9C%A1%EC%88%98",
+          "ko": "육수",
+          "en": "meat broth",
+          "key": "v-3ab67c5e307e7c",
+          "src": "assets/vocabulary/5a/u1/v-3ab67c5e307e7c.jpg",
+          "alt": "Illustration of 육수 — meat broth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EB%AA%85%EC%86%8C",
+          "ko": "명소",
+          "en": "famous place",
+          "key": "v-0df8004f30b92a",
+          "src": "assets/vocabulary/5a/u1/v-0df8004f30b92a.jpg",
+          "alt": "Illustration of 명소 — famous place.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B8%B0%EB%91%A5",
+          "ko": "기둥",
+          "en": "pillar",
+          "key": "v-429556eed3a3d6",
+          "src": "assets/vocabulary/5a/u1/v-429556eed3a3d6.jpg",
+          "alt": "Illustration of 기둥 — pillar.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EA%B0%95%ED%99%94%ED%95%98%EB%8B%A4",
+          "ko": "강화하다",
+          "en": "to strengthen",
+          "key": "v-a881f72690e00e",
+          "src": "assets/vocabulary/5a/u1/v-a881f72690e00e.jpg",
+          "alt": "Illustration of 강화하다 — to strengthen.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%ED%95%98%EC%B2%B4",
+          "ko": "하체",
+          "en": "lower body",
+          "key": "v-e769c276052135",
+          "src": "assets/vocabulary/5a/u1/v-e769c276052135.jpg",
+          "alt": "Illustration of 하체 — lower body.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%95%88%EC%A0%84%EC%84%A0",
+          "ko": "안전선",
+          "en": "safety line",
+          "key": "v-b6cd7c77486f7a",
+          "src": "assets/vocabulary/5a/u1/v-b6cd7c77486f7a.jpg",
+          "alt": "Illustration of 안전선 — safety line.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u1-hard-%EC%84%B8%EB%A0%A8%EB%90%98%EB%8B%A4",
+          "ko": "세련되다",
+          "en": "to be polished/sophisticated",
+          "key": "v-a6f48742fbde31",
+          "src": "assets/vocabulary/5a/u1/v-a6f48742fbde31.jpg",
+          "alt": "Illustration of 세련되다 — to be polished/sophisticated.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
+    }
+  ]
+}
