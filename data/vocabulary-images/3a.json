@@ -1371,6 +1371,1050 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 3,
+      "title": "인터넷 콘텐츠",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u3-standard-%EB%B0%A9%EC%86%A1%EB%90%98%EB%8B%A4",
+          "ko": "방송되다",
+          "en": "to be broadcasted",
+          "key": "v-1756da4a83d8ab",
+          "src": "assets/vocabulary/3a/u3/v-1756da4a83d8ab.jpg",
+          "alt": "Illustration of 방송되다 — to be broadcasted.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%B0%98%EC%9D%91%EC%9D%B4%20%EC%A2%8B%EB%8B%A4",
+          "ko": "반응이 좋다",
+          "en": "response is good",
+          "key": "v-694e4031368c9e",
+          "src": "assets/vocabulary/3a/u3/v-694e4031368c9e.jpg",
+          "alt": "Illustration of 반응이 좋다 — response is good.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%B0%98%EC%9D%91%EC%9D%B4%20%EB%82%98%EC%81%98%EB%8B%A4",
+          "ko": "반응이 나쁘다",
+          "en": "response is bad",
+          "key": "v-2c730173b9acb2",
+          "src": "assets/vocabulary/3a/u3/v-2c730173b9acb2.jpg",
+          "alt": "Illustration of 반응이 나쁘다 — response is bad.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%A7%84%ED%96%89%EC%9D%84%20%EC%9E%98%ED%95%98%EB%8B%A4",
+          "ko": "진행을 잘하다",
+          "en": "to be good at emceeing",
+          "key": "v-45af8adb7bb233",
+          "src": "assets/vocabulary/3a/u3/v-45af8adb7bb233.jpg",
+          "alt": "Illustration of 진행을 잘하다 — to be good at emceeing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%88%88%EA%B8%B8%EC%9D%84%20%EB%81%8C%EB%8B%A4",
+          "ko": "눈길을 끌다",
+          "en": "to grasp one's attention",
+          "key": "v-f0eb903a23cba8",
+          "src": "assets/vocabulary/3a/u3/v-f0eb903a23cba8.jpg",
+          "alt": "Illustration of 눈길을 끌다 — to grasp one's attention.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%A6%90%EA%B2%A8%20%EB%B3%B4%EB%8B%A4",
+          "ko": "즐겨 보다",
+          "en": "to enjoy watching",
+          "key": "v-e1a4c2d6f941ee",
+          "src": "assets/vocabulary/3a/u3/v-e1a4c2d6f941ee.jpg",
+          "alt": "Illustration of 즐겨 보다 — to enjoy watching.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%ED%99%94%EC%A0%9C%EA%B0%80%20%EB%90%98%EB%8B%A4",
+          "ko": "화제가 되다",
+          "en": "to be the talk of the town",
+          "key": "v-f34802e87f3893",
+          "src": "assets/vocabulary/3a/u3/v-f34802e87f3893.jpg",
+          "alt": "Illustration of 화제가 되다 — to be the talk of the town.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%82%B4%EC%9A%A9%EC%9D%B4%20%EC%A7%80%EB%A3%A8%ED%95%98%EB%8B%A4",
+          "ko": "내용이 지루하다",
+          "en": "content is boring",
+          "key": "v-f0ca08ccc312f7",
+          "src": "assets/vocabulary/3a/u3/v-f0ca08ccc312f7.jpg",
+          "alt": "Illustration of 내용이 지루하다 — content is boring.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%8B%9C%EC%B2%AD%EB%A5%A0%EC%9D%B4%20%EB%86%92%EB%8B%A4",
+          "ko": "시청률이 높다",
+          "en": "viewer ratings are high",
+          "key": "v-de80d95220ee64",
+          "src": "assets/vocabulary/3a/u3/v-de80d95220ee64.jpg",
+          "alt": "Illustration of 시청률이 높다 — viewer ratings are high.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%8B%9C%EC%B2%AD%EB%A5%A0%EC%9D%B4%20%EB%82%AE%EB%8B%A4",
+          "ko": "시청률이 낮다",
+          "en": "viewer ratings are low",
+          "key": "v-f79dde5b2c1686",
+          "src": "assets/vocabulary/3a/u3/v-f79dde5b2c1686.jpg",
+          "alt": "Illustration of 시청률이 낮다 — viewer ratings are low.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%97%B0%EA%B8%B0%EA%B0%80%20%EB%9B%B0%EC%96%B4%EB%82%98%EB%8B%A4",
+          "ko": "연기가 뛰어나다",
+          "en": "acting is remarkable",
+          "key": "v-1c80d0fc292b4c",
+          "src": "assets/vocabulary/3a/u3/v-1c80d0fc292b4c.jpg",
+          "alt": "Illustration of 연기가 뛰어나다 — acting is remarkable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%98%81%EC%83%81%EC%9D%B4%20%EB%A9%8B%EC%A7%80%EB%8B%A4",
+          "ko": "영상이 멋지다",
+          "en": "video is cool",
+          "key": "v-8dca960d192c6b",
+          "src": "assets/vocabulary/3a/u3/v-8dca960d192c6b.jpg",
+          "alt": "Illustration of 영상이 멋지다 — video is cool.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%85%80%EB%9F%AC",
+          "ko": "베스트셀러",
+          "en": "best seller",
+          "key": "v-d3c6797e8d0353",
+          "src": "assets/vocabulary/3a/u3/v-d3c6797e8d0353.jpg",
+          "alt": "Illustration of 베스트셀러 — best seller.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A7%91%EB%B0%A5",
+          "ko": "집밥",
+          "en": "homemade food",
+          "key": "v-07004654766a9a",
+          "src": "assets/vocabulary/3a/u3/v-07004654766a9a.jpg",
+          "alt": "Illustration of 집밥 — homemade food.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%98%88%EB%8A%A5%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+          "ko": "예능 프로그램",
+          "en": "variety show",
+          "key": "v-b8a5906d52721d",
+          "src": "assets/vocabulary/3a/u3/v-b8a5906d52721d.jpg",
+          "alt": "Illustration of 예능 프로그램 — variety show.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%ED%91%B9",
+          "ko": "푹",
+          "en": "completely into",
+          "key": "v-b8b0947c150ff8",
+          "src": "assets/vocabulary/3a/u3/v-b8b0947c150ff8.jpg",
+          "alt": "Illustration of 푹 — completely into.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A0%95%EB%B3%B4%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+          "ko": "정보 프로그램",
+          "en": "informational program",
+          "key": "v-88dcd727d1d4b4",
+          "src": "assets/vocabulary/3a/u3/v-88dcd727d1d4b4.jpg",
+          "alt": "Illustration of 정보 프로그램 — informational program.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%8A%B5%EA%B4%80",
+          "ko": "습관",
+          "en": "routine",
+          "key": "v-444f59a9b47c33",
+          "src": "assets/vocabulary/3a/u3/v-444f59a9b47c33.jpg",
+          "alt": "Illustration of 습관 — routine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%8B%A4%ED%81%90%EB%A9%98%ED%84%B0%EB%A6%AC",
+          "ko": "다큐멘터리",
+          "en": "documentary",
+          "key": "v-9a8882ad9b31cf",
+          "src": "assets/vocabulary/3a/u3/v-9a8882ad9b31cf.jpg",
+          "alt": "Illustration of 다큐멘터리 — documentary.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%88%B2",
+          "ko": "숲",
+          "en": "forest",
+          "key": "v-131ac458129d0d",
+          "src": "assets/vocabulary/3a/u3/v-131ac458129d0d.jpg",
+          "alt": "Illustration of 숲 — forest.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%83%81%ED%99%A9",
+          "ko": "상황",
+          "en": "circumstance",
+          "key": "v-d66648ec1e4f6f",
+          "src": "assets/vocabulary/3a/u3/v-d66648ec1e4f6f.jpg",
+          "alt": "Illustration of 상황 — circumstance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9A%B0%EC%97%B0%ED%9E%88",
+          "ko": "우연히",
+          "en": "by chance",
+          "key": "v-b8d44fee7e93de",
+          "src": "assets/vocabulary/3a/u3/v-b8d44fee7e93de.jpg",
+          "alt": "Illustration of 우연히 — by chance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%A8%B9%EB%B0%A9",
+          "ko": "먹방",
+          "en": "Mukbang (eating show)",
+          "key": "v-202a868c4812da",
+          "src": "assets/vocabulary/3a/u3/v-202a868c4812da.jpg",
+          "alt": "Illustration of 먹방 — Mukbang (eating show).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8B%A4",
+          "ko": "그만두다",
+          "en": "to stop",
+          "key": "v-76483822b99d45",
+          "src": "assets/vocabulary/3a/u3/v-76483822b99d45.jpg",
+          "alt": "Illustration of 그만두다 — to stop.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%83%81%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "상상하다",
+          "en": "to imagine",
+          "key": "v-cdad4c40c72891",
+          "src": "assets/vocabulary/3a/u3/v-cdad4c40c72891.jpg",
+          "alt": "Illustration of 상상하다 — to imagine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%ED%9D%A5%EB%AF%B8%EB%A1%AD%EB%8B%A4",
+          "ko": "흥미롭다",
+          "en": "to be interesting",
+          "key": "v-2926b67d53add1",
+          "src": "assets/vocabulary/3a/u3/v-2926b67d53add1.jpg",
+          "alt": "Illustration of 흥미롭다 — to be interesting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A1%B0%EC%A2%85%EC%82%AC",
+          "ko": "조종사",
+          "en": "pilot",
+          "key": "v-408a73e55e993a",
+          "src": "assets/vocabulary/3a/u3/v-408a73e55e993a.jpg",
+          "alt": "Illustration of 조종사 — pilot.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%8B%9C%EC%B2%AD%EC%9E%90",
+          "ko": "시청자",
+          "en": "audience",
+          "key": "v-c9ad443d5a9b91",
+          "src": "assets/vocabulary/3a/u3/v-c9ad443d5a9b91.jpg",
+          "alt": "Illustration of 시청자 — audience.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A0%95%EA%B8%80%20%ED%83%90%ED%97%98",
+          "ko": "정글 탐험",
+          "en": "jungle exploration",
+          "key": "v-d6e4d3888e6938",
+          "src": "assets/vocabulary/3a/u3/v-d6e4d3888e6938.jpg",
+          "alt": "Illustration of 정글 탐험 — jungle exploration.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%83%89%EB%8B%A4%EB%A5%B4%EB%8B%A4",
+          "ko": "색다르다",
+          "en": "to be different",
+          "key": "v-2562a7a2d80527",
+          "src": "assets/vocabulary/3a/u3/v-2562a7a2d80527.jpg",
+          "alt": "Illustration of 색다르다 — to be different.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9D%98%EA%B2%AC",
+          "ko": "의견",
+          "en": "opinion",
+          "key": "v-e9c457c2fb3009",
+          "src": "assets/vocabulary/3a/u3/v-e9c457c2fb3009.jpg",
+          "alt": "Illustration of 의견 — opinion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%ED%8B%80%EB%8B%A4",
+          "ko": "틀다",
+          "en": "to turn on",
+          "key": "v-9cb3bff2904f83",
+          "src": "assets/vocabulary/3a/u3/v-9cb3bff2904f83.jpg",
+          "alt": "Illustration of 틀다 — to turn on.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%B6%9C%EC%97%B0%EC%9E%90",
+          "ko": "출연자",
+          "en": "cast",
+          "key": "v-24bfc0190cc26a",
+          "src": "assets/vocabulary/3a/u3/v-24bfc0190cc26a.jpg",
+          "alt": "Illustration of 출연자 — cast.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%BB%A4%EB%8B%A4%EB%9E%97%EB%8B%A4",
+          "ko": "커다랗다",
+          "en": "to be huge",
+          "key": "v-a2c422711db0ec",
+          "src": "assets/vocabulary/3a/u3/v-a2c422711db0ec.jpg",
+          "alt": "Illustration of 커다랗다 — to be huge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%95%85%EC%96%B4",
+          "ko": "악어",
+          "en": "crocodile/alligator",
+          "key": "v-6229e6fd42d1fe",
+          "src": "assets/vocabulary/3a/u3/v-6229e6fd42d1fe.jpg",
+          "alt": "Illustration of 악어 — crocodile/alligator.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9E%A5%EB%A9%B4",
+          "ko": "장면",
+          "en": "scene",
+          "key": "v-51e1eed254f0e5",
+          "src": "assets/vocabulary/3a/u3/v-51e1eed254f0e5.jpg",
+          "alt": "Illustration of 장면 — scene.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%95%88%EC%A0%84%ED%95%98%EB%8B%A4",
+          "ko": "안전하다",
+          "en": "to be safe",
+          "key": "v-89f9f004408181",
+          "src": "assets/vocabulary/3a/u3/v-89f9f004408181.jpg",
+          "alt": "Illustration of 안전하다 — to be safe.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%89%B4%EC%8A%A4%EC%97%90%20%EB%82%98%EC%98%A4%EB%8B%A4",
+          "ko": "뉴스에 나오다",
+          "en": "to appear on the news",
+          "key": "v-30d9c5a48c2c5d",
+          "src": "assets/vocabulary/3a/u3/v-30d9c5a48c2c5d.jpg",
+          "alt": "Illustration of 뉴스에 나오다 — to appear on the news.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%8B%A0%EA%B8%B0%ED%95%98%EB%8B%A4",
+          "ko": "신기하다",
+          "en": "to be amazed",
+          "key": "v-2b72c23e9bc311",
+          "src": "assets/vocabulary/3a/u3/v-2b72c23e9bc311.jpg",
+          "alt": "Illustration of 신기하다 — to be amazed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EA%B0%90%EB%8F%99%EC%9D%84%20%EC%A3%BC%EB%8B%A4",
+          "ko": "감동을 주다",
+          "en": "to move one's heart",
+          "key": "v-26ffcb159e17b2",
+          "src": "assets/vocabulary/3a/u3/v-26ffcb159e17b2.jpg",
+          "alt": "Illustration of 감동을 주다 — to move one's heart.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EA%B0%90%EB%8F%99%EC%9D%84%20%EB%B0%9B%EB%8B%A4",
+          "ko": "감동을 받다",
+          "en": "to be moved",
+          "key": "v-758a3fc50dac36",
+          "src": "assets/vocabulary/3a/u3/v-758a3fc50dac36.jpg",
+          "alt": "Illustration of 감동을 받다 — to be moved.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%ED%8B%80%EB%A6%BC%EC%97%86%EB%8B%A4",
+          "ko": "틀림없다",
+          "en": "to be certain",
+          "key": "v-b639b40a7bb421",
+          "src": "assets/vocabulary/3a/u3/v-b639b40a7bb421.jpg",
+          "alt": "Illustration of 틀림없다 — to be certain.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EC%8B%A0%EB%AC%B8%EC%97%90%20%EC%8B%A4%EB%A6%AC%EB%8B%A4",
+          "ko": "신문에 실리다",
+          "en": "to be published in the newspaper",
+          "key": "v-afe60744f510a4",
+          "src": "assets/vocabulary/3a/u3/v-afe60744f510a4.jpg",
+          "alt": "Illustration of 신문에 실리다 — to be published in the newspaper.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%ED%9D%A5%EB%AF%B8%EB%A5%BC%20%EB%8A%90%EB%81%BC%EB%8B%A4",
+          "ko": "흥미를 느끼다",
+          "en": "to feel interest in",
+          "key": "v-82bb767fbadfbe",
+          "src": "assets/vocabulary/3a/u3/v-82bb767fbadfbe.jpg",
+          "alt": "Illustration of 흥미를 느끼다 — to feel interest in.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EA%B7%B8%EB%9F%B4%20%EB%A6%AC%EA%B0%80%20%EC%97%86%EB%8B%A4",
+          "ko": "그럴 리가 없다",
+          "en": "it cannot be",
+          "key": "v-f61f37af4bd30e",
+          "src": "assets/vocabulary/3a/u3/v-f61f37af4bd30e.jpg",
+          "alt": "Illustration of 그럴 리가 없다 — it cannot be.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%A7%90%EB%8F%84%20%EC%95%88%20%EB%90%98%EB%8B%A4",
+          "ko": "말도 안 되다",
+          "en": "to be absurd",
+          "key": "v-069b352446a48e",
+          "src": "assets/vocabulary/3a/u3/v-069b352446a48e.jpg",
+          "alt": "Illustration of 말도 안 되다 — to be absurd.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%86%80%EB%9D%BC%EB%8B%A4",
+          "ko": "놀라다",
+          "en": "to be surprised",
+          "key": "v-91e37dc6bd9544",
+          "src": "assets/vocabulary/3a/u3/v-91e37dc6bd9544.jpg",
+          "alt": "Illustration of 놀라다 — to be surprised.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EA%B7%B8%EB%9F%B4%20%EC%88%98%20%EC%9E%88%EB%8B%A4",
+          "ko": "그럴 수 있다",
+          "en": "it can be",
+          "key": "v-ec8bdd6f60668b",
+          "src": "assets/vocabulary/3a/u3/v-ec8bdd6f60668b.jpg",
+          "alt": "Illustration of 그럴 수 있다 — it can be.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-standard-%EB%AF%BF%EC%96%B4%EC%A7%80%EC%A7%80%20%EC%95%8A%EB%8B%A4",
+          "ko": "믿어지지 않다",
+          "en": "to be unbelievable",
+          "key": "v-9b73da958eef1f",
+          "src": "assets/vocabulary/3a/u3/v-9b73da958eef1f.jpg",
+          "alt": "Illustration of 믿어지지 않다 — to be unbelievable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%82%98%ED%83%80%EB%82%98%EB%8B%A4",
+          "ko": "나타나다",
+          "en": "to appear",
+          "key": "v-a8b23eeb9d7bdc",
+          "src": "assets/vocabulary/3a/u3/v-a8b23eeb9d7bdc.jpg",
+          "alt": "Illustration of 나타나다 — to appear.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B0%90%EB%8F%85",
+          "ko": "감독",
+          "en": "director",
+          "key": "v-fd0d259ae3d8f3",
+          "src": "assets/vocabulary/3a/u3/v-fd0d259ae3d8f3.jpg",
+          "alt": "Illustration of 감독 — director.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%88%98%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "수상하다",
+          "en": "to be awarded",
+          "key": "v-9085fa74866f3b",
+          "src": "assets/vocabulary/3a/u3/v-9085fa74866f3b.jpg",
+          "alt": "Illustration of 수상하다 — to be awarded.",
+          "status": "ready",
+          "reuseFrom": "4a-u8-standard-%EC%88%98%EC%83%81%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u8/v-9085fa74866f3b.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B2%B0%EC%A0%95%EB%90%98%EB%8B%A4",
+          "ko": "결정되다",
+          "en": "to be determined",
+          "key": "v-b9aa64228be916",
+          "src": "assets/vocabulary/3a/u3/v-b9aa64228be916.jpg",
+          "alt": "Illustration of 결정되다 — to be determined.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B8%B0%EC%82%AC%EA%B0%80%20%EC%8B%A4%EB%A6%AC%EB%8B%A4",
+          "ko": "기사가 실리다",
+          "en": "article is published",
+          "key": "v-d0d3e51c66cff8",
+          "src": "assets/vocabulary/3a/u3/v-d0d3e51c66cff8.jpg",
+          "alt": "Illustration of 기사가 실리다 — article is published.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%82%AC%EB%9D%BC%EC%A7%80%EB%8B%A4",
+          "ko": "사라지다",
+          "en": "to disappear",
+          "key": "v-1c442dc82cfdb9",
+          "src": "assets/vocabulary/3a/u3/v-1c442dc82cfdb9.jpg",
+          "alt": "Illustration of 사라지다 — to disappear.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B9%A8%EB%8B%A4",
+          "ko": "깨다",
+          "en": "to awake",
+          "key": "v-ae0a9917b0c77b",
+          "src": "assets/vocabulary/3a/u3/v-ae0a9917b0c77b.jpg",
+          "alt": "Illustration of 깨다 — to awake.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B3%81",
+          "ko": "곁",
+          "en": "by one's side",
+          "key": "v-6b8ba7fbb28205",
+          "src": "assets/vocabulary/3a/u3/v-6b8ba7fbb28205.jpg",
+          "alt": "Illustration of 곁 — by one's side.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A7%96%EB%8B%A4",
+          "ko": "짖다",
+          "en": "to bark",
+          "key": "v-25e97f4338abfc",
+          "src": "assets/vocabulary/3a/u3/v-25e97f4338abfc.jpg",
+          "alt": "Illustration of 짖다 — to bark.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%97%B0%EA%B8%B0",
+          "ko": "연기",
+          "en": "smoke",
+          "key": "v-78600e1d003092",
+          "src": "assets/vocabulary/3a/u3/v-78600e1d003092.jpg",
+          "alt": "Illustration of 연기 — smoke.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B0%80%EB%93%9D%ED%95%98%EB%8B%A4",
+          "ko": "가득하다",
+          "en": "to be full",
+          "key": "v-dcfc530e10d229",
+          "src": "assets/vocabulary/3a/u3/v-dcfc530e10d229.jpg",
+          "alt": "Illustration of 가득하다 — to be full.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%86%8C%EB%B0%A9%EC%84%9C",
+          "ko": "소방서",
+          "en": "fire station",
+          "key": "v-3e9af177e1eb7b",
+          "src": "assets/vocabulary/3a/u3/v-3e9af177e1eb7b.jpg",
+          "alt": "Illustration of 소방서 — fire station.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%86%8C%EB%B0%A9%EC%B0%A8",
+          "ko": "소방차",
+          "en": "fire truck",
+          "key": "v-d1de343ca0ae2d",
+          "src": "assets/vocabulary/3a/u3/v-d1de343ca0ae2d.jpg",
+          "alt": "Illustration of 소방차 — fire truck.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%BA%BC%EC%A7%80%EB%8B%A4",
+          "ko": "꺼지다",
+          "en": "to extinguish",
+          "key": "v-d67686c9a0bcb4",
+          "src": "assets/vocabulary/3a/u3/v-d67686c9a0bcb4.jpg",
+          "alt": "Illustration of 꺼지다 — to extinguish.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%8B%A0%EA%B3%A0%ED%95%98%EB%8B%A4",
+          "ko": "신고하다",
+          "en": "to report",
+          "key": "v-7c83d48aa64157",
+          "src": "assets/vocabulary/3a/u3/v-7c83d48aa64157.jpg",
+          "alt": "Illustration of 신고하다 — to report.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%ED%99%94%EC%9E%AC",
+          "ko": "화재",
+          "en": "fire",
+          "key": "v-e65a8334c1a5f2",
+          "src": "assets/vocabulary/3a/u3/v-e65a8334c1a5f2.jpg",
+          "alt": "Illustration of 화재 — fire.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9E%85%EC%9B%90%ED%95%98%EB%8B%A4",
+          "ko": "입원하다",
+          "en": "to be hospitalized",
+          "key": "v-0e3cdfc49b4f52",
+          "src": "assets/vocabulary/3a/u3/v-0e3cdfc49b4f52.jpg",
+          "alt": "Illustration of 입원하다 — to be hospitalized.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B5%AC%EA%B8%89%EC%B0%A8",
+          "ko": "구급차",
+          "en": "ambulance",
+          "key": "v-feef97044f6f24",
+          "src": "assets/vocabulary/3a/u3/v-feef97044f6f24.jpg",
+          "alt": "Illustration of 구급차 — ambulance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%ED%87%B4%EC%9B%90%ED%95%98%EB%8B%A4",
+          "ko": "퇴원하다",
+          "en": "to be discharged from the hospital",
+          "key": "v-85d3f6af8b8100",
+          "src": "assets/vocabulary/3a/u3/v-85d3f6af8b8100.jpg",
+          "alt": "Illustration of 퇴원하다 — to be discharged from the hospital.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9D%B4%EC%9B%83%EC%A7%91",
+          "ko": "이웃집",
+          "en": "neighbor",
+          "key": "v-25d6a87047bd49",
+          "src": "assets/vocabulary/3a/u3/v-25d6a87047bd49.jpg",
+          "alt": "Illustration of 이웃집 — neighbor.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%84%A0%EB%A1%9C",
+          "ko": "선로",
+          "en": "track",
+          "key": "v-c1a582c9ef6fcd",
+          "src": "assets/vocabulary/3a/u3/v-c1a582c9ef6fcd.jpg",
+          "alt": "Illustration of 선로 — track.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%8A%B9%EA%B0%9D",
+          "ko": "승객",
+          "en": "passenger",
+          "key": "v-94bb1380f558d2",
+          "src": "assets/vocabulary/3a/u3/v-94bb1380f558d2.jpg",
+          "alt": "Illustration of 승객 — passenger.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%ED%99%88%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D",
+          "ko": "홈 트레이닝",
+          "en": "home workout",
+          "key": "v-1403834ce68a6d",
+          "src": "assets/vocabulary/3a/u3/v-1403834ce68a6d.jpg",
+          "alt": "Illustration of 홈 트레이닝 — home workout.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%B6%80%EC%A1%B1%ED%95%98%EB%8B%A4",
+          "ko": "부족하다",
+          "en": "to lack",
+          "key": "v-17ab31a348335a",
+          "src": "assets/vocabulary/3a/u3/v-17ab31a348335a.jpg",
+          "alt": "Illustration of 부족하다 — to lack.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B5%AC%EB%8F%85%EC%9E%90",
+          "ko": "구독자",
+          "en": "subscriber",
+          "key": "v-34ca77762d5b57",
+          "src": "assets/vocabulary/3a/u3/v-34ca77762d5b57.jpg",
+          "alt": "Illustration of 구독자 — subscriber.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9D%B4%EB%B2%A4%ED%8A%B8",
+          "ko": "이벤트",
+          "en": "event",
+          "key": "v-30f9ec6af59bb5",
+          "src": "assets/vocabulary/3a/u3/v-30f9ec6af59bb5.jpg",
+          "alt": "Illustration of 이벤트 — event.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A1%B0%ED%9A%8C%20%EC%88%98",
+          "ko": "조회 수",
+          "en": "views",
+          "key": "v-7dc46272e8b4d6",
+          "src": "assets/vocabulary/3a/u3/v-7dc46272e8b4d6.jpg",
+          "alt": "Illustration of 조회 수 — views.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A1%B8%EB%8B%A4",
+          "ko": "졸다",
+          "en": "to doze off",
+          "key": "v-78413af7e6ce71",
+          "src": "assets/vocabulary/3a/u3/v-78413af7e6ce71.jpg",
+          "alt": "Illustration of 졸다 — to doze off.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%ED%80%B4%EC%A6%88",
+          "ko": "퀴즈",
+          "en": "quiz",
+          "key": "v-b1cb9a5a884e3a",
+          "src": "assets/vocabulary/3a/u3/v-b1cb9a5a884e3a.jpg",
+          "alt": "Illustration of 퀴즈 — quiz.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%8F%9F%EC%95%84%EC%A7%80%EB%8B%A4",
+          "ko": "쏟아지다",
+          "en": "to be poured out",
+          "key": "v-b665c0262d184e",
+          "src": "assets/vocabulary/3a/u3/v-b665c0262d184e.jpg",
+          "alt": "Illustration of 쏟아지다 — to be poured out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%84%A4%EB%AC%B8%20%EC%A1%B0%EC%82%AC",
+          "ko": "설문 조사",
+          "en": "survey",
+          "key": "v-1643028d7f0d61",
+          "src": "assets/vocabulary/3a/u3/v-1643028d7f0d61.jpg",
+          "alt": "Illustration of 설문 조사 — survey.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%98%88%EC%A0%95",
+          "ko": "예정",
+          "en": "schedule",
+          "key": "v-61c412a090deca",
+          "src": "assets/vocabulary/3a/u3/v-61c412a090deca.jpg",
+          "alt": "Illustration of 예정 — schedule.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%98%81%ED%99%94%EA%B0%90%EB%8F%85",
+          "ko": "영화감독",
+          "en": "film director",
+          "key": "v-3870aa6824ac7b",
+          "src": "assets/vocabulary/3a/u3/v-3870aa6824ac7b.jpg",
+          "alt": "Illustration of 영화감독 — film director.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%94%94%EC%A0%9C%EC%9D%B4",
+          "ko": "디제이",
+          "en": "DJ",
+          "key": "v-e9f770bc26421a",
+          "src": "assets/vocabulary/3a/u3/v-e9f770bc26421a.jpg",
+          "alt": "Illustration of 디제이 — DJ.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B4%80%EC%8B%AC%EC%9D%84%20%EA%B0%96%EB%8B%A4",
+          "ko": "관심을 갖다",
+          "en": "to have interest in",
+          "key": "v-ad69cbd93686d5",
+          "src": "assets/vocabulary/3a/u3/v-ad69cbd93686d5.jpg",
+          "alt": "Illustration of 관심을 갖다 — to have interest in.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%84%B1%EB%8A%A5",
+          "ko": "성능",
+          "en": "performance",
+          "key": "v-d17328a0775e7d",
+          "src": "assets/vocabulary/3a/u3/v-d17328a0775e7d.jpg",
+          "alt": "Illustration of 성능 — performance.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%A9%B4%EC%A0%91%EA%B4%80",
+          "ko": "면접관",
+          "en": "interviewer",
+          "key": "v-5e078f3aa804ac",
+          "src": "assets/vocabulary/3a/u3/v-5e078f3aa804ac.jpg",
+          "alt": "Illustration of 면접관 — interviewer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%86%8C%EA%B0%9C%ED%8C%85",
+          "ko": "소개팅",
+          "en": "blind date",
+          "key": "v-9b82dd32b803c8",
+          "src": "assets/vocabulary/3a/u3/v-9b82dd32b803c8.jpg",
+          "alt": "Illustration of 소개팅 — blind date.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%95%8C%EB%9E%8C%EC%9D%84%20%EB%A7%9E%EC%B6%94%EB%8B%A4",
+          "ko": "알람을 맞추다",
+          "en": "to set the alarm",
+          "key": "v-7e93d7f0c36a29",
+          "src": "assets/vocabulary/3a/u3/v-7e93d7f0c36a29.jpg",
+          "alt": "Illustration of 알람을 맞추다 — to set the alarm.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%9B%B0%EC%96%B4%EC%98%A4%EB%8B%A4",
+          "ko": "뛰어오다",
+          "en": "to come running",
+          "key": "v-3689aee481462b",
+          "src": "assets/vocabulary/3a/u3/v-3689aee481462b.jpg",
+          "alt": "Illustration of 뛰어오다 — to come running.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%8B%A4%ED%96%89%ED%9E%88",
+          "ko": "다행히",
+          "en": "luckily",
+          "key": "v-7c811096401ebe",
+          "src": "assets/vocabulary/3a/u3/v-7c811096401ebe.jpg",
+          "alt": "Illustration of 다행히 — luckily.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%8F%85%EA%B0%90",
+          "ko": "독감",
+          "en": "flu",
+          "key": "v-e5ceb646e58379",
+          "src": "assets/vocabulary/3a/u3/v-e5ceb646e58379.jpg",
+          "alt": "Illustration of 독감 — flu.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9E%94%EB%94%94",
+          "ko": "잔디",
+          "en": "grass",
+          "key": "v-49cb0311695822",
+          "src": "assets/vocabulary/3a/u3/v-49cb0311695822.jpg",
+          "alt": "Illustration of 잔디 — grass.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%8A%B5%EB%8F%84",
+          "ko": "습도",
+          "en": "humidity",
+          "key": "v-67cf7fb9d0d1ec",
+          "src": "assets/vocabulary/3a/u3/v-67cf7fb9d0d1ec.jpg",
+          "alt": "Illustration of 습도 — humidity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%8B%A0%EA%B2%BD%EC%9D%84%20%EC%93%B0%EB%8B%A4",
+          "ko": "신경을 쓰다",
+          "en": "to pay attention",
+          "key": "v-5ef4ccce5bfe5d",
+          "src": "assets/vocabulary/3a/u3/v-5ef4ccce5bfe5d.jpg",
+          "alt": "Illustration of 신경을 쓰다 — to pay attention.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%97%B0%EC%9E%A5",
+          "ko": "연장",
+          "en": "extension",
+          "key": "v-db4b4a4429dc01",
+          "src": "assets/vocabulary/3a/u3/v-db4b4a4429dc01.jpg",
+          "alt": "Illustration of 연장 — extension.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%B0%98%EB%82%A9",
+          "ko": "반납",
+          "en": "return",
+          "key": "v-7f8cb47eb942a0",
+          "src": "assets/vocabulary/3a/u3/v-7f8cb47eb942a0.jpg",
+          "alt": "Illustration of 반납 — return.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9E%A5%EA%B8%B0%20%EC%9E%90%EB%9E%91",
+          "ko": "장기 자랑",
+          "en": "talent show",
+          "key": "v-db973a4cc5b840",
+          "src": "assets/vocabulary/3a/u3/v-db973a4cc5b840.jpg",
+          "alt": "Illustration of 장기 자랑 — talent show.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EB%B0%95%EB%9E%8C%ED%9A%8C",
+          "ko": "박람회",
+          "en": "trade show",
+          "key": "v-e87408f9889f12",
+          "src": "assets/vocabulary/3a/u3/v-e87408f9889f12.jpg",
+          "alt": "Illustration of 박람회 — trade show.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%9C%A0%EC%B1%84%EA%BD%83",
+          "ko": "유채꽃",
+          "en": "rapeseed flower",
+          "key": "v-eda4db5ecf91bd",
+          "src": "assets/vocabulary/3a/u3/v-eda4db5ecf91bd.jpg",
+          "alt": "Illustration of 유채꽃 — rapeseed flower.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EA%B0%9C%EB%B4%89%ED%95%98%EB%8B%A4",
+          "ko": "개봉하다",
+          "en": "to release",
+          "key": "v-3628149c19629b",
+          "src": "assets/vocabulary/3a/u3/v-3628149c19629b.jpg",
+          "alt": "Illustration of 개봉하다 — to release.",
+          "status": "ready",
+          "reuseFrom": "4a-u2-hard-%EA%B0%9C%EB%B4%89%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u2/v-939a5382c535bf.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%A0%9C%EC%9E%91%20%EB%B0%9C%ED%91%9C%ED%9A%8C",
+          "ko": "제작 발표회",
+          "en": "production premiere",
+          "key": "v-b62dcc6e12c877",
+          "src": "assets/vocabulary/3a/u3/v-b62dcc6e12c877.jpg",
+          "alt": "Illustration of 제작 발표회 — production premiere.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%97%AD%ED%95%A0",
+          "ko": "역할",
+          "en": "role",
+          "key": "v-cecd058d406ef2",
+          "src": "assets/vocabulary/3a/u3/v-cecd058d406ef2.jpg",
+          "alt": "Illustration of 역할 — role.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u3-hard-%EC%98%A4%EC%A7%80",
+          "ko": "오지",
+          "en": "remote area",
+          "key": "v-3f1bb53ee65858",
+          "src": "assets/vocabulary/3a/u3/v-3f1bb53ee65858.jpg",
+          "alt": "Illustration of 오지 — remote area.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
