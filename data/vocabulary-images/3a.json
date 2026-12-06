@@ -4961,6 +4961,718 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 7,
+      "title": "소비와 절약",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u7-standard-%EC%88%98%EC%9E%85",
+          "ko": "수입",
+          "en": "income",
+          "key": "v-6110154f1b36ea",
+          "src": "assets/vocabulary/3a/u7/v-6110154f1b36ea.jpg",
+          "alt": "Illustration of 수입 — income.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%A0%88%EC%95%BD%ED%95%98%EB%8B%A4",
+          "ko": "절약하다",
+          "en": "to conserve",
+          "key": "v-89772609b647fd",
+          "src": "assets/vocabulary/3a/u7/v-89772609b647fd.jpg",
+          "alt": "Illustration of 절약하다 — to conserve.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%B6%80%EC%A1%B1%ED%95%98%EB%8B%A4",
+          "ko": "부족하다",
+          "en": "to not have enough",
+          "key": "v-61b91e526d20b1",
+          "src": "assets/vocabulary/3a/u7/v-61b91e526d20b1.jpg",
+          "alt": "Illustration of 부족하다 — to not have enough.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%A7%80%EC%B6%9C",
+          "ko": "지출",
+          "en": "expense",
+          "key": "v-1e96bbb8eb5b7f",
+          "src": "assets/vocabulary/3a/u7/v-1e96bbb8eb5b7f.jpg",
+          "alt": "Illustration of 지출 — expense.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%A0%80%EC%B6%95%ED%95%98%EB%8B%A4",
+          "ko": "저축하다",
+          "en": "to save",
+          "key": "v-f400d78751ba23",
+          "src": "assets/vocabulary/3a/u7/v-f400d78751ba23.jpg",
+          "alt": "Illustration of 저축하다 — to save.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%B6%A9%EB%B6%84%ED%95%98%EB%8B%A4",
+          "ko": "충분하다",
+          "en": "to be enough",
+          "key": "v-f9328f6a5f5a58",
+          "src": "assets/vocabulary/3a/u7/v-f9328f6a5f5a58.jpg",
+          "alt": "Illustration of 충분하다 — to be enough.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%8A%98%EB%8B%A4",
+          "ko": "늘다",
+          "en": "to increase",
+          "key": "v-d36dacf220d4bb",
+          "src": "assets/vocabulary/3a/u7/v-d36dacf220d4bb.jpg",
+          "alt": "Illustration of 늘다 — to increase.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%82%AD%EB%B9%84%ED%95%98%EB%8B%A4",
+          "ko": "낭비하다",
+          "en": "to waste",
+          "key": "v-dd8842d5588bb9",
+          "src": "assets/vocabulary/3a/u7/v-dd8842d5588bb9.jpg",
+          "alt": "Illustration of 낭비하다 — to waste.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%A4%84%EB%8B%A4",
+          "ko": "줄다",
+          "en": "to decrease",
+          "key": "v-267b104567d475",
+          "src": "assets/vocabulary/3a/u7/v-267b104567d475.jpg",
+          "alt": "Illustration of 줄다 — to decrease.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EA%B3%BC%EC%86%8C%EB%B9%84%ED%95%98%EB%8B%A4",
+          "ko": "과소비하다",
+          "en": "to overspend",
+          "key": "v-419399274a01c5",
+          "src": "assets/vocabulary/3a/u7/v-419399274a01c5.jpg",
+          "alt": "Illustration of 과소비하다 — to overspend.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%82%A8%EB%8B%A4",
+          "ko": "남다",
+          "en": "to be left over",
+          "key": "v-bfca57b125d556",
+          "src": "assets/vocabulary/3a/u7/v-bfca57b125d556.jpg",
+          "alt": "Illustration of 남다 — to be left over.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%95%84%EB%81%BC%EB%8B%A4",
+          "ko": "아끼다",
+          "en": "to spare",
+          "key": "v-9e4447037b6d75",
+          "src": "assets/vocabulary/3a/u7/v-9e4447037b6d75.jpg",
+          "alt": "Illustration of 아끼다 — to spare.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%AA%A8%EC%9E%90%EB%9D%BC%EB%8B%A4",
+          "ko": "모자라다",
+          "en": "to be short on",
+          "key": "v-53cf13b303861f",
+          "src": "assets/vocabulary/3a/u7/v-53cf13b303861f-v3.jpg",
+          "alt": "Illustration of 모자라다 — to be short on.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%A0%81%EB%8B%B9%ED%95%98%EB%8B%A4",
+          "ko": "적당하다",
+          "en": "to be adequate",
+          "key": "v-40e17acce0efc5",
+          "src": "assets/vocabulary/3a/u7/v-40e17acce0efc5.jpg",
+          "alt": "Illustration of 적당하다 — to be adequate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%82%AC%EA%B5%90%EC%A0%81%EC%9D%B4%EB%8B%A4",
+          "ko": "사교적이다",
+          "en": "to be sociable",
+          "key": "v-85f11f40f159ab",
+          "src": "assets/vocabulary/3a/u7/v-85f11f40f159ab.jpg",
+          "alt": "Illustration of 사교적이다 — to be sociable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%A4%91%EA%B3%A0",
+          "ko": "중고",
+          "en": "used",
+          "key": "v-27acd55014e92c",
+          "src": "assets/vocabulary/3a/u7/v-27acd55014e92c-v2.jpg",
+          "alt": "Illustration of 중고 — used.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%A0%81%EB%8B%A4",
+          "ko": "적다",
+          "en": "to write",
+          "key": "v-8a851bf0113fc8",
+          "src": "assets/vocabulary/3a/u7/v-8a851bf0113fc8.jpg",
+          "alt": "Illustration of 적다 — to write.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%A4%84%EC%9D%B4%EB%8B%A4",
+          "ko": "줄이다",
+          "en": "to reduce",
+          "key": "v-275301c848bbab",
+          "src": "assets/vocabulary/3a/u7/v-275301c848bbab.jpg",
+          "alt": "Illustration of 줄이다 — to reduce.",
+          "status": "ready",
+          "reuseFrom": "4a-u7-standard-%EC%A4%84%EC%9D%B4%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u7/v-275301c848bbab.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%AA%A9%ED%91%9C",
+          "ko": "목표",
+          "en": "goal",
+          "key": "v-5fb4875165bbfd",
+          "src": "assets/vocabulary/3a/u7/v-5fb4875165bbfd.jpg",
+          "alt": "Illustration of 목표 — goal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%99%B8%EC%8B%9D",
+          "ko": "외식",
+          "en": "dine out",
+          "key": "v-7a47a9777c9ed4",
+          "src": "assets/vocabulary/3a/u7/v-7a47a9777c9ed4.jpg",
+          "alt": "Illustration of 외식 — dine out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EA%B3%A4%EB%9E%80%ED%95%98%EB%8B%A4",
+          "ko": "곤란하다",
+          "en": "to be difficult",
+          "key": "v-abf6ecdf8e17c5",
+          "src": "assets/vocabulary/3a/u7/v-abf6ecdf8e17c5.jpg",
+          "alt": "Illustration of 곤란하다 — to be difficult.",
+          "status": "ready",
+          "reuseFrom": "4a-u4-hard-%EA%B3%A4%EB%9E%80%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u4/v-abf6ecdf8e17c5.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%A7%9D%EC%84%A4%EC%9D%B4%EB%8B%A4",
+          "ko": "망설이다",
+          "en": "to hesitate",
+          "key": "v-4bc8c99bcefc14",
+          "src": "assets/vocabulary/3a/u7/v-4bc8c99bcefc14.jpg",
+          "alt": "Illustration of 망설이다 — to hesitate.",
+          "status": "ready",
+          "reuseFrom": "4a-u3-hard-%EB%A7%9D%EC%84%A4%EC%9D%B4%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u3/v-4bc8c99bcefc14.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%AC%B4%EC%A1%B0%EA%B1%B4",
+          "ko": "무조건",
+          "en": "unconditionally",
+          "key": "v-c7dd9e6ad8eef9",
+          "src": "assets/vocabulary/3a/u7/v-c7dd9e6ad8eef9.jpg",
+          "alt": "Illustration of 무조건 — unconditionally.",
+          "status": "ready",
+          "reuseFrom": "4a-u8-standard-%EB%AC%B4%EC%A1%B0%EA%B1%B4",
+          "sourceAsset": "assets/vocabulary/4a/u8/v-c7dd9e6ad8eef9.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%84%A4%EB%AC%B8%20%EC%A1%B0%EC%82%AC",
+          "ko": "설문 조사",
+          "en": "survey",
+          "key": "v-1643028d7f0d61",
+          "src": "assets/vocabulary/3a/u7/v-1643028d7f0d61.jpg",
+          "alt": "Illustration of 설문 조사 — survey.",
+          "status": "ready",
+          "reuseFrom": "3a-u3-hard-%EC%84%A4%EB%AC%B8%20%EC%A1%B0%EC%82%AC",
+          "sourceAsset": "assets/vocabulary/3a/u3/v-1643028d7f0d61.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-1%EC%9D%B8%20%EB%B0%A9%EC%86%A1",
+          "ko": "1인 방송",
+          "en": "one-person broadcasting",
+          "key": "v-5fa338fc542750",
+          "src": "assets/vocabulary/3a/u7/v-5fa338fc542750.jpg",
+          "alt": "Illustration of 1인 방송 — one-person broadcasting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%83%81%ED%95%98%EB%8B%A4",
+          "ko": "상하다",
+          "en": "to go bad",
+          "key": "v-d913a54263f626",
+          "src": "assets/vocabulary/3a/u7/v-d913a54263f626.jpg",
+          "alt": "Illustration of 상하다 — to go bad.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%98%A4%ED%9E%88%EB%A0%A4",
+          "ko": "오히려",
+          "en": "rather",
+          "key": "v-89f4108609f14e",
+          "src": "assets/vocabulary/3a/u7/v-89f4108609f14e.jpg",
+          "alt": "Illustration of 오히려 — rather.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%8B%A4%EC%B2%9C%ED%95%98%EB%8B%A4",
+          "ko": "실천하다",
+          "en": "to put something in action",
+          "key": "v-78371de994c801",
+          "src": "assets/vocabulary/3a/u7/v-78371de994c801.jpg",
+          "alt": "Illustration of 실천하다 — to put something in action.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%83%88%EA%B2%83%20%EA%B0%99%EB%8B%A4",
+          "ko": "새것 같다",
+          "en": "to look new",
+          "key": "v-8bfd5ed2128bcb",
+          "src": "assets/vocabulary/3a/u7/v-8bfd5ed2128bcb.jpg",
+          "alt": "Illustration of 새것 같다 — to look new.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%A9%80%EC%A9%A1%ED%95%98%EB%8B%A4",
+          "ko": "멀쩡하다",
+          "en": "to be in good shape",
+          "key": "v-21f3d53988e478",
+          "src": "assets/vocabulary/3a/u7/v-21f3d53988e478.jpg",
+          "alt": "Illustration of 멀쩡하다 — to be in good shape.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EA%B5%AC%EC%9E%85%ED%95%98%EB%8B%A4",
+          "ko": "구입하다",
+          "en": "to buy",
+          "key": "v-9247f7bf522350",
+          "src": "assets/vocabulary/3a/u7/v-9247f7bf522350.jpg",
+          "alt": "Illustration of 구입하다 — to buy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%ED%92%88%EC%A7%88%EC%9D%B4%20%EC%A2%8B%EB%8B%A4",
+          "ko": "품질이 좋다",
+          "en": "to be good quality",
+          "key": "v-cefb28b80cdf1e",
+          "src": "assets/vocabulary/3a/u7/v-cefb28b80cdf1e.jpg",
+          "alt": "Illustration of 품질이 좋다 — to be good quality.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%8B%AB%EC%A6%9D%EC%9D%B4%20%EB%82%98%EB%8B%A4",
+          "ko": "싫증이 나다",
+          "en": "to get tired of",
+          "key": "v-44aca0324af652",
+          "src": "assets/vocabulary/3a/u7/v-44aca0324af652.jpg",
+          "alt": "Illustration of 싫증이 나다 — to get tired of.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%ED%8C%90%EB%A7%A4%ED%95%98%EB%8B%A4",
+          "ko": "판매하다",
+          "en": "to sell",
+          "key": "v-845c972a64671d",
+          "src": "assets/vocabulary/3a/u7/v-845c972a64671d.jpg",
+          "alt": "Illustration of 판매하다 — to sell.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%B2%84%EB%A6%AC%EA%B8%B0%EA%B0%80%20%EC%95%84%EA%B9%9D%EB%8B%A4",
+          "ko": "버리기가 아깝다",
+          "en": "to feel bad about throwing something away",
+          "key": "v-4f9c196eb24f51",
+          "src": "assets/vocabulary/3a/u7/v-4f9c196eb24f51.jpg",
+          "alt": "Illustration of 버리기가 아깝다 — to feel bad about throwing something away.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EC%A7%80%EA%B2%B9%EB%8B%A4",
+          "ko": "지겹다",
+          "en": "to get sick of",
+          "key": "v-50644111628107",
+          "src": "assets/vocabulary/3a/u7/v-50644111628107.jpg",
+          "alt": "Illustration of 지겹다 — to get sick of.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EA%B2%B0%EC%A0%9C%ED%95%98%EB%8B%A4",
+          "ko": "결제하다",
+          "en": "to pay",
+          "key": "v-b758755eb7b646",
+          "src": "assets/vocabulary/3a/u7/v-b758755eb7b646.jpg",
+          "alt": "Illustration of 결제하다 — to pay.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EA%B1%B0%EB%9E%98%ED%95%98%EB%8B%A4",
+          "ko": "거래하다",
+          "en": "to trade",
+          "key": "v-3a75cbf37b9e7e",
+          "src": "assets/vocabulary/3a/u7/v-3a75cbf37b9e7e.jpg",
+          "alt": "Illustration of 거래하다 — to trade.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-standard-%EB%B0%98%ED%92%88%ED%95%98%EB%8B%A4",
+          "ko": "반품하다",
+          "en": "to return",
+          "key": "v-26b75d5e626f2f",
+          "src": "assets/vocabulary/3a/u7/v-26b75d5e626f2f.jpg",
+          "alt": "Illustration of 반품하다 — to return.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EA%B3%A0%EB%9E%98",
+          "ko": "고래",
+          "en": "whale",
+          "key": "v-ee270fccd9c9fe",
+          "src": "assets/vocabulary/3a/u7/v-ee270fccd9c9fe.jpg",
+          "alt": "Illustration of 고래 — whale.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%82%AC%EA%B3%A0%ED%8C%94%EB%8B%A4",
+          "ko": "사고팔다",
+          "en": "to buy and sell",
+          "key": "v-9e54f0b7918e0a",
+          "src": "assets/vocabulary/3a/u7/v-9e54f0b7918e0a.jpg",
+          "alt": "Illustration of 사고팔다 — to buy and sell.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%A7%81%EC%A0%91",
+          "ko": "직접",
+          "en": "personally",
+          "key": "v-8d903a8a575766",
+          "src": "assets/vocabulary/3a/u7/v-8d903a8a575766.jpg",
+          "alt": "Illustration of 직접 — personally.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%B6%88%EC%95%88%ED%95%98%EB%8B%A4",
+          "ko": "불안하다",
+          "en": "to be anxious",
+          "key": "v-ec7e2d0043979d",
+          "src": "assets/vocabulary/3a/u7/v-ec7e2d0043979d.jpg",
+          "alt": "Illustration of 불안하다 — to be anxious.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%ED%8C%90%EB%A7%A4%EC%9E%90",
+          "ko": "판매자",
+          "en": "seller",
+          "key": "v-cadebc4af5066c",
+          "src": "assets/vocabulary/3a/u7/v-cadebc4af5066c.jpg",
+          "alt": "Illustration of 판매자 — seller.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EA%B5%AC%EB%A7%A4%EC%9E%90",
+          "ko": "구매자",
+          "en": "buyer",
+          "key": "v-4bb00b23b4ea75",
+          "src": "assets/vocabulary/3a/u7/v-4bb00b23b4ea75.jpg",
+          "alt": "Illustration of 구매자 — buyer.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%A0%84%EC%9E%90%20%ED%94%BC%EC%95%84%EB%85%B8",
+          "ko": "전자 피아노",
+          "en": "digital piano",
+          "key": "v-91d9c65df744e4",
+          "src": "assets/vocabulary/3a/u7/v-91d9c65df744e4.jpg",
+          "alt": "Illustration of 전자 피아노 — digital piano.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%A7%81%EA%B1%B0%EB%9E%98",
+          "ko": "직거래",
+          "en": "direct transaction",
+          "key": "v-a4029a0ef4cd8d",
+          "src": "assets/vocabulary/3a/u7/v-a4029a0ef4cd8d.jpg",
+          "alt": "Illustration of 직거래 — direct transaction.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%84%B1%EB%8A%A5",
+          "ko": "성능",
+          "en": "performance",
+          "key": "v-d17328a0775e7d",
+          "src": "assets/vocabulary/3a/u7/v-d17328a0775e7d.jpg",
+          "alt": "Illustration of 성능 — performance.",
+          "status": "ready",
+          "reuseFrom": "3a-u3-hard-%EC%84%B1%EB%8A%A5",
+          "sourceAsset": "assets/vocabulary/3a/u3/v-d17328a0775e7d.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%84%A4%EC%B9%98%EB%90%98%EB%8B%A4",
+          "ko": "설치되다",
+          "en": "to be installed",
+          "key": "v-295afa74640178",
+          "src": "assets/vocabulary/3a/u7/v-295afa74640178.jpg",
+          "alt": "Illustration of 설치되다 — to be installed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%9A%B4%EB%8F%99%20%EA%B8%B0%EA%B5%AC",
+          "ko": "운동 기구",
+          "en": "exercise equipment",
+          "key": "v-d54b3c067c2434",
+          "src": "assets/vocabulary/3a/u7/v-d54b3c067c2434.jpg",
+          "alt": "Illustration of 운동 기구 — exercise equipment.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EA%BD%A4",
+          "ko": "꽤",
+          "en": "quite",
+          "key": "v-5585e4e9f9b40d",
+          "src": "assets/vocabulary/3a/u7/v-5585e4e9f9b40d.jpg",
+          "alt": "Illustration of 꽤 — quite.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EA%B7%80%EC%B0%AE%EB%8B%A4",
+          "ko": "귀찮다",
+          "en": "to be troublesome",
+          "key": "v-8588af46a25379",
+          "src": "assets/vocabulary/3a/u7/v-8588af46a25379.jpg",
+          "alt": "Illustration of 귀찮다 — to be troublesome.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%82%AC%EC%9D%80%ED%92%88",
+          "ko": "사은품",
+          "en": "free gift",
+          "key": "v-123553a0f9963f",
+          "src": "assets/vocabulary/3a/u7/v-123553a0f9963f.jpg",
+          "alt": "Illustration of 사은품 — free gift.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%B0%A5%EC%86%A5",
+          "ko": "밥솥",
+          "en": "rice cooker",
+          "key": "v-b3bff10e2294d2",
+          "src": "assets/vocabulary/3a/u7/v-b3bff10e2294d2.jpg",
+          "alt": "Illustration of 밥솥 — rice cooker.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%ED%86%B5%EC%8B%A0%EB%B9%84",
+          "ko": "통신비",
+          "en": "cell phone bill",
+          "key": "v-69237958ed8f77",
+          "src": "assets/vocabulary/3a/u7/v-69237958ed8f77.jpg",
+          "alt": "Illustration of 통신비 — cell phone bill.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%97%90%EB%84%88%EC%A7%80",
+          "ko": "에너지",
+          "en": "energy",
+          "key": "v-25087c7563617c",
+          "src": "assets/vocabulary/3a/u7/v-25087c7563617c.jpg",
+          "alt": "Illustration of 에너지 — energy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EA%B5%90%ED%9B%88",
+          "ko": "교훈",
+          "en": "moral",
+          "key": "v-ed4c31791cb311",
+          "src": "assets/vocabulary/3a/u7/v-ed4c31791cb311.jpg",
+          "alt": "Illustration of 교훈 — moral.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%8B%A0%EC%9E%85%20%EC%82%AC%EC%9B%90",
+          "ko": "신입 사원",
+          "en": "new employee",
+          "key": "v-3a66eed4ff193e",
+          "src": "assets/vocabulary/3a/u7/v-3a66eed4ff193e.jpg",
+          "alt": "Illustration of 신입 사원 — new employee.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%B6%95%EC%9D%98%EA%B8%88",
+          "ko": "축의금",
+          "en": "congratulatory money",
+          "key": "v-c57fccaedd043e",
+          "src": "assets/vocabulary/3a/u7/v-c57fccaedd043e.jpg",
+          "alt": "Illustration of 축의금 — congratulatory money.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%B0%98%ED%95%98%EB%8B%A4",
+          "ko": "반하다",
+          "en": "to fall for",
+          "key": "v-f515b43522deb5",
+          "src": "assets/vocabulary/3a/u7/v-f515b43522deb5.jpg",
+          "alt": "Illustration of 반하다 — to fall for.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%95%84%EC%B9%A8%EC%9E%A0%EC%9D%B4%20%EB%A7%8E%EB%8B%A4",
+          "ko": "아침잠이 많다",
+          "en": "to be a late sleeper/have trouble getting up in the morning",
+          "key": "v-c6da97c7d6b4c5",
+          "src": "assets/vocabulary/3a/u7/v-c6da97c7d6b4c5.jpg",
+          "alt": "Illustration of 아침잠이 많다 — to be a late sleeper/have trouble getting up in the morning.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%A7%A4%EC%9E%A5",
+          "ko": "매장",
+          "en": "store",
+          "key": "v-96703fc928e5d9",
+          "src": "assets/vocabulary/3a/u7/v-96703fc928e5d9.jpg",
+          "alt": "Illustration of 매장 — store.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EA%BD%89%20%EB%81%BC%EB%8B%A4",
+          "ko": "꽉 끼다",
+          "en": "to be tight",
+          "key": "v-3a61e9594c80bb",
+          "src": "assets/vocabulary/3a/u7/v-3a61e9594c80bb.jpg",
+          "alt": "Illustration of 꽉 끼다 — to be tight.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%A6%AC%EB%B3%B8",
+          "ko": "리본",
+          "en": "ribbon",
+          "key": "v-4c4194551e0121",
+          "src": "assets/vocabulary/3a/u7/v-4c4194551e0121.jpg",
+          "alt": "Illustration of 리본 — ribbon.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%ED%97%90%EB%A0%81%ED%95%98%EB%8B%A4",
+          "ko": "헐렁하다",
+          "en": "to be loose",
+          "key": "v-f03f7504d19b9d",
+          "src": "assets/vocabulary/3a/u7/v-f03f7504d19b9d.jpg",
+          "alt": "Illustration of 헐렁하다 — to be loose.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%A1%B0%EC%B9%B4",
+          "ko": "조카",
+          "en": "niece/nephew",
+          "key": "v-76b9d75c5edb9c",
+          "src": "assets/vocabulary/3a/u7/v-76b9d75c5edb9c.jpg",
+          "alt": "Illustration of 조카 — niece/nephew.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EB%B0%89%EB%8B%A4",
+          "ko": "밉다",
+          "en": "to be unlikable/detestable",
+          "key": "v-80f360648ca6af",
+          "src": "assets/vocabulary/3a/u7/v-80f360648ca6af.jpg",
+          "alt": "Illustration of 밉다 — to be unlikable/detestable.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%B9%98%EC%9A%B0%EB%8B%A4",
+          "ko": "치우다",
+          "en": "to put away",
+          "key": "v-5756455aada0b8",
+          "src": "assets/vocabulary/3a/u7/v-5756455aada0b8.jpg",
+          "alt": "Illustration of 치우다 — to put away.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u7-hard-%EC%9E%91%EC%84%B1%ED%95%98%EB%8B%A4",
+          "ko": "작성하다",
+          "en": "to fill out",
+          "key": "v-bd10e80c2fe5a7",
+          "src": "assets/vocabulary/3a/u7/v-bd10e80c2fe5a7.jpg",
+          "alt": "Illustration of 작성하다 — to fill out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
