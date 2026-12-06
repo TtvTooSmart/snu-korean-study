@@ -2979,6 +2979,884 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "3a",
+      "unit": 5,
+      "title": "음식과 조리법",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "3a-u5-standard-%EA%B3%A0%EC%86%8C%ED%95%98%EB%8B%A4",
+          "ko": "고소하다",
+          "en": "to be toasty/nutty",
+          "key": "v-1f39cdd139ff8a",
+          "src": "assets/vocabulary/3a/u5/v-1f39cdd139ff8a.jpg",
+          "alt": "Illustration of 고소하다 — to be toasty/nutty.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%AB%84%EA%B9%83%ED%95%98%EB%8B%A4",
+          "ko": "쫄깃하다",
+          "en": "to be chewy",
+          "key": "v-91e3a415abef2f",
+          "src": "assets/vocabulary/3a/u5/v-91e3a415abef2f.jpg",
+          "alt": "Illustration of 쫄깃하다 — to be chewy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%9E%85%EC%9D%B4%20%EC%8B%AC%EC%8B%AC%ED%95%98%EB%8B%A4",
+          "ko": "입이 심심하다",
+          "en": "to have the snacking urge",
+          "key": "v-3753d625065e48",
+          "src": "assets/vocabulary/3a/u5/v-3753d625065e48.jpg",
+          "alt": "Illustration of 입이 심심하다 — to have the snacking urge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%A7%A4%EC%BD%A4%ED%95%98%EB%8B%A4",
+          "ko": "매콤하다",
+          "en": "to be spicy",
+          "key": "v-03b50904148e3c",
+          "src": "assets/vocabulary/3a/u5/v-03b50904148e3c.jpg",
+          "alt": "Illustration of 매콤하다 — to be spicy.",
+          "status": "ready",
+          "reuseFrom": "4a-u5-hard-%EB%A7%A4%EC%BD%A4%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/4a/u5/v-03b50904148e3c.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%97%B0%ED%95%98%EB%8B%A4",
+          "ko": "연하다",
+          "en": "to be tender",
+          "key": "v-970d99598756b2",
+          "src": "assets/vocabulary/3a/u5/v-970d99598756b2.jpg",
+          "alt": "Illustration of 연하다 — to be tender.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%B6%9C%EC%B6%9C%ED%95%98%EB%8B%A4",
+          "ko": "출출하다",
+          "en": "to be slightly hungry",
+          "key": "v-10fbbe6d2e60b9",
+          "src": "assets/vocabulary/3a/u5/v-10fbbe6d2e60b9.jpg",
+          "alt": "Illustration of 출출하다 — to be slightly hungry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%8B%B1%EA%B2%81%EB%8B%A4",
+          "ko": "싱겁다",
+          "en": "to be bland",
+          "key": "v-00ae296338d4e1",
+          "src": "assets/vocabulary/3a/u5/v-00ae296338d4e1.jpg",
+          "alt": "Illustration of 싱겁다 — to be bland.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%A7%88%EA%B8%B0%EB%8B%A4",
+          "ko": "질기다",
+          "en": "to be tough",
+          "key": "v-697bc525e0d97e",
+          "src": "assets/vocabulary/3a/u5/v-697bc525e0d97e.jpg",
+          "alt": "Illustration of 질기다 — to be tough.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%8A%90%EB%81%BC%ED%95%98%EB%8B%A4",
+          "ko": "느끼하다",
+          "en": "to be oily",
+          "key": "v-b839cbaf93dd1a",
+          "src": "assets/vocabulary/3a/u5/v-b839cbaf93dd1a.jpg",
+          "alt": "Illustration of 느끼하다 — to be oily.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%B0%94%EC%82%AD%ED%95%98%EB%8B%A4",
+          "ko": "바삭하다",
+          "en": "to be crispy",
+          "key": "v-f822433244cdfc",
+          "src": "assets/vocabulary/3a/u5/v-f822433244cdfc.jpg",
+          "alt": "Illustration of 바삭하다 — to be crispy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B6%81%EC%A4%91%EB%96%A1%EB%B3%B6%EC%9D%B4",
+          "ko": "궁중떡볶이",
+          "en": "royal court rice cakes",
+          "key": "v-38c5e68ea02671",
+          "src": "assets/vocabulary/3a/u5/v-38c5e68ea02671.jpg",
+          "alt": "Illustration of 궁중떡볶이 — royal court rice cakes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%8A%80%EA%B9%80",
+          "ko": "튀김",
+          "en": "fried food",
+          "key": "v-f2b57b7e1c1e1d",
+          "src": "assets/vocabulary/3a/u5/v-f2b57b7e1c1e1d.jpg",
+          "alt": "Illustration of 튀김 — fried food.",
+          "status": "ready",
+          "reuseFrom": "4a-u2-hard-%ED%8A%80%EA%B9%80",
+          "sourceAsset": "assets/vocabulary/4a/u2/v-f2b57b7e1c1e1d.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%83%88%EC%9A%B0",
+          "ko": "새우",
+          "en": "shrimp",
+          "key": "v-78886f23a75450",
+          "src": "assets/vocabulary/3a/u5/v-78886f23a75450.jpg",
+          "alt": "Illustration of 새우 — shrimp.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B0%84%EB%8B%A8%ED%95%98%EB%8B%A4",
+          "ko": "간단하다",
+          "en": "to be simple",
+          "key": "v-a77bb4a53ff4f0",
+          "src": "assets/vocabulary/3a/u5/v-a77bb4a53ff4f0.jpg",
+          "alt": "Illustration of 간단하다 — to be simple.",
+          "status": "ready",
+          "reuseFrom": "3a-u4-hard-%EA%B0%84%EB%8B%A8%ED%95%98%EB%8B%A4",
+          "sourceAsset": "assets/vocabulary/3a/u4/v-a77bb4a53ff4f0.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B5%AD%EB%AC%BC%EC%9D%B4%20%EC%8B%9C%EC%9B%90%ED%95%98%EB%8B%A4",
+          "ko": "국물이 시원하다",
+          "en": "broth hits the spot",
+          "key": "v-b2a2f243a69507",
+          "src": "assets/vocabulary/3a/u5/v-b2a2f243a69507.jpg",
+          "alt": "Illustration of 국물이 시원하다 — broth hits the spot.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B8%B0%EB%8C%80%EB%A5%BC%20%ED%95%98%EB%8B%A4",
+          "ko": "기대를 하다",
+          "en": "to anticipate",
+          "key": "v-acdbc0a867e965",
+          "src": "assets/vocabulary/3a/u5/v-acdbc0a867e965.jpg",
+          "alt": "Illustration of 기대를 하다 — to anticipate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%8B%B4%EB%B0%B1%ED%95%98%EB%8B%A4",
+          "ko": "담백하다",
+          "en": "to be light/clean",
+          "key": "v-a1caf87005f623",
+          "src": "assets/vocabulary/3a/u5/v-a1caf87005f623.jpg",
+          "alt": "Illustration of 담백하다 — to be light/clean.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%8B%AC%EC%BD%A4%ED%95%98%EB%8B%A4",
+          "ko": "달콤하다",
+          "en": "to be sweet",
+          "key": "v-4751f1f8f99a38",
+          "src": "assets/vocabulary/3a/u5/v-4751f1f8f99a38.jpg",
+          "alt": "Illustration of 달콤하다 — to be sweet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%9E%BC",
+          "ko": "잼",
+          "en": "jam",
+          "key": "v-bd46cafd9d5ab1",
+          "src": "assets/vocabulary/3a/u5/v-bd46cafd9d5ab1.jpg",
+          "alt": "Illustration of 잼 — jam.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%96%91%EB%85%90%EC%B9%98%ED%82%A8",
+          "ko": "양념치킨",
+          "en": "seasoned chicken",
+          "key": "v-dc4bc1f8fa9e65",
+          "src": "assets/vocabulary/3a/u5/v-dc4bc1f8fa9e65.jpg",
+          "alt": "Illustration of 양념치킨 — seasoned chicken.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%93%9C%EC%B9%98%ED%82%A8",
+          "ko": "프라이드치킨",
+          "en": "fried chicken",
+          "key": "v-31a19c3c8f6e41",
+          "src": "assets/vocabulary/3a/u5/v-31a19c3c8f6e41.jpg",
+          "alt": "Illustration of 프라이드치킨 — fried chicken.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%8B%9D%EC%82%AC%EB%A5%BC%20%EA%B1%B0%EB%A5%B4%EB%8B%A4",
+          "ko": "식사를 거르다",
+          "en": "to skip a meal",
+          "key": "v-49932f87908eee",
+          "src": "assets/vocabulary/3a/u5/v-49932f87908eee.jpg",
+          "alt": "Illustration of 식사를 거르다 — to skip a meal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B5%B6%EB%8B%A4",
+          "ko": "굶다",
+          "en": "to starve",
+          "key": "v-510757e206b64b",
+          "src": "assets/vocabulary/3a/u5/v-510757e206b64b.jpg",
+          "alt": "Illustration of 굶다 — to starve.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%BF%80",
+          "ko": "꿀",
+          "en": "honey",
+          "key": "v-062432a9795023",
+          "src": "assets/vocabulary/3a/u5/v-062432a9795023.jpg",
+          "alt": "Illustration of 꿀 — honey.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B0%84%ED%8E%B8%ED%95%98%EB%8B%A4",
+          "ko": "간편하다",
+          "en": "to be convenient",
+          "key": "v-6eeded1e1faa6b",
+          "src": "assets/vocabulary/3a/u5/v-6eeded1e1faa6b.jpg",
+          "alt": "Illustration of 간편하다 — to be convenient.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%95%B4%EB%AC%BC%ED%8C%8C%EC%A0%84",
+          "ko": "해물파전",
+          "en": "seafood green onion pancake",
+          "key": "v-8ca9752e28ca62",
+          "src": "assets/vocabulary/3a/u5/v-8ca9752e28ca62.jpg",
+          "alt": "Illustration of 해물파전 — seafood green onion pancake.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%B0%80%EA%B0%80%EB%A3%A8",
+          "ko": "밀가루",
+          "en": "flour",
+          "key": "v-5e9da3a8d9c637",
+          "src": "assets/vocabulary/3a/u5/v-5e9da3a8d9c637.jpg",
+          "alt": "Illustration of 밀가루 — flour.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%95%B4%EB%AC%BC",
+          "ko": "해물",
+          "en": "seafood",
+          "key": "v-db62bef0fc3b0f",
+          "src": "assets/vocabulary/3a/u5/v-db62bef0fc3b0f.jpg",
+          "alt": "Illustration of 해물 — seafood.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%8C%8C",
+          "ko": "파",
+          "en": "green onion",
+          "key": "v-310fc69ef854f7",
+          "src": "assets/vocabulary/3a/u5/v-310fc69ef854f7.jpg",
+          "alt": "Illustration of 파 — green onion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%98%A4%EC%A7%95%EC%96%B4",
+          "ko": "오징어",
+          "en": "squid",
+          "key": "v-0caf1ec40948f0",
+          "src": "assets/vocabulary/3a/u5/v-0caf1ec40948f0.jpg",
+          "alt": "Illustration of 오징어 — squid.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B5%B0%EC%B9%A8%EC%9D%B4%20%EB%8F%8C%EB%8B%A4",
+          "ko": "군침이 돌다",
+          "en": "to be salivating",
+          "key": "v-92f161ea5b0331",
+          "src": "assets/vocabulary/3a/u5/v-92f161ea5b0331.jpg",
+          "alt": "Illustration of 군침이 돌다 — to be salivating.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%95%98%EB%8F%84",
+          "ko": "하도",
+          "en": "so",
+          "key": "v-8661764f6e75ee",
+          "src": "assets/vocabulary/3a/u5/v-8661764f6e75ee.jpg",
+          "alt": "Illustration of 하도 — so.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%9D%BC%EB%B6%80%EB%9F%AC",
+          "ko": "일부러",
+          "en": "deliberately",
+          "key": "v-e184763b619def",
+          "src": "assets/vocabulary/3a/u5/v-e184763b619def.jpg",
+          "alt": "Illustration of 일부러 — deliberately.",
+          "status": "ready",
+          "reuseFrom": "3a-u4-hard-%EC%9D%BC%EB%B6%80%EB%9F%AC",
+          "sourceAsset": "assets/vocabulary/3a/u4/v-e184763b619def.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%8B%A4%EB%93%AC%EB%8B%A4",
+          "ko": "다듬다",
+          "en": "to trim",
+          "key": "v-87ed03376978c2",
+          "src": "assets/vocabulary/3a/u5/v-87ed03376978c2.jpg",
+          "alt": "Illustration of 다듬다 — to trim.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%B0%8C%EB%8B%A4",
+          "ko": "찌다",
+          "en": "to steam",
+          "key": "v-5eba57e7ec6344",
+          "src": "assets/vocabulary/3a/u5/v-5eba57e7ec6344.jpg",
+          "alt": "Illustration of 찌다 — to steam.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%8D%B0%EB%8B%A4",
+          "ko": "썰다",
+          "en": "to chop",
+          "key": "v-dffc4c43f60895",
+          "src": "assets/vocabulary/3a/u5/v-dffc4c43f60895.jpg",
+          "alt": "Illustration of 썰다 — to chop.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%ED%8A%80%EA%B8%B0%EB%8B%A4",
+          "ko": "튀기다",
+          "en": "to deep-fry",
+          "key": "v-911cb1b195025d",
+          "src": "assets/vocabulary/3a/u5/v-911cb1b195025d.jpg",
+          "alt": "Illustration of 튀기다 — to deep-fry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%8B%A4%EC%A7%80%EB%8B%A4",
+          "ko": "다지다",
+          "en": "to mince",
+          "key": "v-6d6a556cd383fe",
+          "src": "assets/vocabulary/3a/u5/v-6d6a556cd383fe.jpg",
+          "alt": "Illustration of 다지다 — to mince.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%82%B6%EB%8B%A4",
+          "ko": "삶다",
+          "en": "to boil",
+          "key": "v-fa821ad5736c4b",
+          "src": "assets/vocabulary/3a/u5/v-fa821ad5736c4b.jpg",
+          "alt": "Illustration of 삶다 — to boil.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%84%9E%EB%8B%A4",
+          "ko": "섞다",
+          "en": "to mix",
+          "key": "v-022da7813114e1",
+          "src": "assets/vocabulary/3a/u5/v-022da7813114e1.jpg",
+          "alt": "Illustration of 섞다 — to mix.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%B6%80%EC%B9%98%EB%8B%A4",
+          "ko": "부치다",
+          "en": "to fry",
+          "key": "v-86b181fe4ddc3d",
+          "src": "assets/vocabulary/3a/u5/v-86b181fe4ddc3d.jpg",
+          "alt": "Illustration of 부치다 — to fry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EC%A0%93%EB%8B%A4",
+          "ko": "젓다",
+          "en": "to stir",
+          "key": "v-1a6b725283f9d5",
+          "src": "assets/vocabulary/3a/u5/v-1a6b725283f9d5.jpg",
+          "alt": "Illustration of 젓다 — to stir.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EA%B5%BD%EB%8B%A4",
+          "ko": "굽다",
+          "en": "to grill",
+          "key": "v-f55eebd9f40b56",
+          "src": "assets/vocabulary/3a/u5/v-f55eebd9f40b56.jpg",
+          "alt": "Illustration of 굽다 — to grill.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%B3%B6%EB%8B%A4",
+          "ko": "볶다",
+          "en": "to stir-fry",
+          "key": "v-e7b7f6b8c8ec93",
+          "src": "assets/vocabulary/3a/u5/v-e7b7f6b8c8ec93.jpg",
+          "alt": "Illustration of 볶다 — to stir-fry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-standard-%EB%81%93%EC%9D%B4%EB%8B%A4",
+          "ko": "끓이다",
+          "en": "to boil/bring to a boil",
+          "key": "v-0f62eb6c6dd073",
+          "src": "assets/vocabulary/3a/u5/v-0f62eb6c6dd073.jpg",
+          "alt": "Illustration of 끓이다 — to boil/bring to a boil.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%98%A4%EB%AF%88%EB%A0%9B",
+          "ko": "오믈렛",
+          "en": "omelet",
+          "key": "v-791903558d5e59",
+          "src": "assets/vocabulary/3a/u5/v-791903558d5e59.jpg",
+          "alt": "Illustration of 오믈렛 — omelet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%8B%AC%EA%B1%80",
+          "ko": "달걀",
+          "en": "egg",
+          "key": "v-5cc6520fd171be",
+          "src": "assets/vocabulary/3a/u5/v-5cc6520fd171be.jpg",
+          "alt": "Illustration of 달걀 — egg.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%8C%80%EC%8B%A0",
+          "ko": "대신",
+          "en": "instead of",
+          "key": "v-7dddd0801eb9ed",
+          "src": "assets/vocabulary/3a/u5/v-7dddd0801eb9ed.jpg",
+          "alt": "Illustration of 대신 — instead of.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B0%84%EC%9E%A5",
+          "ko": "간장",
+          "en": "soy sauce",
+          "key": "v-b7f14fef7c89df",
+          "src": "assets/vocabulary/3a/u5/v-b7f14fef7c89df.jpg",
+          "alt": "Illustration of 간장 — soy sauce.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%96%91%EB%85%90",
+          "ko": "양념",
+          "en": "seasoning",
+          "key": "v-caaecf716ff6d8",
+          "src": "assets/vocabulary/3a/u5/v-caaecf716ff6d8.jpg",
+          "alt": "Illustration of 양념 — seasoning.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%96%91%ED%8C%8C",
+          "ko": "양파",
+          "en": "onion",
+          "key": "v-ea6928349544dd",
+          "src": "assets/vocabulary/3a/u5/v-ea6928349544dd.jpg",
+          "alt": "Illustration of 양파 — onion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%B2%84%EC%84%AF",
+          "ko": "버섯",
+          "en": "mushroom",
+          "key": "v-428dcd0b99d6ad",
+          "src": "assets/vocabulary/3a/u5/v-428dcd0b99d6ad.jpg",
+          "alt": "Illustration of 버섯 — mushroom.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%9B%84%EC%B6%94",
+          "ko": "후추",
+          "en": "pepper",
+          "key": "v-46babebec7f800",
+          "src": "assets/vocabulary/3a/u5/v-46babebec7f800.jpg",
+          "alt": "Illustration of 후추 — pepper.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%96%91%EB%85%90%EC%9E%A5",
+          "ko": "양념장",
+          "en": "marinade",
+          "key": "v-df38f09ea3e43e",
+          "src": "assets/vocabulary/3a/u5/v-df38f09ea3e43e.jpg",
+          "alt": "Illustration of 양념장 — marinade.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%9E%AC%EC%9A%B0%EB%8B%A4",
+          "ko": "재우다",
+          "en": "to marinate",
+          "key": "v-dfdbf8f192c1ed",
+          "src": "assets/vocabulary/3a/u5/v-dfdbf8f192c1ed.jpg",
+          "alt": "Illustration of 재우다 — to marinate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%94%84%EB%9D%BC%EC%9D%B4%ED%8C%AC",
+          "ko": "프라이팬",
+          "en": "fry pan",
+          "key": "v-7731b09e55ab89",
+          "src": "assets/vocabulary/3a/u5/v-7731b09e55ab89.jpg",
+          "alt": "Illustration of 프라이팬 — fry pan.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%99%84%EC%84%B1%EB%90%98%EB%8B%A4",
+          "ko": "완성되다",
+          "en": "to be completed",
+          "key": "v-0f4218ab5576a2",
+          "src": "assets/vocabulary/3a/u5/v-0f4218ab5576a2.jpg",
+          "alt": "Illustration of 완성되다 — to be completed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%B9%84%EB%B2%95",
+          "ko": "비법",
+          "en": "secret",
+          "key": "v-6cad2f4f31592b",
+          "src": "assets/vocabulary/3a/u5/v-6cad2f4f31592b.jpg",
+          "alt": "Illustration of 비법 — secret.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B0%88%EB%8B%A4",
+          "ko": "갈다",
+          "en": "to grind",
+          "key": "v-d79185326f9eb3",
+          "src": "assets/vocabulary/3a/u5/v-d79185326f9eb3.jpg",
+          "alt": "Illustration of 갈다 — to grind.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%8C%80%EA%B5%AD%EC%88%98",
+          "ko": "쌀국수",
+          "en": "pho",
+          "key": "v-04a1f99ba0450d",
+          "src": "assets/vocabulary/3a/u5/v-04a1f99ba0450d.jpg",
+          "alt": "Illustration of 쌀국수 — pho.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B3%A0%EC%B6%94",
+          "ko": "고추",
+          "en": "chili pepper",
+          "key": "v-80a1c1ce1a8dbd",
+          "src": "assets/vocabulary/3a/u5/v-80a1c1ce1a8dbd.jpg",
+          "alt": "Illustration of 고추 — chili pepper.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%83%84%EB%B9%84",
+          "ko": "냄비",
+          "en": "pot",
+          "key": "v-59d491a734f537",
+          "src": "assets/vocabulary/3a/u5/v-59d491a734f537.jpg",
+          "alt": "Illustration of 냄비 — pot.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%B6%93%EB%8B%A4",
+          "ko": "붓다",
+          "en": "to pour",
+          "key": "v-6a3956e8e0df5f",
+          "src": "assets/vocabulary/3a/u5/v-6a3956e8e0df5f.jpg",
+          "alt": "Illustration of 붓다 — to pour.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%B0%AC%EB%AC%BC",
+          "ko": "찬물",
+          "en": "cold water",
+          "key": "v-472814a3bc708e",
+          "src": "assets/vocabulary/3a/u5/v-472814a3bc708e.jpg",
+          "alt": "Illustration of 찬물 — cold water.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%88%99%EC%A3%BC",
+          "ko": "숙주",
+          "en": "bean sprouts",
+          "key": "v-12056290062e10",
+          "src": "assets/vocabulary/3a/u5/v-12056290062e10.jpg",
+          "alt": "Illustration of 숙주 — bean sprouts.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B3%A0%EC%88%98",
+          "ko": "고수",
+          "en": "cilantro (coriander)",
+          "key": "v-1215957501bc24",
+          "src": "assets/vocabulary/3a/u5/v-1215957501bc24.jpg",
+          "alt": "Illustration of 고수 — cilantro (coriander).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%A1%B0%EB%A6%AC%EB%B2%95",
+          "ko": "조리법",
+          "en": "recipe",
+          "key": "v-2e548b4c47fadd",
+          "src": "assets/vocabulary/3a/u5/v-2e548b4c47fadd.jpg",
+          "alt": "Illustration of 조리법 — recipe.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%83%80%EC%BD%94",
+          "ko": "타코",
+          "en": "taco",
+          "key": "v-3fd0b29abc6656",
+          "src": "assets/vocabulary/3a/u5/v-3fd0b29abc6656.jpg",
+          "alt": "Illustration of 타코 — taco.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%86%A0%EB%A5%B4%ED%8B%B0%EC%95%BC",
+          "ko": "토르티야",
+          "en": "tortilla",
+          "key": "v-8545e34ba2efc4",
+          "src": "assets/vocabulary/3a/u5/v-8545e34ba2efc4.jpg",
+          "alt": "Illustration of 토르티야 — tortilla.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%8B%9D%EB%8B%A8%EC%9D%84%20%EC%A1%B0%EC%A0%88%ED%95%98%EB%8B%A4",
+          "ko": "식단을 조절하다",
+          "en": "to watch one's diet",
+          "key": "v-d5c599cacf8cb3",
+          "src": "assets/vocabulary/3a/u5/v-d5c599cacf8cb3.jpg",
+          "alt": "Illustration of 식단을 조절하다 — to watch one's diet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%9C%A0%EC%A0%9C%ED%92%88",
+          "ko": "유제품",
+          "en": "dairy product",
+          "key": "v-b6d83c60065ccc",
+          "src": "assets/vocabulary/3a/u5/v-b6d83c60065ccc.jpg",
+          "alt": "Illustration of 유제품 — dairy product.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EB%A5%BC%20%ED%95%98%EB%8B%A4",
+          "ko": "다이어트를 하다",
+          "en": "to go on a diet",
+          "key": "v-82608bd12a405d",
+          "src": "assets/vocabulary/3a/u5/v-82608bd12a405d-v2.jpg",
+          "alt": "Illustration of 다이어트를 하다 — to go on a diet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EA%B7%BC%EC%9C%A1%20%EC%9A%B4%EB%8F%99",
+          "ko": "근육 운동",
+          "en": "muscle exercise",
+          "key": "v-a97a8f2d1f78fd",
+          "src": "assets/vocabulary/3a/u5/v-a97a8f2d1f78fd.jpg",
+          "alt": "Illustration of 근육 운동 — muscle exercise.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%B1%84%EC%8B%9D%EC%A3%BC%EC%9D%98%EC%9E%90",
+          "ko": "채식주의자",
+          "en": "vegetarian",
+          "key": "v-e3004065ff306e",
+          "src": "assets/vocabulary/3a/u5/v-e3004065ff306e.jpg",
+          "alt": "Illustration of 채식주의자 — vegetarian.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%8C%80%EA%B0%80%EB%A3%A8",
+          "ko": "쌀가루",
+          "en": "rice flour",
+          "key": "v-46382b045d89b0",
+          "src": "assets/vocabulary/3a/u5/v-46382b045d89b0.jpg",
+          "alt": "Illustration of 쌀가루 — rice flour.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%91%90%EB%B6%80",
+          "ko": "두부",
+          "en": "tofu",
+          "key": "v-a077dee658683f",
+          "src": "assets/vocabulary/3a/u5/v-a077dee658683f.jpg",
+          "alt": "Illustration of 두부 — tofu.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%B0%B8%EA%B8%B0%EB%A6%84",
+          "ko": "참기름",
+          "en": "sesame oil",
+          "key": "v-15cb50d9b17dcf",
+          "src": "assets/vocabulary/3a/u5/v-15cb50d9b17dcf.jpg",
+          "alt": "Illustration of 참기름 — sesame oil.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%84%A4%EB%A0%81%ED%83%95",
+          "ko": "설렁탕",
+          "en": "ox bone soup",
+          "key": "v-5447859c14415b",
+          "src": "assets/vocabulary/3a/u5/v-5447859c14415b.jpg",
+          "alt": "Illustration of 설렁탕 — ox bone soup.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%9D%B5%ED%9E%88%EB%8B%A4",
+          "ko": "익히다",
+          "en": "to cook",
+          "key": "v-8d3e3de25c4f7b",
+          "src": "assets/vocabulary/3a/u5/v-8d3e3de25c4f7b.jpg",
+          "alt": "Illustration of 익히다 — to cook.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%ED%96%A5%EA%B8%B0%EA%B0%80%20%EB%82%98%EB%8B%A4",
+          "ko": "향기가 나다",
+          "en": "to have a scent",
+          "key": "v-be7e435e5bd730",
+          "src": "assets/vocabulary/3a/u5/v-be7e435e5bd730.jpg",
+          "alt": "Illustration of 향기가 나다 — to have a scent.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%9D%B5%EB%8B%A4",
+          "ko": "익다",
+          "en": "to be cooked",
+          "key": "v-9c16afeec02a62",
+          "src": "assets/vocabulary/3a/u5/v-9c16afeec02a62.jpg",
+          "alt": "Illustration of 익다 — to be cooked.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%9C%A0%EC%9E%90%EC%B0%A8",
+          "ko": "유자차",
+          "en": "citron tea",
+          "key": "v-dcfa7c6389fa00",
+          "src": "assets/vocabulary/3a/u5/v-dcfa7c6389fa00.jpg",
+          "alt": "Illustration of 유자차 — citron tea.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%BF%8C%EB%A6%AC%EB%8B%A4",
+          "ko": "뿌리다",
+          "en": "to sprinkle",
+          "key": "v-8cf340ec431a41",
+          "src": "assets/vocabulary/3a/u5/v-8cf340ec431a41.jpg",
+          "alt": "Illustration of 뿌리다 — to sprinkle.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%A3%BC%EB%AF%BC",
+          "ko": "주민",
+          "en": "resident",
+          "key": "v-d625c148066a73",
+          "src": "assets/vocabulary/3a/u5/v-d625c148066a73.jpg",
+          "alt": "Illustration of 주민 — resident.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EB%86%80%EC%9D%B4%20%EA%B8%B0%EA%B5%AC",
+          "ko": "놀이 기구",
+          "en": "amusement ride",
+          "key": "v-2acfe5ed8e0d74",
+          "src": "assets/vocabulary/3a/u5/v-2acfe5ed8e0d74.jpg",
+          "alt": "Illustration of 놀이 기구 — amusement ride.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "3a-u5-hard-%EC%82%AC%EA%B3%A0%EB%A5%BC%20%EB%A7%89%EB%8B%A4",
+          "ko": "사고를 막다",
+          "en": "to prevent an accident",
+          "key": "v-507d5b0d45cdf6",
+          "src": "assets/vocabulary/3a/u5/v-507d5b0d45cdf6.jpg",
+          "alt": "Illustration of 사고를 막다 — to prevent an accident.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
