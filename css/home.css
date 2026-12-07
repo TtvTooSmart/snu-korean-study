@@ -1,0 +1,55 @@
+/* Home layout, header and in-page dialogs. Loaded last so it can refine earlier rules. */
+
+/* Header: language is the only control left; theme lives in Settings and level
+   sits with the books it filters. */
+.header-controls {display:block;grid-template-columns:none;min-width:130px}
+@media (max-width:760px) {.header-controls {grid-template-columns:none}}
+
+/* Level buttons directly above the book cards. */
+.level-tabs {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.level-tabs-label {font-size:.9rem;font-weight:600;margin-right:4px}
+button.level-tab {min-width:48px;min-height:48px;padding:8px 14px;font-size:1rem}
+button.level-tab[aria-pressed="true"] {box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--accent)}
+
+/* One suggested action above everything else. */
+.next-step {display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.next-step h2 {margin:4px 0 6px}
+.next-step p {margin:0}
+.next-step .eyebrow {margin:0}
+.next-step button {flex-shrink:0;min-width:200px}
+
+.practice-actions {margin:0 0 14px}
+.difficulty-field {max-width:320px;margin:10px 0 4px}
+.difficulty-field>span {display:block;margin-bottom:8px;font-size:.9rem;font-weight:600}
+.practice-options {margin:14px 0 18px;border-top:1px solid var(--line)}
+.practice-options summary {padding:16px 0 12px;cursor:pointer;font-weight:600}
+.practice-options .pattern-field {grid-column:1/-1}
+@media (max-width:760px) {
+ .level-tabs-label {flex-basis:100%}
+ button.level-tab {flex:1 1 0;min-width:44px;padding:8px 4px}
+ .next-step button {width:100%}
+ .practice-actions>* {flex:1 1 140px;text-align:center}
+ .practice-options .practice-grid {grid-template-columns:1fr}
+}
+
+/* Text placed straight on the Seoul artwork needs its own backing to stay readable. */
+:root[data-theme="seoul"] footer {background:#081428e0;border-top:1px solid var(--line);text-shadow:none;color:var(--ink)}
+:root[data-theme="seoul"] .study-keyboard-hint {width:fit-content;margin-top:10px;padding:6px 12px;border-radius:8px;background:#081428e0;color:var(--ink);text-shadow:none}
+
+/* In-page replacements for alert() and confirm(). */
+.app-toast {position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;max-width:min(32rem,calc(100vw - 2rem));padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);box-shadow:0 12px 40px #0006;line-height:1.5}
+.app-dialog {position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(30rem,calc(100vw - 2rem));padding:1.75rem;border:1px solid var(--line);border-radius:1.25rem;background:var(--panel);color:var(--ink);box-shadow:0 24px 80px #0006}
+.app-dialog::backdrop {background:#09152199;backdrop-filter:blur(3px)}
+.app-dialog p {color:var(--ink);margin:0 0 1.25rem;line-height:1.6}
+.app-dialog .actions {margin:0;justify-content:flex-end}
+
+/* Signed-out sample round. */
+.sample-quiz {margin-top:20px}
+.sample-quiz .flashcard {min-height:120px}
+.sample-quiz .flashcard span {font-size:clamp(1.6rem,5vw,2.4rem)}
+.sample-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.sample-choices button {width:100%;color:var(--ink);border-color:var(--line)}
+.sample-choices button:disabled {opacity:1}
+.sample-choices .answer-correct {border-color:var(--success);color:var(--success);background:var(--soft)}
+.sample-choices .answer-wrong {border-color:var(--red);color:var(--red)}
+@media (max-width:480px) {.sample-choices {grid-template-columns:1fr}}

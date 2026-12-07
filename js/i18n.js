@@ -142,6 +142,34 @@ rows.push(
  ['Due for review','Đến hạn ôn tập','到期复习','Пора повторить'],
  ['Combining progress from your other device…','Đang gộp tiến độ từ thiết bị khác của bạn…','正在合并你另一台设备上的进度…','Объединяем прогресс с другого устройства…']
 );
+rows.push(
+ ['Next step','Bước tiếp theo','下一步','Следующий шаг'],
+ ['Pick up where you left off','Tiếp tục phần đang học dở','从上次中断的地方继续','Продолжите с того места, где остановились'],
+ ['Your unfinished session is saved on this device.','Phiên học dở của bạn được lưu trên thiết bị này.','未完成的练习已保存在此设备上。','Незавершённое занятие сохранено на этом устройстве.'],
+ ['words are due for review','từ đã đến hạn ôn tập','个词到期待复习','слов пора повторить'],
+ ['A short round keeps what you have learned.','Một lượt ôn ngắn giúp bạn nhớ những gì đã học.','短短一轮复习，帮你巩固已学内容。','Короткий подход поможет не забыть выученное.'],
+ ['Learn a chapter','Học một chương','学习一章','Изучить главу'],
+ ['Practice options','Tùy chọn luyện tập','练习选项','Параметры практики'],
+ ['Cancel','Hủy','取消','Отмена'],
+ ['Replace','Thay thế','替换','Заменить'],
+ ['Could not load some books. Check your connection and try again.','Không thể tải một số sách. Hãy kiểm tra kết nối và thử lại.','部分教材无法加载。请检查网络连接后重试。','Не удалось загрузить некоторые учебники. Проверьте соединение и повторите попытку.']
+);
+rows.push(
+ ['Multiple-choice answers','Câu trả lời trắc nghiệm','选择题作答方式','Ответы с выбором варианта'],
+ ['Check as soon as I tap a choice','Chấm ngay khi tôi chạm vào một lựa chọn','点选后立即判分','Проверять сразу после выбора варианта'],
+ ['Wait for the Check answer button','Chờ tôi bấm nút Kiểm tra đáp án','等我按下“检查答案”按钮','Ждать нажатия кнопки проверки']
+);
+rows.push(
+ ['Try five sample words','Thử năm từ mẫu','试做五个示例词','Попробуйте пять слов'],
+ ['No account is needed, and nothing is saved.','Không cần tài khoản và không có gì được lưu lại.','无需账户，也不会保存任何内容。','Аккаунт не нужен, и ничего не сохраняется.'],
+ ['Start the sample','Bắt đầu bài mẫu','开始示例','Начать пробный тест'],
+ ['Sample','Bài mẫu','示例','Пробный тест'],
+ ['Not quite.','Chưa đúng.','不太对。','Не совсем.'],
+ ['See your result','Xem kết quả','查看结果','Посмотреть результат'],
+ ['in the sample','trong bài mẫu','（示例得分）','в пробном тесте'],
+ ['Sign in above to study all twelve books and keep your progress.','Đăng nhập ở trên để học cả mười hai cuốn và lưu tiến độ.','在上方登录即可学习全部十二册教材并保存进度。','Войдите выше, чтобы заниматься по всем двенадцати учебникам и сохранять прогресс.'],
+ ['Try the sample again','Làm lại bài mẫu','再试一次示例','Пройти пробный тест ещё раз']
+);
 const dictionaries=Object.fromEntries(['en','vi','zh','ru'].map((lang,i)=>[lang,Object.fromEntries(rows.map(r=>[r[0],r[i]]))]));
 export function translateText(text,lang='en'){
  const trimmed=text.trim(),dict=dictionaries[lang]||dictionaries.en;

@@ -38,7 +38,11 @@ async function loadSDK(){
  // Official browser SDK handles sessions, URL callbacks and token refresh.
  if(!window.supabase)await new Promise((resolve,reject)=>{
   const script=document.createElement('script');
-  script.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0';
+  // Pinned to one exact file with an integrity hash: a changed or tampered CDN
+  // response is refused instead of running with access to the sign-in session.
+  script.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.min.js';
+  script.integrity='sha384-gnyZit14c5lnGcarmA166QQjjJXpucw25ogZXuwH3HxxY904zHkBqmxVpelsPorb';
+  script.crossOrigin='anonymous';
   script.onload=resolve;script.onerror=()=>reject(Error('Could not load sign-in. Check your connection.'));
   document.head.append(script);
  });
