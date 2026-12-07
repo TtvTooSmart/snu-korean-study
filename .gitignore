@@ -5,3 +5,6 @@ node_modules/
 .env.*
 __pycache__/
 .DS_Store
+
+# Local continuation notes for future chats
+/HANDOFF.md
