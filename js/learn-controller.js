@@ -3,7 +3,7 @@ import {learnSessionView} from './learn-view.js';
 import {translateText} from './i18n.js';
 
 // The app owns account storage and sync; this controller handles interaction.
-export function mountLearnSession({app,session,esc,language,commit,restart,choose,stats={},toggleReview}) {
+export function mountLearnSession({app,session,esc,language,commit,restart,choose,stats={},toggleReview,tapToGrade=true}) {
  app.innerHTML=learnSessionView(session,esc,language,stats);
  app.querySelectorAll('[data-review-word]').forEach(button=>button.onclick=()=>{
   const saved=toggleReview?.(button.dataset.reviewWord);
@@ -33,6 +33,12 @@ export function mountLearnSession({app,session,esc,language,commit,restart,choos
   if(!result.record)return;
   busy=true;commit(result.session,result.record);
  };
+ // Pointer clicks on a choice grade at once; keyboard selection still needs Enter.
+ if(form&&tapToGrade)form.querySelectorAll('.choices label').forEach(label=>label.addEventListener('click',event=>{
+  if(event.target.matches('input')||busy||session.answered)return;
+  const input=label.querySelector('input');if(!input||input.disabled)return;
+  event.preventDefault();input.checked=true;form.requestSubmit();
+ }));
  if(session.answered)app.querySelector('#learn-continue')?.focus();
  else if(session.phase==='practice')app.querySelector('#answer')?.focus();
  else app.focus();

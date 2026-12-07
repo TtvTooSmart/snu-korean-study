@@ -130,6 +130,51 @@ rows.push(
  ["Save words with “Practise this again” or the save button in Learn mode.", "Lưu từ bằng nút “Ôn lại từ này” hoặc nút lưu trong chế độ Học.", "使用“再练一次”或学习模式中的保存按钮来保存词汇。", "Сохраняйте слова кнопкой «Повторить ещё» или кнопкой сохранения в режиме изучения."],
  ["Saved words stay here until you remove them.", "Các từ đã lưu sẽ ở đây cho đến khi bạn xóa chúng.", "已保存的词汇会保留在这里，直到你将其移除。", "Сохранённые слова остаются здесь, пока вы их не удалите."]
 );
+rows.push(
+ ['Practise your SNU Korean textbooks, chapter by chapter.','Luyện tập giáo trình tiếng Hàn SNU theo từng chương.','按章节练习 SNU 韩语教材。','Занимайтесь по учебникам корейского SNU, глава за главой.'],
+ ['All twelve books, 1A to 6B, with vocabulary and grammar from each chapter.','Đủ mười hai cuốn, từ 1A đến 6B, với từ vựng và ngữ pháp của từng chương.','全部十二册（1A 至 6B），包含每章的词汇和语法。','Все двенадцать учебников, от 1A до 6B, со словами и грамматикой каждой главы.'],
+ ['Quizzes bring back the words you miss until you know them.','Bài kiểm tra lặp lại những từ bạn trả lời sai cho đến khi bạn thuộc.','测验会重复你答错的词，直到你记住为止。','Тесты возвращают слова, в которых вы ошиблись, пока вы их не запомните.'],
+ ['Your progress is saved to your account and follows you between devices.','Tiến độ được lưu vào tài khoản và đồng bộ giữa các thiết bị của bạn.','进度会保存到你的账户，并在各设备之间同步。','Прогресс сохраняется в аккаунте и доступен на всех ваших устройствах.'],
+ ['Sign in or sign up','Đăng nhập hoặc đăng ký','登录或注册','Вход или регистрация'],
+ ['Enter your email and we will send you a sign-in link. No password is needed, and the same link creates your account if you are new.','Nhập email và chúng tôi sẽ gửi liên kết đăng nhập. Không cần mật khẩu; nếu bạn là người mới, liên kết này cũng tạo tài khoản cho bạn.','输入邮箱，我们会向你发送登录链接。无需密码；如果你是新用户，该链接也会为你创建账户。','Введите адрес почты, и мы отправим ссылку для входа. Пароль не нужен; если вы здесь впервые, эта же ссылка создаст аккаунт.'],
+ ['Review due words','Ôn từ đến hạn','复习到期词汇','Повторить слова к сроку'],
+ ['Review due words: words you have answered before that are scheduled for review today, from every book, up to 30 at a time.','Ôn từ đến hạn: những từ bạn đã trả lời trước đây và đến lịch ôn hôm nay, từ mọi cuốn sách, tối đa 30 từ mỗi lần.','复习到期词汇：你之前答过、今天该复习的词，来自所有教材，每次最多 30 个。','Слова к сроку: слова, на которые вы уже отвечали и которые пора повторить сегодня, из всех учебников, не более 30 за раз.'],
+ ['Due for review','Đến hạn ôn tập','到期复习','Пора повторить'],
+ ['Combining progress from your other device…','Đang gộp tiến độ từ thiết bị khác của bạn…','正在合并你另一台设备上的进度…','Объединяем прогресс с другого устройства…']
+);
+rows.push(
+ ['Next step','Bước tiếp theo','下一步','Следующий шаг'],
+ ['Pick up where you left off','Tiếp tục phần đang học dở','从上次中断的地方继续','Продолжите с того места, где остановились'],
+ ['Your unfinished session is saved on this device.','Phiên học dở của bạn được lưu trên thiết bị này.','未完成的练习已保存在此设备上。','Незавершённое занятие сохранено на этом устройстве.'],
+ ['words are due for review','từ đã đến hạn ôn tập','个词到期待复习','слов пора повторить'],
+ ['A short round keeps what you have learned.','Một lượt ôn ngắn giúp bạn nhớ những gì đã học.','短短一轮复习，帮你巩固已学内容。','Короткий подход поможет не забыть выученное.'],
+ ['Learn a chapter','Học một chương','学习一章','Изучить главу'],
+ ['Practice options','Tùy chọn luyện tập','练习选项','Параметры практики'],
+ ['Cancel','Hủy','取消','Отмена'],
+ ['Replace','Thay thế','替换','Заменить'],
+ ['Could not load some books. Check your connection and try again.','Không thể tải một số sách. Hãy kiểm tra kết nối và thử lại.','部分教材无法加载。请检查网络连接后重试。','Не удалось загрузить некоторые учебники. Проверьте соединение и повторите попытку.']
+);
+rows.push(
+ ['Multiple-choice answers','Câu trả lời trắc nghiệm','选择题作答方式','Ответы с выбором варианта'],
+ ['Check as soon as I tap a choice','Chấm ngay khi tôi chạm vào một lựa chọn','点选后立即判分','Проверять сразу после выбора варианта'],
+ ['Wait for the Check answer button','Chờ tôi bấm nút Kiểm tra đáp án','等我按下“检查答案”按钮','Ждать нажатия кнопки проверки']
+);
+rows.push(
+ ['Try five sample words','Thử năm từ mẫu','试做五个示例词','Попробуйте пять слов'],
+ ['No account is needed, and nothing is saved.','Không cần tài khoản và không có gì được lưu lại.','无需账户，也不会保存任何内容。','Аккаунт не нужен, и ничего не сохраняется.'],
+ ['Start the sample','Bắt đầu bài mẫu','开始示例','Начать пробный тест'],
+ ['Sample','Bài mẫu','示例','Пробный тест'],
+ ['Not quite.','Chưa đúng.','不太对。','Не совсем.'],
+ ['See your result','Xem kết quả','查看结果','Посмотреть результат'],
+ ['in the sample','trong bài mẫu','（示例得分）','в пробном тесте'],
+ ['Sign in above to study all twelve books and keep your progress.','Đăng nhập ở trên để học cả mười hai cuốn và lưu tiến độ.','在上方登录即可学习全部十二册教材并保存进度。','Войдите выше, чтобы заниматься по всем двенадцати учебникам и сохранять прогресс.'],
+ ['Try the sample again','Làm lại bài mẫu','再试一次示例','Пройти пробный тест ещё раз']
+);
+rows.push(
+ ['New words in sets of three','Từ mới theo từng nhóm ba từ','每组三个新词','Новые слова по три'],
+ ['Test the words you have met','Kiểm tra những từ bạn đã gặp','测试你学过的词','Проверьте знакомые слова'],
+ ['Practise each chapter’s patterns','Luyện các mẫu ngữ pháp của từng chương','练习每章的语法句型','Отработайте конструкции каждой главы']
+);
 const dictionaries=Object.fromEntries(['en','vi','zh','ru'].map((lang,i)=>[lang,Object.fromEntries(rows.map(r=>[r[0],r[i]]))]));
 export function translateText(text,lang='en'){
  const trimmed=text.trim(),dict=dictionaries[lang]||dictionaries.en;

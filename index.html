@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  <!-- Scripts only from this site and the pinned Supabase SDK; network calls only to this site and the Supabase project in js/account-config.js. Update both places if that project changes. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://cbxojkechgzzvmexonuq.supabase.co wss://cbxojkechgzzvmexonuq.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="description" content="Korean Study for SNU students. Practise textbook vocabulary and grammar, chapter by chapter.">
   <title>Korean Study — For SNU students</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -18,6 +20,7 @@
   <link rel="stylesheet" href="css/book-notice.css">
   <link rel="stylesheet" href="css/mobile-study.css">
   <link rel="stylesheet" href="css/vocabulary-images.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
   <header class="site-header">
@@ -27,15 +30,13 @@
       <a href="#home" data-account-only hidden>Study</a><a href="#import" id="admin-import-link" hidden>Import & backup</a><a href="#students" id="admin-students-link" hidden>Students</a><a href="#settings" data-account-only hidden>Settings</a>
     </nav>
     <div class="header-controls" id="header-controls">
-      <label class="theme-switch"><span>Theme</span><select id="theme-select"><option value="green">Green</option><option value="black">Black</option><option value="white">White</option><option value="autumn">Autumn</option><option value="purple-yellow">Purple–Yellow</option><option value="pink-purple">Pink–Purple</option><option value="seoul" selected>Seoul</option></select></label>
     </div>
   </header>
   <div id="warning" role="status"></div>
   <section id="study-progress" class="study-progress" aria-label="Study progress"></section>
-  <main id="app" tabindex="-1"><p>Loading your books…</p></main>
+  <main id="app" tabindex="-1"><div class="skeleton" role="status" aria-busy="true"><p class="visually-hidden">Loading your books…</p><div class="skeleton-line short"></div><div class="skeleton-line title"></div><div class="skeleton-block"></div><div class="skeleton-block tall"></div></div></main>
   <footer>작은 연습, 큰 변화 · A little practice, every day.<br>Unofficial personal study companion<br><span>Made with boredom, By Shivam J</span><br><button id="toggle-leaves" class="secondary" hidden>Pause leaves</button></footer>
   <script type="module" src="js/app.js"></script>
-  <script type="module" src="js/book-notice.js"></script>
   <script type="module" src="js/study-viewport.js"></script>
 </body>
 </html>

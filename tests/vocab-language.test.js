@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {gloss} from '../js/queue.js';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {buildChoices,vocabChoiceView,vocabView,matches} from '../js/quiz-vocab.js';
@@ -25,7 +26,7 @@ test('every card has four unambiguous options in every language and both directi
    assert.equal(new Set(allTokens).size,allTokens.length,`${card.id} ${language} ${direction}`);
    const view=vocabChoiceView(card,direction,choices,esc,language,pool);
    assert.equal(view.answer,direction==='en'?card.ko:card.en);
-   for(const label of labels)assert.ok(view.html.includes(esc(label)));
+   for(const label of labels)assert.ok(view.html.includes(esc(gloss(label))));
    assert.ok(!view.html.includes('Translation unavailable'));
   }
  }

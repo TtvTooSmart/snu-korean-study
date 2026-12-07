@@ -98,6 +98,22 @@ test('progress batches every 30 seconds and survives interrupted sessions',async
   authChanged('SIGNED_IN',{user:owner});await new Promise(r=>setTimeout(r,10));
   assert.equal(remote.stats['3b-pending-test'].missed,1);
  });
+ await t.test('answers from another device are combined without asking',async()=>{
+  await sync();
+  const other={seen:2,missed:0,streak:2,flagged:false,lastResult:true,last:5};
+  remote={stats:{...structuredClone(remote.stats),'other-device-card':other},revision:remote.revision+1};
+  const revision=remote.revision,before=writes;
+  record('3b-merge-test',true);intervalCallback();await sync();await tick();
+  assert.equal(writes,before+1);assert.equal(remote.revision,revision+1);
+  assert.deepEqual(remote.stats['other-device-card'],other);
+  assert.equal(remote.stats['3b-merge-test'].seen,1);
+  assert.equal(remote.stats['3b-pending-test'].missed,1);
+  assert.deepEqual(get().cloud.base,remote.stats);assert.deepEqual(get().stats,remote.stats);
+  assert.equal(get().cloud.revision,remote.revision);
+  assert.deepEqual(get().cloudRecovery.remote['other-device-card'],other);
+  // Nothing is left pending, so the next tick does not upload again.
+  intervalCallback();await sync();assert.equal(writes,before+1);
+ });
  await t.test('guest answers stay local and unchanged settings do not upload',async()=>{
   const before=writes;save();intervalCallback();await tick();assert.equal(writes,before);
   authChanged('SIGNED_OUT',null);await new Promise(r=>setTimeout(r,10));

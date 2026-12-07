@@ -1,0 +1,157 @@
+/* Home layout, header and in-page dialogs. Loaded last so it can refine earlier rules. */
+
+/* Header: language is the only control left; theme lives in Settings and level
+   sits with the books it filters. */
+.header-controls {display:block;grid-template-columns:none;min-width:130px}
+@media (max-width:760px) {.header-controls {grid-template-columns:none}}
+
+/* Level buttons directly above the book cards. */
+.level-tabs {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.level-tabs-label {font-size:.9rem;font-weight:600;margin-right:4px}
+button.level-tab {min-width:48px;min-height:48px;padding:8px 14px;font-size:1rem}
+button.level-tab[aria-pressed="true"] {box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--accent)}
+
+/* One suggested action above everything else. */
+.next-step {display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.next-step h2 {margin:4px 0 6px}
+.next-step p {margin:0}
+.next-step .eyebrow {margin:0}
+.next-step button {flex-shrink:0;min-width:200px}
+
+.practice-actions {margin:0 0 14px}
+.difficulty-field {max-width:320px;margin:10px 0 4px}
+.difficulty-field>span {display:block;margin-bottom:8px;font-size:.9rem;font-weight:600}
+.practice-options {margin:14px 0 18px;border-top:1px solid var(--line)}
+.practice-options summary {padding:16px 0 12px;cursor:pointer;font-weight:600}
+.practice-options .pattern-field {grid-column:1/-1}
+@media (max-width:760px) {
+ .level-tabs-label {flex-basis:100%}
+ button.level-tab {flex:1 1 0;min-width:44px;padding:8px 4px}
+ .next-step button {width:100%}
+ .practice-actions>* {flex:1 1 140px;text-align:center}
+ .practice-options .practice-grid {grid-template-columns:1fr}
+}
+
+/* Text placed straight on the Seoul artwork needs its own backing to stay readable. */
+:root[data-theme="seoul"] footer {background:#081428e0;border-top:1px solid var(--line);text-shadow:none;color:var(--ink)}
+:root[data-theme="seoul"] .study-keyboard-hint {width:fit-content;margin-top:10px;padding:6px 12px;border-radius:8px;background:#081428e0;color:var(--ink);text-shadow:none}
+
+/* In-page replacements for alert() and confirm(). */
+.app-toast {position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;max-width:min(32rem,calc(100vw - 2rem));padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);box-shadow:0 12px 40px #0006;line-height:1.5}
+.app-dialog {position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(30rem,calc(100vw - 2rem));padding:1.75rem;border:1px solid var(--line);border-radius:1.25rem;background:var(--panel);color:var(--ink);box-shadow:0 24px 80px #0006}
+.app-dialog::backdrop {background:#09152199;backdrop-filter:blur(3px)}
+.app-dialog p {color:var(--ink);margin:0 0 1.25rem;line-height:1.6}
+.app-dialog .actions {margin:0;justify-content:flex-end}
+
+/* Signed-out sample round. */
+.sample-quiz {margin-top:20px}
+.sample-quiz .flashcard {min-height:120px}
+.sample-quiz .flashcard span {font-size:clamp(1.6rem,5vw,2.4rem)}
+.sample-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.sample-choices button {width:100%;color:var(--ink);border-color:var(--line)}
+.sample-choices button:disabled {opacity:1}
+.sample-choices .answer-correct {border-color:var(--success);color:var(--success);background:var(--soft)}
+.sample-choices .answer-wrong {border-color:var(--red);color:var(--red)}
+@media (max-width:480px) {.sample-choices {grid-template-columns:1fr}}
+
+/* ---------- Design pass: hierarchy, meters, icons. Theme tokens only. ---------- */
+.visually-hidden {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.icon {flex-shrink:0}
+
+/* The page title no longer competes with the next step below it. */
+main>h1 {font-size:clamp(1.75rem,3.4vw,2.5rem);margin:8px 0 16px}
+
+/* Mastery strip: one quiet row instead of three tall cards. */
+.study-progress {margin-top:16px}
+.progress-scope {margin:0 0 8px}
+.progress-grid {gap:12px}
+.progress-card {padding:10px 14px;border-radius:10px}
+.progress-heading {margin-bottom:8px;font-size:.8rem}
+.progress-card progress {height:6px}
+.progress-card small {margin-top:6px}
+
+/* Next step: the one filled button on the page, marked by an accent edge. */
+.next-step {border-left:4px solid var(--accent);padding:20px 24px;flex-wrap:nowrap}
+.next-step>.icon {width:40px;height:40px;color:var(--accent)}
+.next-step>div {flex:1 1 auto;min-width:0}
+.next-step h2 {font-size:1.25rem}
+
+/* Book cards: a round check, the letter as a quiet mark, and a mastery meter. */
+.book {position:relative;cursor:pointer;transition:border-color .15s,background-color .15s}
+.book:hover:not(:has(:disabled)) {border-color:var(--accent)}
+.book input {appearance:none;-webkit-appearance:none;float:none;position:absolute;top:16px;right:16px;width:24px;height:24px;margin:0;padding:0;min-height:0;border:2px solid var(--line);border-radius:50%;background:var(--panel);cursor:pointer}
+.book input:checked {border-color:var(--accent);background:var(--accent)}
+.book input:checked::after {content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;border:solid var(--button-ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.book-letter {font-size:1.5rem;margin-bottom:8px;color:var(--accent)}
+.book-meter {margin:10px 0 8px;height:6px}
+
+/* Chapter rows: progress at a glance, quieter actions. */
+.chapter-row {gap:12px}
+.chapter-row>label {flex:1 1 auto}
+.chapter-meter {display:flex;align-items:center;gap:8px;flex:0 0 150px}
+.chapter-meter progress {height:6px}
+.chapter-meter small {white-space:nowrap;min-width:52px;text-align:right}
+
+/* Practice modes as tiles: icon, name, one line on what it does. */
+.mode-tiles {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+button.mode-tile {display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:16px;background:var(--panel);color:var(--ink);border-color:var(--line);border-radius:14px;transition:border-color .15s,background-color .15s,transform .15s}
+button.mode-tile .icon {color:var(--accent);margin-bottom:4px}
+.mode-title {font-weight:700}
+button.mode-tile small {color:var(--muted);font-weight:400;line-height:1.4}
+button.mode-tile:hover {border-color:var(--accent);background:var(--soft)}
+button.mode-tile:active {transform:translateY(1px)}
+.practice-actions>* {padding:8px 14px;min-height:44px;font-size:.9rem}
+
+/* Quiz: counters as chips, choices with keycap numbers, a framed prompt. */
+.study-panel .stats,.learn-summary .stats {gap:8px}
+.study-panel .stats>span,.learn-summary .stats>span {padding:4px 10px;border:1px solid var(--line);border-radius:999px;font-size:.85rem;background:var(--panel)}
+.choices span {transition:border-color .12s,background-color .12s}
+.choices label:hover input:not(:disabled)+span {border-color:var(--accent)}
+.choices span>small:first-child {display:inline-grid;place-items:center;min-width:22px;height:22px;margin-right:8px;border:1px solid var(--line);border-radius:6px;font-size:.75rem;font-weight:600;color:var(--muted);background:var(--panel)}
+.flashcard {border:1px solid var(--line);border-radius:16px}
+.study-panel>progress {height:8px}
+
+/* Loading: the shape of the page instead of a line of text. */
+.skeleton-line,.skeleton-block {border-radius:10px;background:var(--line);opacity:.55;animation:skeleton-pulse 1.4s ease-in-out infinite}
+.skeleton-line {height:14px;width:60%;margin:12px 0}
+.skeleton-line.short {width:160px}
+.skeleton-line.title {height:36px;width:min(480px,80%)}
+.skeleton-block {height:96px;margin:24px 0;border-radius:20px}
+.skeleton-block.tall {height:240px}
+@keyframes skeleton-pulse {50% {opacity:.3}}
+
+/* Sign-in: pitch and sample on the left, the form on the right. */
+@media (min-width:900px) {
+ main:has(#sign-in) {display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,400px);column-gap:40px;align-content:start}
+ main:has(#sign-in)>* {grid-column:1}
+ main:has(#sign-in)>.panel:not(.sample-quiz) {grid-column:2;grid-row:1/span 4;align-self:start;margin-top:8px}
+ main:has(#sign-in)>.sample-quiz {margin-top:8px}
+}
+
+@media (max-width:760px) {
+ .mode-tiles {grid-template-columns:1fr}
+ button.mode-tile {flex-direction:row;align-items:center;flex-wrap:wrap;column-gap:12px;row-gap:2px}
+ button.mode-tile .icon {margin:0}
+ button.mode-tile small {flex-basis:100%;padding-left:36px}
+ .next-step {flex-wrap:wrap}
+ .next-step>.icon {display:none}
+ .chapter-meter {flex:1 1 100%;order:3;margin-left:28px}
+ .progress-heading {min-height:0}
+}
+@media (prefers-reduced-motion:reduce) {
+ .skeleton-line,.skeleton-block {animation:none}
+ .book,.choices span,button.mode-tile {transition:none}
+}
+
+/* Link-buttons take the same quiet style as secondary buttons. */
+a.button.secondary {background:var(--panel);color:var(--accent)}
+@media (max-width:760px) {
+ .chapter-meter {order:2}
+ .chapter-actions {order:3}
+}
+/* Six levels always share one row on phones. */
+@media (max-width:760px) {
+ .level-tabs {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+ .level-tabs-label {grid-column:1/-1}
+ button.level-tab {min-width:0;padding:8px 0}
+}

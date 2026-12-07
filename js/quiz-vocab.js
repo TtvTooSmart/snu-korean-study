@@ -1,7 +1,7 @@
 import {acceptedVocabularyAnswer,vocabularyPrompt} from './vocab-answers.js';
 import {meaningsOverlap,distinctMeanings} from './vocab-ambiguity.js';
 import {vocabularyImage} from './vocabulary-images.js';
-import {matches,shuffle} from './queue.js';
+import {matches,shuffle,gloss} from './queue.js';
 import {meaning,hasMeaning,studyLanguages,directionLabel,choicePrompt,translationFallback} from './vocab-language.js';
 export {matches};
 const unit=(c,esc)=>c.subchapter?.startsWith('Review ')?esc(c.subchapter):'Unit '+esc(c.unit);
@@ -21,7 +21,7 @@ export function vocabView(c,direction,typed,esc,language='en'){
  const lang=hasMeaning(c,language)?language:'en';
  const front=vocabularyPrompt(c,reverse,lang),answer=reverse?c.ko:meaning(c,lang);
  const tag=typed?'div':'button',attributes=typed?'':' id="flip" aria-label="Flip flashcard"';
- return {answer,acceptedAnswer:acceptedVocabularyAnswer(c,reverse,lang),html:`${lang!==language?translationFallback:''}<p class="eyebrow" data-vocab-localized>${directionLabel(reverse,lang)} · ${unit(c,esc)}</p><div class="vocab-question">${vocabularyImage(c,esc,{concealAnswer:true})}<${tag} class="flashcard"${attributes}><span lang="${reverse?lang:'ko'}">${esc(front)}</span><small>${typed?esc(directionLabel(reverse,lang)):'Click or press Space to reveal'}</small></${tag}></div><div id="reveal" hidden><h2 lang="${reverse?'ko':lang}">${esc(answer)}</h2><p lang="ko">${esc(c.example||'')}</p></div>${typed?'<form id="answer-form"><label>Your answer<input id="answer" autocomplete="off" required></label><button>Check answer</button></form>':'<div id="mark" hidden class="actions"><button id="miss" class="danger">Missed ✗ <small>J / ←</small></button><button id="got">Got it ✓ <small>K / →</small></button></div>'}`};
+ return {answer,acceptedAnswer:acceptedVocabularyAnswer(c,reverse,lang),html:`${lang!==language?translationFallback:''}<p class="eyebrow" data-vocab-localized>${directionLabel(reverse,lang)} · ${unit(c,esc)}</p><div class="vocab-question">${vocabularyImage(c,esc,{concealAnswer:true})}<${tag} class="flashcard"${attributes}><span lang="${reverse?lang:'ko'}">${esc(gloss(front))}</span><small>${typed?esc(directionLabel(reverse,lang)):'Click or press Space to reveal'}</small></${tag}></div><div id="reveal" hidden><h2 lang="${reverse?'ko':lang}">${esc(gloss(answer))}</h2><p lang="ko">${esc(c.example||'')}</p></div>${typed?'<form id="answer-form"><label>Your answer<input id="answer" autocomplete="off" required></label><button>Check answer</button></form>':'<div id="mark" hidden class="actions"><button id="miss" class="danger">Missed ✗ <small>J / ←</small></button><button id="got">Got it ✓ <small>K / →</small></button></div>'}`};
 }
 
 // Keep canonical values for grading and saved sessions. Reject overlapping meanings
@@ -49,5 +49,5 @@ export function vocabChoiceView(c,direction,choices,esc,language='en',pool=[c]){
  // Missing translations use a whole-question fallback; unsafe saved options use recall.
  const lang=cards.every(v=>hasMeaning(v,language))?language:'en';
  const label=value=>reverse?value:meaning(meanings.get(value)||{en:value},lang);
- return {answer,html:`${lang!==language?translationFallback:''}<p class="eyebrow" data-vocab-localized>${directionLabel(reverse,lang)} · ${unit(c,esc)}</p><div class="vocab-question">${vocabularyImage(c,esc,{concealAnswer:true})}<div class="flashcard"><span lang="${reverse?lang:'ko'}">${esc(vocabularyPrompt(c,reverse,lang))}</span><small data-vocab-localized>${choicePrompt(reverse,lang)}</small></div></div><form id="answer-form"><div class="choices">${choices.map((a,i)=>`<label><input type="radio" name="choice" value="${esc(a)}" required><span lang="${reverse?'ko':lang}"><small>${i+1}</small> ${esc(label(a))}</span></label>`).join('')}</div><button>Check answer</button></form><div id="reveal" hidden><h2 lang="${reverse?'ko':lang}">${esc(reverse?c.ko:meaning(c,lang))}</h2><p lang="ko">${esc(c.example||'')}</p></div>`};
+ return {answer,html:`${lang!==language?translationFallback:''}<p class="eyebrow" data-vocab-localized>${directionLabel(reverse,lang)} · ${unit(c,esc)}</p><div class="vocab-question">${vocabularyImage(c,esc,{concealAnswer:true})}<div class="flashcard"><span lang="${reverse?lang:'ko'}">${esc(gloss(vocabularyPrompt(c,reverse,lang)))}</span><small data-vocab-localized>${choicePrompt(reverse,lang)}</small></div></div><form id="answer-form"><div class="choices">${choices.map((a,i)=>`<label><input type="radio" name="choice" value="${esc(a)}" required><span lang="${reverse?'ko':lang}"><small>${i+1}</small> ${esc(gloss(label(a)))}</span></label>`).join('')}</div><button>Check answer</button></form><div id="reveal" hidden><h2 lang="${reverse?'ko':lang}">${esc(gloss(reverse?c.ko:meaning(c,lang)))}</h2><p lang="ko">${esc(c.example||'')}</p></div>`};
 }
