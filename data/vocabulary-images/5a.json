@@ -3167,6 +3167,952 @@
           "generator": "built-in image_gen"
         }
       ]
+    },
+    {
+      "version": 1,
+      "book": "5a",
+      "unit": 4,
+      "title": "사고와 고정 관념",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
+      "cards": [
+        {
+          "id": "5a-u4-standard-%EA%B0%80%EC%A1%B1%EC%A0%81",
+          "ko": "가족적",
+          "en": "family-like",
+          "key": "v-342c1c2469ed88",
+          "src": "assets/vocabulary/5a/u4/v-342c1c2469ed88.jpg",
+          "alt": "Illustration of 가족적 — family-like.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B0%90%EC%A0%95%EC%A0%81",
+          "ko": "감정적",
+          "en": "emotional",
+          "key": "v-346bdba351c0bb",
+          "src": "assets/vocabulary/5a/u4/v-346bdba351c0bb.jpg",
+          "alt": "Illustration of 감정적 — emotional.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B0%9C%EC%9D%B8%EC%A3%BC%EC%9D%98",
+          "ko": "개인주의",
+          "en": "individualism",
+          "key": "v-055e414325f1f6",
+          "src": "assets/vocabulary/5a/u4/v-055e414325f1f6.jpg",
+          "alt": "Illustration of 개인주의 — individualism.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B3%B5%EB%8F%99%EC%B2%B4%EC%A3%BC%EC%9D%98",
+          "ko": "공동체주의",
+          "en": "communitarianism",
+          "key": "v-f7d8740e8b75b9",
+          "src": "assets/vocabulary/5a/u4/v-f7d8740e8b75b9.jpg",
+          "alt": "Illustration of 공동체주의 — communitarianism.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B4%80%EA%B3%84%EB%A5%BC%20%EC%A4%91%EC%8B%9C%ED%95%98%EB%8B%A4",
+          "ko": "관계를 중시하다",
+          "en": "to place emphasis on relationships",
+          "key": "v-510ae870607e5d",
+          "src": "assets/vocabulary/5a/u4/v-510ae870607e5d.jpg",
+          "alt": "Illustration of 관계를 중시하다 — to place emphasis on relationships.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B6%8C%EC%9C%84%EC%A0%81",
+          "ko": "권위적",
+          "en": "authoritarian",
+          "key": "v-7036c0c3dad075",
+          "src": "assets/vocabulary/5a/u4/v-7036c0c3dad075.jpg",
+          "alt": "Illustration of 권위적 — authoritarian.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EB%AC%B4%EB%9A%9D%EB%9A%9D%ED%95%98%EB%8B%A4",
+          "ko": "무뚝뚝하다",
+          "en": "to be blunt",
+          "key": "v-e861592fb01163",
+          "src": "assets/vocabulary/5a/u4/v-e861592fb01163.jpg",
+          "alt": "Illustration of 무뚝뚝하다 — to be blunt.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EB%AC%B4%ED%91%9C%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "무표정하다",
+          "en": "to be expressionless",
+          "key": "v-af906888b1a43c",
+          "src": "assets/vocabulary/5a/u4/v-af906888b1a43c.jpg",
+          "alt": "Illustration of 무표정하다 — to be expressionless.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EB%B3%B4%EC%88%98%EC%A0%81",
+          "ko": "보수적",
+          "en": "conservative",
+          "key": "v-53e4f289eaf2ca",
+          "src": "assets/vocabulary/5a/u4/v-53e4f289eaf2ca.jpg",
+          "alt": "Illustration of 보수적 — conservative.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%83%81%EB%83%A5%ED%95%98%EB%8B%A4",
+          "ko": "상냥하다",
+          "en": "to be friendly",
+          "key": "v-5068fb4eaac6d2",
+          "src": "assets/vocabulary/5a/u4/v-5068fb4eaac6d2.jpg",
+          "alt": "Illustration of 상냥하다 — to be friendly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%84%B1%ED%96%A5%EC%9D%B4%20%EA%B0%95%ED%95%98%EB%8B%A4",
+          "ko": "성향이 강하다",
+          "en": "to have a strong tendency",
+          "key": "v-cfa685473c7321",
+          "src": "assets/vocabulary/5a/u4/v-cfa685473c7321.jpg",
+          "alt": "Illustration of 성향이 강하다 — to have a strong tendency.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%84%B8%EB%8C%80%20%EC%B0%A8%EC%9D%B4",
+          "ko": "세대 차이",
+          "en": "generation gap",
+          "key": "v-fcd7e8f8598044",
+          "src": "assets/vocabulary/5a/u4/v-fcd7e8f8598044.jpg",
+          "alt": "Illustration of 세대 차이 — generation gap.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%97%B4%EC%A0%95%EC%A0%81",
+          "ko": "열정적",
+          "en": "passionate",
+          "key": "v-b9472826b277e2",
+          "src": "assets/vocabulary/5a/u4/v-b9472826b277e2.jpg",
+          "alt": "Illustration of 열정적 — passionate.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%9D%B8%EC%83%81%EC%9D%84%20%EB%B0%9B%EB%8B%A4",
+          "ko": "인상을 받다",
+          "en": "to get an impression",
+          "key": "v-ce4b907aa29892",
+          "src": "assets/vocabulary/5a/u4/v-ce4b907aa29892.jpg",
+          "alt": "Illustration of 인상을 받다 — to get an impression.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%9D%BC%20%EC%B2%98%EB%A6%AC%EA%B0%80%20%EC%8B%A0%EC%86%8D%ED%95%98%EB%8B%A4",
+          "ko": "일 처리가 신속하다",
+          "en": "to handle work promptly",
+          "key": "v-43b3e514007c3e",
+          "src": "assets/vocabulary/5a/u4/v-43b3e514007c3e.jpg",
+          "alt": "Illustration of 일 처리가 신속하다 — to handle work promptly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%A0%95%EC%9D%B4%20%EB%A7%8E%EB%8B%A4",
+          "ko": "정이 많다",
+          "en": "to be warmhearted",
+          "key": "v-12504685e080bf",
+          "src": "assets/vocabulary/5a/u4/v-12504685e080bf.jpg",
+          "alt": "Illustration of 정이 많다 — to be warmhearted.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%B2%AB%EC%9D%B8%EC%83%81%EC%9D%B4%20%EB%B0%94%EB%80%8C%EB%8B%A4",
+          "ko": "첫인상이 바뀌다",
+          "en": "one's first impression changes",
+          "key": "v-4b7746ac28b999",
+          "src": "assets/vocabulary/5a/u4/v-4b7746ac28b999.jpg",
+          "alt": "Illustration of 첫인상이 바뀌다 — one's first impression changes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%ED%96%89%EB%8F%99%EC%9D%B4%20%EB%AF%BC%EC%B9%A9%ED%95%98%EB%8B%A4",
+          "ko": "행동이 민칩하다",
+          "en": "action be nimble",
+          "key": "v-b6c7d78506a780",
+          "src": "assets/vocabulary/5a/u4/v-b6c7d78506a780.jpg",
+          "alt": "Illustration of 행동이 민칩하다 — action be nimble.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B5%AC%EB%B6%84%EB%90%98%EB%8B%A4",
+          "ko": "구분되다",
+          "en": "to be divided",
+          "key": "v-c4127d54ad28a8",
+          "src": "assets/vocabulary/5a/u4/v-c4127d54ad28a8.jpg",
+          "alt": "Illustration of 구분되다 — to be divided.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%8F%99%EC%96%91",
+          "ko": "동양",
+          "en": "the East/Asia",
+          "key": "v-4962f2c4aad1c1",
+          "src": "assets/vocabulary/5a/u4/v-4962f2c4aad1c1.jpg",
+          "alt": "Illustration of 동양 — the East/Asia.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%8F%99%EC%9D%98%ED%95%98%EB%8B%A4",
+          "ko": "동의하다",
+          "en": "to agree",
+          "key": "v-58eb241807d79d",
+          "src": "assets/vocabulary/5a/u4/v-58eb241807d79d.jpg",
+          "alt": "Illustration of 동의하다 — to agree.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%8B%A4%ED%97%98",
+          "ko": "실험",
+          "en": "experiment",
+          "key": "v-5294e08e336727",
+          "src": "assets/vocabulary/5a/u4/v-5294e08e336727.jpg",
+          "alt": "Illustration of 실험 — experiment.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%B0%A1%EA%B7%B8%EB%A6%AC%EB%8B%A4",
+          "ko": "찡그리다",
+          "en": "to frown",
+          "key": "v-fc0e16d3849d5c",
+          "src": "assets/vocabulary/5a/u4/v-fc0e16d3849d5c.jpg",
+          "alt": "Illustration of 찡그리다 — to frown.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%ED%86%A0%EB%A1%A0",
+          "ko": "토론",
+          "en": "discussion",
+          "key": "v-9a07467ebc7809",
+          "src": "assets/vocabulary/5a/u4/v-9a07467ebc7809.jpg",
+          "alt": "Illustration of 토론 — discussion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B3%B5%EB%8F%99",
+          "ko": "공동",
+          "en": "joint",
+          "key": "v-08414c10f70eb4",
+          "src": "assets/vocabulary/5a/u4/v-08414c10f70eb4.jpg",
+          "alt": "Illustration of 공동 — joint.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B8%B0%EA%B3%84",
+          "ko": "기계",
+          "en": "machine",
+          "key": "v-c53a4a0f97e98f",
+          "src": "assets/vocabulary/5a/u4/v-c53a4a0f97e98f.jpg",
+          "alt": "Illustration of 기계 — machine.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%96%B4%EB%A0%A4%EC%9B%80%EC%97%90%20%EC%B2%98%ED%95%98%EB%8B%A4",
+          "ko": "어려움에 처하다",
+          "en": "to run into difficulties",
+          "key": "v-0e72bacf82b91d",
+          "src": "assets/vocabulary/5a/u4/v-0e72bacf82b91d.jpg",
+          "alt": "Illustration of 어려움에 처하다 — to run into difficulties.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%97%B0%EA%B4%80",
+          "ko": "연관",
+          "en": "connection",
+          "key": "v-75895ec4b5dc24",
+          "src": "assets/vocabulary/5a/u4/v-75895ec4b5dc24.jpg",
+          "alt": "Illustration of 연관 — connection.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%9D%B4%EC%9D%B5",
+          "ko": "이익",
+          "en": "profit",
+          "key": "v-619788fc8f6203",
+          "src": "assets/vocabulary/5a/u4/v-619788fc8f6203.jpg",
+          "alt": "Illustration of 이익 — profit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%A7%90",
+          "ko": "짐",
+          "en": "stuff",
+          "key": "v-7437a67e921560",
+          "src": "assets/vocabulary/5a/u4/v-7437a67e921560.jpg",
+          "alt": "Illustration of 짐 — stuff.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B2%AC%ED%95%B4",
+          "ko": "견해",
+          "en": "opinion",
+          "key": "v-54c92d693a63fc",
+          "src": "assets/vocabulary/5a/u4/v-54c92d693a63fc.jpg",
+          "alt": "Illustration of 견해 — opinion.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%82%AC%EB%A1%80",
+          "ko": "사례",
+          "en": "case",
+          "key": "v-42c445400482c2",
+          "src": "assets/vocabulary/5a/u4/v-42c445400482c2.jpg",
+          "alt": "Illustration of 사례 — case.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B0%80%EC%B9%98%EA%B4%80",
+          "ko": "가치관",
+          "en": "value",
+          "key": "v-0852636f050132",
+          "src": "assets/vocabulary/5a/u4/v-0852636f050132.jpg",
+          "alt": "Illustration of 가치관 — value.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B3%A0%EC%A0%95%20%EA%B4%80%EB%85%90",
+          "ko": "고정 관념",
+          "en": "stereotype",
+          "key": "v-83272babf32d6d",
+          "src": "assets/vocabulary/5a/u4/v-83272babf32d6d.jpg",
+          "alt": "Illustration of 고정 관념 — stereotype.",
+          "status": "ready",
+          "reuseFrom": "3a-u8-hard-%EA%B3%A0%EC%A0%95%20%EA%B4%80%EB%85%90",
+          "sourceAsset": "assets/vocabulary/3a/u8/v-83272babf32d6d.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B3%A0%EC%A0%95%20%EA%B4%80%EB%85%90%EC%97%90%20%EC%82%AC%EB%A1%9C%EC%9E%A1%ED%9E%88%EB%8B%A4",
+          "ko": "고정 관념에 사로잡히다",
+          "en": "to be fixated with stereotypes",
+          "key": "v-2ce1f3f9d74fb1",
+          "src": "assets/vocabulary/5a/u4/v-2ce1f3f9d74fb1.jpg",
+          "alt": "Illustration of 고정 관념에 사로잡히다 — to be fixated with stereotypes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B3%A0%EC%A0%95%20%EA%B4%80%EB%85%90%EC%97%90%EC%84%9C%20%EB%B2%97%EC%96%B4%EB%82%98%EB%8B%A4",
+          "ko": "고정 관념에서 벗어나다",
+          "en": "to be free from stereotypes",
+          "key": "v-ecef38066d731c",
+          "src": "assets/vocabulary/5a/u4/v-ecef38066d731c.jpg",
+          "alt": "Illustration of 고정 관념에서 벗어나다 — to be free from stereotypes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B3%A0%EC%A0%95%20%EA%B4%80%EB%85%90%EC%9D%84%20%EA%B0%96%EB%8B%A4",
+          "ko": "고정 관념을 갖다",
+          "en": "to have stereotypes",
+          "key": "v-493ae501407b59",
+          "src": "assets/vocabulary/5a/u4/v-493ae501407b59.jpg",
+          "alt": "Illustration of 고정 관념을 갖다 — to have stereotypes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B3%A0%EC%A0%95%20%EA%B4%80%EB%85%90%EC%9D%B4%20%EA%B9%A8%EC%A7%80%EB%8B%A4",
+          "ko": "고정 관념이 깨지다",
+          "en": "stereotypes are broken",
+          "key": "v-a4bebcf10094ee",
+          "src": "assets/vocabulary/5a/u4/v-a4bebcf10094ee.jpg",
+          "alt": "Illustration of 고정 관념이 깨지다 — stereotypes are broken.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EA%B4%80%EC%A0%90%EC%9D%84%20%EB%B0%94%EA%BE%B8%EB%8B%A4",
+          "ko": "관점을 바꾸다",
+          "en": "to change one's point of view",
+          "key": "v-23ec8eb026bb4e",
+          "src": "assets/vocabulary/5a/u4/v-23ec8eb026bb4e.jpg",
+          "alt": "Illustration of 관점을 바꾸다 — to change one's point of view.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EB%94%B0%EA%B0%80%EC%9A%B4%20%EC%8B%9C%EC%84%A0%EC%9D%84%20%EB%B0%9B%EB%8B%A4",
+          "ko": "따가운 시선을 받다",
+          "en": "to receive glares",
+          "key": "v-0928ce73088535",
+          "src": "assets/vocabulary/5a/u4/v-0928ce73088535.jpg",
+          "alt": "Illustration of 따가운 시선을 받다 — to receive glares.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%83%81%EC%8B%9D",
+          "ko": "상식",
+          "en": "common sense",
+          "key": "v-251ca410cc78a7",
+          "src": "assets/vocabulary/5a/u4/v-251ca410cc78a7.jpg",
+          "alt": "Illustration of 상식 — common sense.",
+          "status": "ready",
+          "reuseFrom": "4a-u3-hard-%EC%83%81%EC%8B%9D",
+          "sourceAsset": "assets/vocabulary/4a/u3/v-f3a40d494b1651.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%83%81%EC%8B%9D%EC%9C%BC%EB%A1%9C%20%ED%86%B5%ED%95%98%EB%8B%A4",
+          "ko": "상식으로 통하다",
+          "en": "to be known as common sense",
+          "key": "v-e9c131ae0262f5",
+          "src": "assets/vocabulary/5a/u4/v-e9c131ae0262f5.jpg",
+          "alt": "Illustration of 상식으로 통하다 — to be known as common sense.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%84%A0%EC%9E%85%EA%B2%AC",
+          "ko": "선입견",
+          "en": "preconception",
+          "key": "v-e3cc04c61033ae",
+          "src": "assets/vocabulary/5a/u4/v-e3cc04c61033ae.jpg",
+          "alt": "Illustration of 선입견 — preconception.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%8B%9C%EA%B0%81",
+          "ko": "시각",
+          "en": "point of view",
+          "key": "v-8d6d66a3b71713",
+          "src": "assets/vocabulary/5a/u4/v-8d6d66a3b71713.jpg",
+          "alt": "Illustration of 시각 — point of view.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%9D%98%EC%8B%9D%EC%A0%81%EC%9C%BC%EB%A1%9C%20%EB%85%B8%EB%A0%A5%ED%95%98%EB%8B%A4",
+          "ko": "의식적으로 노력하다",
+          "en": "to make a conscious effort",
+          "key": "v-026b4bcddef11d",
+          "src": "assets/vocabulary/5a/u4/v-026b4bcddef11d.jpg",
+          "alt": "Illustration of 의식적으로 노력하다 — to make a conscious effort.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%9D%B8%EC%8B%9D%EC%9D%B4%20%EB%B0%94%EB%80%8C%EB%8B%A4",
+          "ko": "인식이 바뀌다",
+          "en": "one's perception changes",
+          "key": "v-c9bd829ebc82af",
+          "src": "assets/vocabulary/5a/u4/v-c9bd829ebc82af.jpg",
+          "alt": "Illustration of 인식이 바뀌다 — one's perception changes.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%9E%98%EB%AA%BB%EB%90%9C%20%ED%8C%90%EB%8B%A8%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "잘못된 판단을 하다",
+          "en": "to make the wrong decision",
+          "key": "v-51a8bee669053e",
+          "src": "assets/vocabulary/5a/u4/v-51a8bee669053e.jpg",
+          "alt": "Illustration of 잘못된 판단을 하다 — to make the wrong decision.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%A0%9C%EB%8F%84%EB%A5%BC%20%EA%B0%9C%EC%84%A0%ED%95%98%EB%8B%A4",
+          "ko": "제도를 개선하다",
+          "en": "to reform the system",
+          "key": "v-ef8c72079d451b",
+          "src": "assets/vocabulary/5a/u4/v-ef8c72079d451b.jpg",
+          "alt": "Illustration of 제도를 개선하다 — to reform the system.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%EC%A2%81%EC%9D%80%20%EC%8B%9C%EA%B0%81%EC%9C%BC%EB%A1%9C%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EB%8B%A4",
+          "ko": "좁은 시각으로 바라보다",
+          "en": "to look from a narrow viewpoint",
+          "key": "v-edbf4df7860259",
+          "src": "assets/vocabulary/5a/u4/v-edbf4df7860259.jpg",
+          "alt": "Illustration of 좁은 시각으로 바라보다 — to look from a narrow viewpoint.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-standard-%ED%8E%B8%EA%B2%AC",
+          "ko": "편견",
+          "en": "prejudice",
+          "key": "v-cba61e6d62be2e",
+          "src": "assets/vocabulary/5a/u4/v-cba61e6d62be2e.jpg",
+          "alt": "Illustration of 편견 — prejudice.",
+          "status": "ready",
+          "reuseFrom": "3a-u8-hard-%ED%8E%B8%EA%B2%AC",
+          "sourceAsset": "assets/vocabulary/3a/u8/v-cba61e6d62be2e.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B3%BC%ED%95%99%EC%A0%81",
+          "ko": "과학적",
+          "en": "scientific",
+          "key": "v-2286bdd4a3f82b",
+          "src": "assets/vocabulary/5a/u4/v-2286bdd4a3f82b.jpg",
+          "alt": "Illustration of 과학적 — scientific.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%B2%94%EC%A3%84",
+          "ko": "범죄",
+          "en": "crime",
+          "key": "v-7d87a38ec561de",
+          "src": "assets/vocabulary/5a/u4/v-7d87a38ec561de.jpg",
+          "alt": "Illustration of 범죄 — crime.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%BF%8C%EB%A6%AC",
+          "ko": "뿌리",
+          "en": "root",
+          "key": "v-59f0eca8916ebc",
+          "src": "assets/vocabulary/5a/u4/v-59f0eca8916ebc.jpg",
+          "alt": "Illustration of 뿌리 — root.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%9D%BC%EB%B0%98%ED%99%94%EB%90%98%EB%8B%A4",
+          "ko": "일반화되다",
+          "en": "to be generalized",
+          "key": "v-8e062d05a52c59",
+          "src": "assets/vocabulary/5a/u4/v-8e062d05a52c59.jpg",
+          "alt": "Illustration of 일반화되다 — to be generalized.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%B0%A8%EB%B3%84",
+          "ko": "차별",
+          "en": "discrimination",
+          "key": "v-12163b4ae76f2d",
+          "src": "assets/vocabulary/5a/u4/v-12163b4ae76f2d.jpg",
+          "alt": "Illustration of 차별 — discrimination.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%B4%9D%EC%9E%A5",
+          "ko": "총장",
+          "en": "chancellor",
+          "key": "v-580efa45c2d066",
+          "src": "assets/vocabulary/5a/u4/v-580efa45c2d066.jpg",
+          "alt": "Illustration of 총장 — chancellor.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%ED%98%90%EC%98%A4",
+          "ko": "혐오",
+          "en": "hatred",
+          "key": "v-7b9a53f539fd6b",
+          "src": "assets/vocabulary/5a/u4/v-7b9a53f539fd6b.jpg",
+          "alt": "Illustration of 혐오 — hatred.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%ED%98%B9%EC%9D%80",
+          "ko": "혹은",
+          "en": "or",
+          "key": "v-ae535aa378b461",
+          "src": "assets/vocabulary/5a/u4/v-ae535aa378b461.jpg",
+          "alt": "Illustration of 혹은 — or.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B2%AC%EB%94%94%EB%8B%A4",
+          "ko": "견디다",
+          "en": "to endure",
+          "key": "v-b23510134a505f",
+          "src": "assets/vocabulary/5a/u4/v-b23510134a505f.jpg",
+          "alt": "Illustration of 견디다 — to endure.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%AC%B4%EC%A7%81",
+          "ko": "무직",
+          "en": "unemployed",
+          "key": "v-73feb3fbf67ea5",
+          "src": "assets/vocabulary/5a/u4/v-73feb3fbf67ea5.jpg",
+          "alt": "Illustration of 무직 — unemployed.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%B0%9C%EA%B8%89",
+          "ko": "발급",
+          "en": "issue",
+          "key": "v-e20d7ee1dbcf37",
+          "src": "assets/vocabulary/5a/u4/v-e20d7ee1dbcf37.jpg",
+          "alt": "Illustration of 발급 — issue.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%86%8C%EB%93%9D",
+          "ko": "소득",
+          "en": "income",
+          "key": "v-e4f1dbde832267",
+          "src": "assets/vocabulary/5a/u4/v-e4f1dbde832267.jpg",
+          "alt": "Illustration of 소득 — income.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%8B%AD%EC%9E%90%EA%B0%80",
+          "ko": "십자가",
+          "en": "cross",
+          "key": "v-747d1c96e6f4c6",
+          "src": "assets/vocabulary/5a/u4/v-747d1c96e6f4c6.jpg",
+          "alt": "Illustration of 십자가 — cross.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%98%A8%EC%A0%84%ED%9E%88",
+          "ko": "온전히",
+          "en": "completely",
+          "key": "v-3d482d8fabf724",
+          "src": "assets/vocabulary/5a/u4/v-3d482d8fabf724.jpg",
+          "alt": "Illustration of 온전히 — completely.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%9C%A1%EC%95%84",
+          "ko": "육아",
+          "en": "parenting",
+          "key": "v-2743d49bd8a9b9",
+          "src": "assets/vocabulary/5a/u4/v-2743d49bd8a9b9.jpg",
+          "alt": "Illustration of 육아 — parenting.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%A0%84%EC%97%85%EC%A3%BC%EB%B6%80",
+          "ko": "전업주부",
+          "en": "full-time homemaker",
+          "key": "v-6c803984ccf7b0",
+          "src": "assets/vocabulary/5a/u4/v-6c803984ccf7b0.jpg",
+          "alt": "Illustration of 전업주부 — full-time homemaker.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%A1%B4%EC%9E%AC%ED%95%98%EB%8B%A4",
+          "ko": "존재하다",
+          "en": "to exist",
+          "key": "v-90ca16425ea3ff",
+          "src": "assets/vocabulary/5a/u4/v-90ca16425ea3ff.jpg",
+          "alt": "Illustration of 존재하다 — to exist.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%B4%89%EA%B5%AC%ED%95%98%EB%8B%A4",
+          "ko": "촉구하다",
+          "en": "to urge",
+          "key": "v-3ac7f8a45ed05a",
+          "src": "assets/vocabulary/5a/u4/v-3ac7f8a45ed05a.jpg",
+          "alt": "Illustration of 촉구하다 — to urge.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%B9%9C%EB%B6%84%EC%9D%84%20%EC%8C%93%EB%8B%A4",
+          "ko": "친분을 쌓다",
+          "en": "to build relationships",
+          "key": "v-7651caeb319c84",
+          "src": "assets/vocabulary/5a/u4/v-7651caeb319c84.jpg",
+          "alt": "Illustration of 친분을 쌓다 — to build relationships.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B0%9C%EA%B0%9C%EC%9D%B8",
+          "ko": "개개인",
+          "en": "each individual",
+          "key": "v-4b5d605975947d",
+          "src": "assets/vocabulary/5a/u4/v-4b5d605975947d.jpg",
+          "alt": "Illustration of 개개인 — each individual.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%8F%99%EC%A7%88%EA%B0%90",
+          "ko": "동질감",
+          "en": "sense of commonality",
+          "key": "v-2a55f17b5973bc",
+          "src": "assets/vocabulary/5a/u4/v-2a55f17b5973bc.jpg",
+          "alt": "Illustration of 동질감 — sense of commonality.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%A7%91%EB%8B%A8",
+          "ko": "집단",
+          "en": "group",
+          "key": "v-02e6ffde8a7fe5",
+          "src": "assets/vocabulary/5a/u4/v-02e6ffde8a7fe5.jpg",
+          "alt": "Illustration of 집단 — group.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%ED%95%98%EC%88%99%EC%A7%91",
+          "ko": "하숙집",
+          "en": "boarding house",
+          "key": "v-2923aaef9e671f",
+          "src": "assets/vocabulary/5a/u4/v-2923aaef9e671f.jpg",
+          "alt": "Illustration of 하숙집 — boarding house.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%ED%86%B5%EA%B8%88",
+          "ko": "통금",
+          "en": "curfew",
+          "key": "v-6dc91ecd540e2e",
+          "src": "assets/vocabulary/5a/u4/v-6dc91ecd540e2e.jpg",
+          "alt": "Illustration of 통금 — curfew.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%97%AC%EC%95%BC",
+          "ko": "여야",
+          "en": "ruling and opposition parties",
+          "key": "v-f959f8f1859ef9",
+          "src": "assets/vocabulary/5a/u4/v-f959f8f1859ef9.jpg",
+          "alt": "Illustration of 여야 — ruling and opposition parties.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%9C%84%EC%9D%B8",
+          "ko": "위인",
+          "en": "great person",
+          "key": "v-8add029ce3e594",
+          "src": "assets/vocabulary/5a/u4/v-8add029ce3e594.jpg",
+          "alt": "Illustration of 위인 — great person.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B5%AD%ED%9A%8C",
+          "ko": "국회",
+          "en": "National Assembly session",
+          "key": "v-26770e29571589",
+          "src": "assets/vocabulary/5a/u4/v-26770e29571589.jpg",
+          "alt": "Illustration of 국회 — National Assembly session.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%82%AC%EC%B6%98%EA%B8%B0",
+          "ko": "사춘기",
+          "en": "adolescence/puberty",
+          "key": "v-50a4cf9ae55a8e",
+          "src": "assets/vocabulary/5a/u4/v-50a4cf9ae55a8e.jpg",
+          "alt": "Illustration of 사춘기 — adolescence/puberty.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%9C%A0%EC%B6%9C%EB%90%98%EB%8B%A4",
+          "ko": "유출되다",
+          "en": "to leak out",
+          "key": "v-e27c26bc38153c",
+          "src": "assets/vocabulary/5a/u4/v-e27c26bc38153c.jpg",
+          "alt": "Illustration of 유출되다 — to leak out.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%97%AC%EC%9C%B3%EB%8F%88",
+          "ko": "여윳돈",
+          "en": "spare money",
+          "key": "v-2da84adbd9c9e6",
+          "src": "assets/vocabulary/5a/u4/v-2da84adbd9c9e6.jpg",
+          "alt": "Illustration of 여윳돈 — spare money.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%B6%88%EC%B9%98%EB%B3%91",
+          "ko": "불치병",
+          "en": "incurable disease",
+          "key": "v-19c02a3ac65e2e",
+          "src": "assets/vocabulary/5a/u4/v-19c02a3ac65e2e.jpg",
+          "alt": "Illustration of 불치병 — incurable disease.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EA%B3%B5%EC%A0%95%ED%95%98%EB%8B%A4",
+          "ko": "공정하다",
+          "en": "to be fair/impartial",
+          "key": "v-fe66baf32d3bc7",
+          "src": "assets/vocabulary/5a/u4/v-fe66baf32d3bc7.jpg",
+          "alt": "Illustration of 공정하다 — to be fair/impartial.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%B6%A9%EB%8F%99%EA%B5%AC%EB%A7%A4",
+          "ko": "충동구매",
+          "en": "impulse buying",
+          "key": "v-7f16df2b2ec3c1",
+          "src": "assets/vocabulary/5a/u4/v-7f16df2b2ec3c1.jpg",
+          "alt": "Illustration of 충동구매 — impulse buying.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%90%AC%EB%8B%A4",
+          "ko": "쐬다",
+          "en": "to expose oneself to air or sunlight",
+          "key": "v-8f436d304ae92b",
+          "src": "assets/vocabulary/5a/u4/v-8f436d304ae92b.jpg",
+          "alt": "Illustration of 쐬다 — to expose oneself to air or sunlight.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%9E%90%EC%A0%95",
+          "ko": "자정",
+          "en": "midnight",
+          "key": "v-2d412fd94c0604",
+          "src": "assets/vocabulary/5a/u4/v-2d412fd94c0604.jpg",
+          "alt": "Illustration of 자정 — midnight.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%8F%99%EC%8B%9C%ED%86%B5%EC%97%AD%EC%82%AC",
+          "ko": "동시통역사",
+          "en": "simultaneous interpreter",
+          "key": "v-3bb6a08892fb51",
+          "src": "assets/vocabulary/5a/u4/v-3bb6a08892fb51-v2.jpg",
+          "alt": "Illustration of 동시통역사 — simultaneous interpreter.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%A4%91%EA%B3%84%EB%90%98%EB%8B%A4",
+          "ko": "중계되다",
+          "en": "to be broadcast live",
+          "key": "v-2bde0b16aef6ed",
+          "src": "assets/vocabulary/5a/u4/v-2bde0b16aef6ed.jpg",
+          "alt": "Illustration of 중계되다 — to be broadcast live.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%ED%9C%B4%EA%B0%80%EC%B2%A0",
+          "ko": "휴가철",
+          "en": "holiday season",
+          "key": "v-e047ded616c4f6",
+          "src": "assets/vocabulary/5a/u4/v-e047ded616c4f6.jpg",
+          "alt": "Illustration of 휴가철 — holiday season.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%B0%9C%EC%83%81%EC%9D%98%20%EC%A0%84%ED%99%98",
+          "ko": "발상의 전환",
+          "en": "change in perspective",
+          "key": "v-5ddc88152f1f28",
+          "src": "assets/vocabulary/5a/u4/v-5ddc88152f1f28.jpg",
+          "alt": "Illustration of 발상의 전환 — change in perspective.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%83%89%EC%86%8C",
+          "ko": "색소",
+          "en": "pigment",
+          "key": "v-6cfd1dbdb544d2",
+          "src": "assets/vocabulary/5a/u4/v-6cfd1dbdb544d2.jpg",
+          "alt": "Illustration of 색소 — pigment.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EC%9E%91%EB%8F%99%ED%95%98%EB%8B%A4",
+          "ko": "작동하다",
+          "en": "to operate/function",
+          "key": "v-63f03186355438",
+          "src": "assets/vocabulary/5a/u4/v-63f03186355438.jpg",
+          "alt": "Illustration of 작동하다 — to operate/function.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%8B%A8%EA%B8%B0%EA%B0%84",
+          "ko": "단기간",
+          "en": "short period",
+          "key": "v-8b1847ede6a236",
+          "src": "assets/vocabulary/5a/u4/v-8b1847ede6a236.jpg",
+          "alt": "Illustration of 단기간 — short period.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "5a-u4-hard-%EB%B2%BC%EB%9D%BD%EC%B9%98%EA%B8%B0",
+          "ko": "벼락치기",
+          "en": "last-minute cramming",
+          "key": "v-d58e3e546f25b3",
+          "src": "assets/vocabulary/5a/u4/v-d58e3e546f25b3.jpg",
+          "alt": "Illustration of 벼락치기 — last-minute cramming.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        }
+      ]
     }
   ]
 }
