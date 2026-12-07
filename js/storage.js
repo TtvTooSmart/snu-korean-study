@@ -11,7 +11,26 @@ state=upgradePreferences(state);
 export function get(){return state;}
 export function notice(){return warning;}
 export function save(){memoryProfiles.set(profileKey,structuredClone(state));try{localStorage.setItem(profileKey,JSON.stringify(state));}catch{warning='Could not save progress (storage unavailable or full). Export a backup before leaving.';if(typeof document!=='undefined')document.dispatchEvent(new Event('storage-warning'));}if(typeof document!=='undefined')document.dispatchEvent(new Event('study-saved'));}
-export function record(id,correct){const s=state.stats[id]||{seen:0,missed:0,streak:0,flagged:false};s.seen++;s.missed+=!correct;s.lastResult=correct;s.streak=correct?s.streak+1:0;state.stats[id]=s;save();}
+// Review scheduling: a correct answer on a due card moves it up one box and sets
+// the next review date. Repeats inside one session (not yet due) never promote,
+// and a miss returns the card to box 0, due immediately.
+export const reviewDays=[0,1,3,7,14,30];
+const DAY=86400000;
+export function schedule(card,correct,now){
+ const box=Number.isInteger(card.box)&&card.box>=0?Math.min(card.box,reviewDays.length-1):0;
+ if(!correct)return {...card,box:0,due:now,last:now};
+ if(Number.isInteger(card.due)&&card.due>now)return {...card,box,last:now};
+ const next=Math.min(box+1,reviewDays.length-1);
+ return {...card,box:next,due:now+reviewDays[next]*DAY,last:now};
+}
+export function record(id,correct,now=Date.now()){const s=state.stats[id]||{seen:0,missed:0,streak:0,flagged:false};s.seen++;s.missed+=!correct;s.lastResult=correct;s.streak=correct?s.streak+1:0;state.stats[id]=schedule(s,correct,now);save();}
+// Cards answered before scheduling existed have no date; they count as due once
+// they have been attempted, oldest and weakest first.
+export function dueCards(cards,stats,now=Date.now(),limit=30){
+ const seen=new Set();
+ return cards.filter(card=>{const s=stats[card.id];if(!s||!s.seen||seen.has(card.id)||(Number.isInteger(s.due)&&s.due>now))return false;seen.add(card.id);return true;})
+  .sort((a,b)=>(stats[a.id].due||0)-(stats[b.id].due||0)||(stats[a.id].streak||0)-(stats[b.id].streak||0)).slice(0,limit);
+}
 export function flag(id){state.stats[id]||={seen:0,missed:0,streak:0};state.stats[id].flagged=!state.stats[id].flagged;save();}
 export function restore(data){state=data;save();}
 

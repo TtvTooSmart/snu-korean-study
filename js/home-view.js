@@ -1,5 +1,5 @@
 // Home markup is separate from routing and quiz state.
-export function homeView({data, selected, units, bookLevel, stats, streak, vocab, grammar, session, banner, chaptersOpen, esc}) {
+export function homeView({data, selected, units, bookLevel, stats, dueCount = 0, streak, vocab, grammar, session, banner, chaptersOpen, esc}) {
   const books = data.registry.filter(b => b.id.replace(/[ab]$/i, '') === bookLevel);
   const cards = books.map(b => {
     const words = vocab.filter(c => c.book === b.id);
@@ -24,5 +24,5 @@ export function homeView({data, selected, units, bookLevel, stats, streak, vocab
     <label><span>Vocabulary mode</span><select id="mode"><option value="mcq">Multiple choice (4 options)</option><option value="self">Flashcards / self-mark</option><option value="typed">Typed answers</option></select></label>
     <label class="pattern-field"><span>Grammar pattern</span><select id="pattern"><option value="">All patterns</option>${[...new Map(grammar.filter(c=>selected.has(c.book)&&(!units.size||units.has(`${c.book}:${c.unit}`))).map(c=>[c.patternId,c])).values()].map(c=>`<option value="${esc(c.patternId)}">${esc(c.pattern)}</option>`).join('')}</select></label>
     <label><span>Grammar length</span><select id="length"><option>10</option><option>20</option><option value="all">All</option></select></label>
-  </div><p id="level-description" role="status"></p><div class="actions"><button id="learn">Learn vocabulary</button><button id="vocab">Vocabulary Quiz</button><button id="grammar">Grammar Quiz</button><button id="weak" class="secondary">Weak words</button><a id="review" class="button secondary" href="#review">Saved vocabulary</a></div><small>Weak words: previously missed or flagged cards, ordered by lifetime miss rate. Flagged words also appear in your next vocabulary round.</small></section>`;
+  </div><p id="level-description" role="status"></p><div class="actions"><button id="learn">Learn vocabulary</button><button id="vocab">Vocabulary Quiz</button><button id="grammar">Grammar Quiz</button><button id="due" class="secondary" ${dueCount?'':'disabled'}><span>Review due words</span> · ${dueCount}</button><button id="weak" class="secondary">Weak words</button><a id="review" class="button secondary" href="#review">Saved vocabulary</a></div><small>Weak words: previously missed or flagged cards, ordered by lifetime miss rate. Flagged words also appear in your next vocabulary round.</small><br><small>Review due words: words you have answered before that are scheduled for review today, from every book, up to 30 at a time.</small></section>`;
 }

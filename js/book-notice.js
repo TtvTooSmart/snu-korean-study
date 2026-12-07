@@ -2,9 +2,13 @@ const KEY = 'snu-book-6b-added-2026-11';
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 function read(storage, key) { try { return window[storage].getItem(key); } catch { return null; } }
 function write(storage, key, value) { try { window[storage].setItem(key, value); } catch {} }
+// Shown to signed-in learners only, and at most once per page load even when
+// session storage is unavailable.
+let shown = false;
 export function initBookNotice() {
-  if (document.querySelector('#book-update-notice')) return;
+  if (shown || document.querySelector('#book-update-notice')) return;
   if (read('sessionStorage', KEY) === 'closed' || Number(read('localStorage', KEY)) > Date.now()) return;
+  shown = true;
   const previous = document.activeElement;
   const dialog = document.createElement('dialog');
   dialog.id = 'book-update-notice';
@@ -29,5 +33,3 @@ export function initBookNotice() {
   document.body.append(dialog);
   dialog.showModal();
 }
-if (document.readyState === 'complete') initBookNotice();
-else window.addEventListener('load', initBookNotice, {once:true});

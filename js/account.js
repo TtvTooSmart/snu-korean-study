@@ -3,9 +3,9 @@ import {createSyncQueue} from './sync-queue.js';
 import {verifyAdmin} from './admin-access.js';
 import {accountConfig} from './account-config.js';
 import {get,save,switchProfile} from './storage.js';
-import {syncSnapshot,sameProgress,validStats,reconcileInFlight} from './cloud-progress.js';
+import {syncSnapshot,sameProgress,validStats,reconcileInFlight,resolveConflict} from './cloud-progress.js';
 let client, user=null, syncing=false, syncInterval, conflict=null, message='', suppress=false;
-let onChange=()=>{}, signedIn=false, verifiedAdmin=false;
+let onChange=()=>{}, signedIn=false, verifiedAdmin=false, merges=0;
 export const canManageData=()=>verifiedAdmin;
 export const isSignedIn=()=>signedIn;
 async function refreshAdmin(){
@@ -48,7 +48,6 @@ export async function initAccounts(changed){
  onChange=changed;
  const link=document.createElement('a');link.href='#signin';link.id='account-link';link.textContent='Sign in';
  document.querySelector('nav').append(link);
- const signup=document.createElement('a');signup.href='#signup';signup.id='signup-link';signup.textContent='Sign up';document.querySelector('nav').append(signup);
  if(!accountsEnabled())return;
  try{
   client=await loadSDK();
@@ -70,6 +69,11 @@ export async function initAccounts(changed){
  syncInterval=setInterval(()=>{
   if(user&&!conflict&&!sameProgress(get().stats,get().cloud?.base||{}))sync();
  },30000);
+ // Timers are throttled in background tabs and never fire after a close, so
+ // flush pending answers as soon as the tab is hidden.
+ document.addEventListener('visibilitychange',()=>{
+  if(document.hidden&&user&&!conflict&&!sameProgress(get().stats,get().cloud?.base||{}))sync();
+ });
 }
 async function activate(next){
  if((next?.id||null)===(user?.id||null)){const before=verifiedAdmin;await refreshAdmin();if(before!==verifiedAdmin)onChange();return;}
@@ -89,7 +93,18 @@ async function syncOnce(){
   let result=await syncSnapshot(client,owner,snapshot,meta.base,meta.revision);
   if(user?.id!==owner)return;
   result=reconcileInFlight(state.stats,snapshot,result);
-  if(result.kind==='conflict'){conflict=result;status('Progress also changed on another device. Choose which copy to keep.');return;}
+  if(result.kind==='conflict'){
+   // Both devices studied: combine per card and upload the result. The manual
+   // choice remains only for a merge that is invalid or keeps conflicting.
+   const merged=resolveConflict(meta.base,state.stats,result.stats,merges);
+   if(!merged){conflict=result;status('Progress also changed on another device. Choose which copy to keep.');return;}
+   merges++;suppress=true;
+   state.cloudRecovery={local:clone(state.stats),remote:clone(result.stats),savedAt:new Date().toISOString()};
+   state.stats=merged;state.cloud={base:clone(result.stats),revision:result.revision};
+   save();suppress=false;onChange(false);
+   status('Combining progress from your other device…');sync();return;
+  }
+  merges=0;
   suppress=true;
   state.cloud={base:clone(result.stats),revision:result.revision};
   // Avoid dropping an answer given while the network request was running.
@@ -122,10 +137,12 @@ export function accountView(app,esc){
   app.querySelector('#use-device').onclick=()=>resolve(false);
 
  }else{
-  app.innerHTML=`<p class="eyebrow">Your study account</p><h1>${signingUp?'Create your study account.':'Welcome back.'}</h1><div class="actions"><a class="button" href="#signin">Sign in</a><a class="button" href="#signup">Sign up</a></div><div class="panel">${accountConfig.emailLimited?'<p class="banner">Email sign-in is currently limited to project team members while email delivery is being set up.</p>':''}<p>Sign in or create an account to study. Your progress saves to your account.</p><p><small>Your administrator can view your synced study progress.</small></p><form id="sign-in"><label>Email<input type="email" id="account-email" autocomplete="email" required></label><button ${client?'':'disabled'}>Email me a sign-in link</button></form><p id="account-status" role="status">${esc(message)}</p></div>`;
+  // One form serves new and returning learners: the emailed link signs in an
+  // existing account or creates one, so nobody has to pick the right route first.
+  app.innerHTML=`<p class="eyebrow">For SNU students</p><h1>Practise your SNU Korean textbooks, chapter by chapter.</h1><ul class="signin-points"><li>All twelve books, 1A to 6B, with vocabulary and grammar from each chapter.</li><li>Quizzes bring back the words you miss until you know them.</li><li>Your progress is saved to your account and follows you between devices.</li></ul><div class="panel">${accountConfig.emailLimited?'<p class="banner">Email sign-in is currently limited to project team members while email delivery is being set up.</p>':''}<h2>Sign in or sign up</h2><p>Enter your email and we will send you a sign-in link. No password is needed, and the same link creates your account if you are new.</p><form id="sign-in"><label>Email<input type="email" id="account-email" autocomplete="email" required></label><button ${client?'':'disabled'}>Email me a sign-in link</button></form><p id="account-status" role="status">${esc(message)}</p><p><small>Your administrator can view your synced study progress.</small></p></div>`;
   app.querySelector('#sign-in').onsubmit=async e=>{
    e.preventDefault();const button=e.target.querySelector('button');button.disabled=true;
-   try{const {error}=await client.auth.signInWithOtp({email:app.querySelector('#account-email').value.trim(),options:{shouldCreateUser:signingUp,emailRedirectTo:location.origin+location.pathname}});if(error)throw error;status('Check your email for the sign-in link.');}catch(e){status(accountError(e,signingUp));}finally{button.disabled=false;}
+   try{const {error}=await client.auth.signInWithOtp({email:app.querySelector('#account-email').value.trim(),options:{shouldCreateUser:true,emailRedirectTo:location.origin+location.pathname}});if(error)throw error;status('Check your email for the sign-in link.');}catch(e){status(accountError(e,true));}finally{button.disabled=false;}
   };
  }
 }
@@ -135,5 +152,4 @@ document.addEventListener('account-status',()=>{
  const node=document.querySelector('#account-status');if(node)node.textContent=message;
  const box=document.querySelector('#sync-conflict');if(box)box.hidden=!conflict;
  const link=document.querySelector('#account-link');if(link){link.textContent=signedIn?(conflict?'Account · sync needed':'Account'):'Sign in';link.href=signedIn?'#account':'#signin';}
- const signup=document.querySelector('#signup-link');if(signup)signup.hidden=signedIn;
 });

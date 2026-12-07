@@ -130,6 +130,18 @@ rows.push(
  ["Save words with “Practise this again” or the save button in Learn mode.", "Lưu từ bằng nút “Ôn lại từ này” hoặc nút lưu trong chế độ Học.", "使用“再练一次”或学习模式中的保存按钮来保存词汇。", "Сохраняйте слова кнопкой «Повторить ещё» или кнопкой сохранения в режиме изучения."],
  ["Saved words stay here until you remove them.", "Các từ đã lưu sẽ ở đây cho đến khi bạn xóa chúng.", "已保存的词汇会保留在这里，直到你将其移除。", "Сохранённые слова остаются здесь, пока вы их не удалите."]
 );
+rows.push(
+ ['Practise your SNU Korean textbooks, chapter by chapter.','Luyện tập giáo trình tiếng Hàn SNU theo từng chương.','按章节练习 SNU 韩语教材。','Занимайтесь по учебникам корейского SNU, глава за главой.'],
+ ['All twelve books, 1A to 6B, with vocabulary and grammar from each chapter.','Đủ mười hai cuốn, từ 1A đến 6B, với từ vựng và ngữ pháp của từng chương.','全部十二册（1A 至 6B），包含每章的词汇和语法。','Все двенадцать учебников, от 1A до 6B, со словами и грамматикой каждой главы.'],
+ ['Quizzes bring back the words you miss until you know them.','Bài kiểm tra lặp lại những từ bạn trả lời sai cho đến khi bạn thuộc.','测验会重复你答错的词，直到你记住为止。','Тесты возвращают слова, в которых вы ошиблись, пока вы их не запомните.'],
+ ['Your progress is saved to your account and follows you between devices.','Tiến độ được lưu vào tài khoản và đồng bộ giữa các thiết bị của bạn.','进度会保存到你的账户，并在各设备之间同步。','Прогресс сохраняется в аккаунте и доступен на всех ваших устройствах.'],
+ ['Sign in or sign up','Đăng nhập hoặc đăng ký','登录或注册','Вход или регистрация'],
+ ['Enter your email and we will send you a sign-in link. No password is needed, and the same link creates your account if you are new.','Nhập email và chúng tôi sẽ gửi liên kết đăng nhập. Không cần mật khẩu; nếu bạn là người mới, liên kết này cũng tạo tài khoản cho bạn.','输入邮箱，我们会向你发送登录链接。无需密码；如果你是新用户，该链接也会为你创建账户。','Введите адрес почты, и мы отправим ссылку для входа. Пароль не нужен; если вы здесь впервые, эта же ссылка создаст аккаунт.'],
+ ['Review due words','Ôn từ đến hạn','复习到期词汇','Повторить слова к сроку'],
+ ['Review due words: words you have answered before that are scheduled for review today, from every book, up to 30 at a time.','Ôn từ đến hạn: những từ bạn đã trả lời trước đây và đến lịch ôn hôm nay, từ mọi cuốn sách, tối đa 30 từ mỗi lần.','复习到期词汇：你之前答过、今天该复习的词，来自所有教材，每次最多 30 个。','Слова к сроку: слова, на которые вы уже отвечали и которые пора повторить сегодня, из всех учебников, не более 30 за раз.'],
+ ['Due for review','Đến hạn ôn tập','到期复习','Пора повторить'],
+ ['Combining progress from your other device…','Đang gộp tiến độ từ thiết bị khác của bạn…','正在合并你另一台设备上的进度…','Объединяем прогресс с другого устройства…']
+);
 const dictionaries=Object.fromEntries(['en','vi','zh','ru'].map((lang,i)=>[lang,Object.fromEntries(rows.map(r=>[r[0],r[i]]))]));
 export function translateText(text,lang='en'){
  const trimmed=text.trim(),dict=dictionaries[lang]||dictionaries.en;

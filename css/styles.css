@@ -224,3 +224,7 @@ html[lang="ru"] .choices span.answer-wrong::after{content:' ✗ Ваш отве�
 @keyframes pixel-tail{50%{transform:rotate(12deg)}}
 @media(max-width:650px){.autumn-cat{width:58px;height:45px}.streak-cheer{top:8px;font-size:.88rem;padding:10px 14px}}
 @media(prefers-reduced-motion:reduce){.streak-confetti,.autumn-cat{display:none!important}.cat-paws,.cat-tail{animation:none!important}}
+
+/* Signed-out page: what the app offers, above the single email form. */
+.signin-points {color:var(--muted);margin:0 0 8px;padding-left:1.25em;max-width:60ch}
+.signin-points li {margin:6px 0}

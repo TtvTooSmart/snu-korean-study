@@ -18,7 +18,9 @@ node --test tests/*.test.js
 
 ## Study
 
-Select one or more available books and optionally units (no checked units means all). Vocabulary supports KO→EN, EN→KO and mixed direction, self-marking and typed answers. Typed answers ignore surrounding whitespace/case and normalize Unicode; `/` or `;` separates accepted alternatives. Punctuation and Korean spelling must match.
+Select one or more available books and optionally units (no checked units means all). Vocabulary supports KO→EN, EN→KO and mixed direction, self-marking and typed answers. Typed answers ignore surrounding whitespace/case, punctuation, bracketed notes and a leading "to", "to be", "be" or article, and normalize Unicode; `/` or `;` separates accepted alternatives. Spelling must match: there is no typo tolerance, because many glosses differ by one letter.
+
+Each answer also schedules the word for review (1, 3, 7, 14, then 30 days after successive correct answers when due; a miss makes it due again immediately). **Review due words** on the home screen starts a round of up to 30 due words from every book. The chosen books, chapters, level and difficulty are remembered per account on each device.
 
 After revealing a flashcard, mark Got it or Missed. A miss resets its streak to zero and inserts it later in the remaining queue; even a single missed card stays available. Correct answers repeat until the selected streak (1–3) is reached. The repeat range is the number of other cards ahead; it is clamped to the remaining queue size. Correct/Missed counts are attempts; Remaining counts unique unfinished cards. First-try accuracy counts each original card once. Session state is saved after every action; use Resume on the home screen.
 
