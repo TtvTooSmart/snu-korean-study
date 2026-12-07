@@ -1,6 +1,6 @@
 # Korean Study
 
-**For SNU students.** A framework-free Korean vocabulary and grammar study app. Sign-in is required to study. Account progress saves locally and syncs to Supabase; see ACCOUNT_SETUP.md. No tracking, external fonts, framework or build step.
+**For SNU students.** A framework-free Korean vocabulary and grammar study app. Sign-in is required to study. Account progress saves locally and syncs to Supabase; see ACCOUNT_SETUP.md. No tracking, third-party font requests, framework or build step.
 
 ## Run
 
@@ -80,7 +80,7 @@ Export downloads a versioned JSON backup containing the full merged book content
 
 ## Design and implementation
 
-Calm green/cream palette, responsive book cards and a large central study card. Korean uses Noto Sans KR if locally installed, then Apple SD Gothic Neo, Malgun Gothic and sans-serif. Nothing requires a network font.
+Calm green/cream palette, responsive book cards and a large central study card. Noto Sans KR is self-hosted in `assets/fonts` (about 334 KB in two subset files, SIL Open Font License) so every device shows the same type; Apple SD Gothic Neo, Malgun Gothic and sans-serif are fallbacks. No font is requested from another site.
 
 - `app.js`: navigation, selection and quiz session orchestration
 - `quiz-vocab.js`, `quiz-grammar.js`: quiz views

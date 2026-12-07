@@ -170,6 +170,11 @@ rows.push(
  ['Sign in above to study all twelve books and keep your progress.','Đăng nhập ở trên để học cả mười hai cuốn và lưu tiến độ.','在上方登录即可学习全部十二册教材并保存进度。','Войдите выше, чтобы заниматься по всем двенадцати учебникам и сохранять прогресс.'],
  ['Try the sample again','Làm lại bài mẫu','再试一次示例','Пройти пробный тест ещё раз']
 );
+rows.push(
+ ['New words in sets of three','Từ mới theo từng nhóm ba từ','每组三个新词','Новые слова по три'],
+ ['Test the words you have met','Kiểm tra những từ bạn đã gặp','测试你学过的词','Проверьте знакомые слова'],
+ ['Practise each chapter’s patterns','Luyện các mẫu ngữ pháp của từng chương','练习每章的语法句型','Отработайте конструкции каждой главы']
+);
 const dictionaries=Object.fromEntries(['en','vi','zh','ru'].map((lang,i)=>[lang,Object.fromEntries(rows.map(r=>[r[0],r[i]]))]));
 export function translateText(text,lang='en'){
  const trimmed=text.trim(),dict=dictionaries[lang]||dictionaries.en;
