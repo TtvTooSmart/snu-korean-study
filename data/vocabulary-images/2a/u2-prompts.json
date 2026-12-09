@@ -1,0 +1,337 @@
+[
+  {
+    "key": "v-16576a161a1f78",
+    "ko": "독서",
+    "en": "reading",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 독서 — reading. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person reading book. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-0208806489f539",
+    "ko": "외국어 공부",
+    "en": "studying/learning a foreign language",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 외국어 공부 — studying/learning a foreign language. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Foreign-language student studies with tutor and travel conversation goal. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-bba6a515187ceb",
+    "ko": "영화 감상",
+    "en": "watching movies",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 영화 감상 — watching movies. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Viewer watching movie with popcorn. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-a87b13fcee1f51",
+    "ko": "음악 감상",
+    "en": "listening to music",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 음악 감상 — listening to music. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Listener enjoying music through headphones. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-60bfc187e0d34d",
+    "ko": "낚시",
+    "en": "fishing",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 낚시 — fishing. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Angler fishing beside lake. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-77773e1041fc77",
+    "ko": "조깅",
+    "en": "jogging",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 조깅 — jogging. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Jogger running beside river. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-dc8e4416247e90",
+    "ko": "스쿠버 다이빙",
+    "en": "scuba diving",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 스쿠버 다이빙 — scuba diving. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Diver wearing tank and regulator underwater. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-c4acb1de9467de",
+    "ko": "웹툰을 보다",
+    "en": "to read webcomics",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 웹툰을 보다 — to read webcomics. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Reader browsing webcomic panels on phone. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-51beb7b05a45b9",
+    "ko": "인형을 모으다",
+    "en": "to collect dolls",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 인형을 모으다 — to collect dolls. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Collector arranging dolls on display shelves. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-0634ef2439e65a",
+    "ko": "인터넷 쇼핑을 하다",
+    "en": "to do online shopping",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 인터넷 쇼핑을 하다 — to do online shopping. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Customer selects clothing on shopping website. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-8dbcdb25a891fe",
+    "ko": "동영상을 만들다",
+    "en": "to create videos",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 동영상을 만들다 — to create videos. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Creator edits recorded cooking video. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-9f5b9ec4a6ed77",
+    "ko": "에스엔에스(SNS)를 하다",
+    "en": "to use social media",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 에스엔에스(SNS)를 하다 — to use social media. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person using a social feed with pictorial interactions. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-dc45d1f3557f39",
+    "ko": "시간이 나다",
+    "en": "to have free time",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 시간이 나다 — to have free time. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Free time after completed tasks. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-6ae84332656f99",
+    "ko": "다음",
+    "en": "next time",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 다음 — next time. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person anticipates next cafe visit. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-614e6a944de159",
+    "ko": "컵",
+    "en": "cup",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 컵 — cup. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Cup held for drinking. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-1a57be5f96ac61",
+    "ko": "동호회",
+    "en": "club",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 동호회 — club. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Photography club gathering. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-1772ece92b7aa8",
+    "ko": "회원",
+    "en": "member",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 회원 — member. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Gym member holds matching membership card. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-20490e639104bf",
+    "ko": "모집하다",
+    "en": "to recruit",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 모집하다 — to recruit. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Club recruiter welcomes prospective participants. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-89517c41cacffd",
+    "ko": "신청하다",
+    "en": "to apply",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 신청하다 — to apply. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person completes an application for an art class. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-1d0b33dffe3952",
+    "ko": "가입하다",
+    "en": "to join",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 가입하다 — to join. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: New participant registers to join badminton club. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-825219c872db7b",
+    "ko": "모임을 하다",
+    "en": "to have a gathering",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 모임을 하다 — to have a gathering. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Friends gather around a table. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-d98bd63f854be6",
+    "ko": "회비를 내다",
+    "en": "to pay membership fees",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 회비를 내다 — to pay membership fees. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Member pays fee to club representative. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-791adc91aeec5b",
+    "ko": "매일",
+    "en": "every day",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 매일 — every day. Scene: Exactly seven blank calendar squares, each with an identical toothbrush pictogram. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, generous clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numbers, no captions, no headings, no logos, no watermarks, no pseudo-text. All books, screens, signs and papers must be blank or use pictures only. The website adds text separately below the image.",
+    "review": "Visually verified subject or action and no visible words, letters, or numerals. Quantity checked where applicable."
+  },
+  {
+    "key": "v-9ac42e5c98ce4f",
+    "ko": "매주",
+    "en": "every week",
+    "prompt": "Square warm cream coral teal gold friendly editorial illustration for Korean vocabulary every week. Main subject a large calendar with precisely seven columns and four rows of blank date squares. One little gold star in the middle column of each of the four rows, vertically aligned, and all other cells blank, illustrating same weekday every week. A smiling woman holds running shoes beside calendar. NO text, letters, numbers, labels or logos. Grid occupies most of composition, perfectly clear at small size.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Corrected seven-column calendar with same day starred in four successive weeks. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-d75f37da56ff18",
+    "ko": "매달",
+    "en": "every month",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 매달 — every month. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Repeated monthly calendars accompany recurring contribution. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-cae6c756123f7a",
+    "ko": "매년",
+    "en": "every year",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 매년 — every year. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Recurring birthday celebrations represent annual recurrence. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-2499149388bd8f",
+    "ko": "볼링",
+    "en": "bowling",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 볼링 — bowling. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Bowler rolls ball toward pins. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-35648e5273da9c",
+    "ko": "연락하다",
+    "en": "to contact",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 연락하다 — to contact. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person contacts friend by phone. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-a84cefdaea6aff",
+    "ko": "찾다",
+    "en": "to find",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 찾다 — to find. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person finds misplaced keys. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-674d88b0ac798d",
+    "ko": "맛집",
+    "en": "must-eat place",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 맛집 — must-eat place. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Popular restaurant with queue and delighted diner. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-7e7f683c87c48c",
+    "ko": "블로그",
+    "en": "blog",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 블로그 — blog. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Personal blog with photo posts and author portrait. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-d0843d9acac65c",
+    "ko": "새롭다",
+    "en": "to be new",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 새롭다 — to be new. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Fresh shoes unboxed. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-95df758cb69af3",
+    "ko": "홈페이지",
+    "en": "homepage",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 홈페이지 — homepage. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Website landing page with navigational tiles. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-f1219521b86d23",
+    "ko": "문자",
+    "en": "text",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 문자 — text. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person exchanging pictorial text messages on phone. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-eba211ee50f7c5",
+    "ko": "알리다",
+    "en": "to inform",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 알리다 — to inform. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Speaker informs friends of an event date. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-7ffe24680daaa9",
+    "ko": "정보",
+    "en": "information",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 정보 — information. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person obtains travel information. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-7bfbf97bffb031",
+    "ko": "문의",
+    "en": "inquiry",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 문의 — inquiry. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Visitor asks staff at information desk. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-f3df20a250709b",
+    "ko": "활동",
+    "en": "activity",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 활동 — activity. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Group participating in a hiking activity. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-f11cf7fc033295",
+    "ko": "싫어하다",
+    "en": "to dislike",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 싫어하다 — to dislike. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Person expresses dislike of food. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-d06e361697c8a7",
+    "ko": "한자",
+    "en": "Chinese character(s)",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 한자 — Chinese character(s). Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Chinese character is the actual depicted subject: traditional Han character on calligraphy sheet, rather than a caption. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-c5afe31fda8f7c",
+    "ko": "한글",
+    "en": "Korean alphabet",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 한글 — Korean alphabet. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Hangul letters are the actual depicted subject, shown as recognizable Korean alphabet forms rather than a caption. Visually reviewed; no written labels."
+  },
+  {
+    "key": "v-5f19ab3b427c29",
+    "ko": "후",
+    "en": "after",
+    "prompt": "Use case: illustration-story. Create ONE square educational vocabulary illustration. Meaning (context only, NEVER write it): 후 — after. Depict one clear concrete situation that accurately expresses this specific Korean word and its supplied English sense. If abstract, use a simple relatable human action or cause-and-effect visual mnemonic; avoid misleading literal interpretations of idioms. Do not combine other vocabulary meanings. Style: friendly detailed editorial illustration, rounded forms, soft outlines, warm cream backdrop, coral teal and golden accents, subtle paper texture; cohesive Korean-language visual-learning collection. Centered composition, clear margins, main subject large and readable at 320px. STRICT: no words, no letters in any language, no numerals, no captions, no headings, no logos, no watermarks, no pseudo-text. Books, screens, signs and papers are blank or picture-only. The website adds text below separately.",
+    "generator": "built-in image_gen",
+    "review": "2026-12-10: Washing dishes follows eating, shown in clear sequential panels. Visually reviewed; no written labels."
+  }
+]

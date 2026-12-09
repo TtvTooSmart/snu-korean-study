@@ -471,17 +471,430 @@
       "book": "2a",
       "unit": 2,
       "title": "취미",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
       "cards": [
+        {
+          "id": "2a-u2-standard-%EB%8F%85%EC%84%9C",
+          "ko": "독서",
+          "en": "reading",
+          "key": "v-16576a161a1f78",
+          "src": "assets/vocabulary/2a/u2/v-16576a161a1f78.jpg",
+          "alt": "Illustration of 독서 — reading.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EC%99%B8%EA%B5%AD%EC%96%B4%20%EA%B3%B5%EB%B6%80",
+          "ko": "외국어 공부",
+          "en": "studying/learning a foreign language",
+          "key": "v-0208806489f539",
+          "src": "assets/vocabulary/2a/u2/v-0208806489f539.jpg",
+          "alt": "Illustration of 외국어 공부 — studying/learning a foreign language.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EC%98%81%ED%99%94%20%EA%B0%90%EC%83%81",
+          "ko": "영화 감상",
+          "en": "watching movies",
+          "key": "v-bba6a515187ceb",
+          "src": "assets/vocabulary/2a/u2/v-bba6a515187ceb.jpg",
+          "alt": "Illustration of 영화 감상 — watching movies.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EC%9D%8C%EC%95%85%20%EA%B0%90%EC%83%81",
+          "ko": "음악 감상",
+          "en": "listening to music",
+          "key": "v-a87b13fcee1f51",
+          "src": "assets/vocabulary/2a/u2/v-a87b13fcee1f51.jpg",
+          "alt": "Illustration of 음악 감상 — listening to music.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EB%82%9A%EC%8B%9C",
+          "ko": "낚시",
+          "en": "fishing",
+          "key": "v-60bfc187e0d34d",
+          "src": "assets/vocabulary/2a/u2/v-60bfc187e0d34d.jpg",
+          "alt": "Illustration of 낚시 — fishing.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EC%A1%B0%EA%B9%85",
+          "ko": "조깅",
+          "en": "jogging",
+          "key": "v-77773e1041fc77",
+          "src": "assets/vocabulary/2a/u2/v-77773e1041fc77.jpg",
+          "alt": "Illustration of 조깅 — jogging.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EC%8A%A4%EC%BF%A0%EB%B2%84%20%EB%8B%A4%EC%9D%B4%EB%B9%99",
+          "ko": "스쿠버 다이빙",
+          "en": "scuba diving",
+          "key": "v-dc8e4416247e90",
+          "src": "assets/vocabulary/2a/u2/v-dc8e4416247e90.jpg",
+          "alt": "Illustration of 스쿠버 다이빙 — scuba diving.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%9B%B9%ED%88%B0%EC%9D%84%20%EB%B3%B4%EB%8B%A4",
+          "ko": "웹툰을 보다",
+          "en": "to read webcomics",
+          "key": "v-c4acb1de9467de",
+          "src": "assets/vocabulary/2a/u2/v-c4acb1de9467de.jpg",
+          "alt": "Illustration of 웹툰을 보다 — to read webcomics.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%9D%B8%ED%98%95%EC%9D%84%20%EB%AA%A8%EC%9C%BC%EB%8B%A4",
+          "ko": "인형을 모으다",
+          "en": "to collect dolls",
+          "key": "v-51beb7b05a45b9",
+          "src": "assets/vocabulary/2a/u2/v-51beb7b05a45b9.jpg",
+          "alt": "Illustration of 인형을 모으다 — to collect dolls.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%87%BC%ED%95%91%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "인터넷 쇼핑을 하다",
+          "en": "to do online shopping",
+          "key": "v-0634ef2439e65a",
+          "src": "assets/vocabulary/2a/u2/v-0634ef2439e65a.jpg",
+          "alt": "Illustration of 인터넷 쇼핑을 하다 — to do online shopping.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%8F%99%EC%98%81%EC%83%81%EC%9D%84%20%EB%A7%8C%EB%93%A4%EB%8B%A4",
+          "ko": "동영상을 만들다",
+          "en": "to create videos",
+          "key": "v-8dbcdb25a891fe",
+          "src": "assets/vocabulary/2a/u2/v-8dbcdb25a891fe.jpg",
+          "alt": "Illustration of 동영상을 만들다 — to create videos.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%97%90%EC%8A%A4%EC%97%94%EC%97%90%EC%8A%A4(SNS)%EB%A5%BC%20%ED%95%98%EB%8B%A4",
+          "ko": "에스엔에스(SNS)를 하다",
+          "en": "to use social media",
+          "key": "v-9f5b9ec4a6ed77",
+          "src": "assets/vocabulary/2a/u2/v-9f5b9ec4a6ed77.jpg",
+          "alt": "Illustration of 에스엔에스(SNS)를 하다 — to use social media.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EB%82%98%EB%8B%A4",
+          "ko": "시간이 나다",
+          "en": "to have free time",
+          "key": "v-dc45d1f3557f39",
+          "src": "assets/vocabulary/2a/u2/v-dc45d1f3557f39.jpg",
+          "alt": "Illustration of 시간이 나다 — to have free time.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%8B%A4%EC%9D%8C",
+          "ko": "다음",
+          "en": "next time",
+          "key": "v-6ae84332656f99",
+          "src": "assets/vocabulary/2a/u2/v-6ae84332656f99.jpg",
+          "alt": "Illustration of 다음 — next time.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%BB%B5",
+          "ko": "컵",
+          "en": "cup",
+          "key": "v-614e6a944de159",
+          "src": "assets/vocabulary/2a/u2/v-614e6a944de159.jpg",
+          "alt": "Illustration of 컵 — cup.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EB%8F%99%ED%98%B8%ED%9A%8C",
+          "ko": "동호회",
+          "en": "club",
+          "key": "v-1a57be5f96ac61",
+          "src": "assets/vocabulary/2a/u2/v-1a57be5f96ac61.jpg",
+          "alt": "Illustration of 동호회 — club.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%ED%9A%8C%EC%9B%90",
+          "ko": "회원",
+          "en": "member",
+          "key": "v-1772ece92b7aa8",
+          "src": "assets/vocabulary/2a/u2/v-1772ece92b7aa8.jpg",
+          "alt": "Illustration of 회원 — member.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EB%AA%A8%EC%A7%91%ED%95%98%EB%8B%A4",
+          "ko": "모집하다",
+          "en": "to recruit",
+          "key": "v-20490e639104bf",
+          "src": "assets/vocabulary/2a/u2/v-20490e639104bf.jpg",
+          "alt": "Illustration of 모집하다 — to recruit.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EC%8B%A0%EC%B2%AD%ED%95%98%EB%8B%A4",
+          "ko": "신청하다",
+          "en": "to apply",
+          "key": "v-89517c41cacffd",
+          "src": "assets/vocabulary/2a/u2/v-89517c41cacffd.jpg",
+          "alt": "Illustration of 신청하다 — to apply.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EA%B0%80%EC%9E%85%ED%95%98%EB%8B%A4",
+          "ko": "가입하다",
+          "en": "to join",
+          "key": "v-1d0b33dffe3952",
+          "src": "assets/vocabulary/2a/u2/v-1d0b33dffe3952.jpg",
+          "alt": "Illustration of 가입하다 — to join.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%EB%AA%A8%EC%9E%84%EC%9D%84%20%ED%95%98%EB%8B%A4",
+          "ko": "모임을 하다",
+          "en": "to have a gathering",
+          "key": "v-825219c872db7b",
+          "src": "assets/vocabulary/2a/u2/v-825219c872db7b.jpg",
+          "alt": "Illustration of 모임을 하다 — to have a gathering.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-standard-%ED%9A%8C%EB%B9%84%EB%A5%BC%20%EB%82%B4%EB%8B%A4",
+          "ko": "회비를 내다",
+          "en": "to pay membership fees",
+          "key": "v-d98bd63f854be6",
+          "src": "assets/vocabulary/2a/u2/v-d98bd63f854be6.jpg",
+          "alt": "Illustration of 회비를 내다 — to pay membership fees.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
         {
           "id": "2a-u2-hard-%EB%A7%A4%EC%9D%BC",
           "ko": "매일",
           "en": "every day",
-          "status": "ready",
-          "src": "assets/vocabulary/2a/u2/from-1a-u4-v-791adc91aeec5b.jpg",
+          "key": "v-791adc91aeec5b",
+          "src": "assets/vocabulary/2a/u2/v-791adc91aeec5b.jpg",
           "alt": "Illustration of 매일 — every day.",
-          "generator": "reused reviewed 1A image",
-          "sourceCardId": "1a-u4-hard-%EB%A7%A4%EC%9D%BC",
-          "sourceAsset": "assets/vocabulary/1a/u4/v-791adc91aeec5b.jpg"
+          "status": "ready",
+          "reuseFrom": "1a-u4-hard-%EB%A7%A4%EC%9D%BC",
+          "sourceAsset": "assets/vocabulary/1a/u4/v-791adc91aeec5b.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%A7%A4%EC%A3%BC",
+          "ko": "매주",
+          "en": "every week",
+          "key": "v-9ac42e5c98ce4f",
+          "src": "assets/vocabulary/2a/u2/v-9ac42e5c98ce4f-v2.jpg",
+          "alt": "Illustration of 매주 — every week.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%A7%A4%EB%8B%AC",
+          "ko": "매달",
+          "en": "every month",
+          "key": "v-d75f37da56ff18",
+          "src": "assets/vocabulary/2a/u2/v-d75f37da56ff18.jpg",
+          "alt": "Illustration of 매달 — every month.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%A7%A4%EB%85%84",
+          "ko": "매년",
+          "en": "every year",
+          "key": "v-cae6c756123f7a",
+          "src": "assets/vocabulary/2a/u2/v-cae6c756123f7a.jpg",
+          "alt": "Illustration of 매년 — every year.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%B3%BC%EB%A7%81",
+          "ko": "볼링",
+          "en": "bowling",
+          "key": "v-2499149388bd8f",
+          "src": "assets/vocabulary/2a/u2/v-2499149388bd8f.jpg",
+          "alt": "Illustration of 볼링 — bowling.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%97%B0%EB%9D%BD%ED%95%98%EB%8B%A4",
+          "ko": "연락하다",
+          "en": "to contact",
+          "key": "v-35648e5273da9c",
+          "src": "assets/vocabulary/2a/u2/v-35648e5273da9c.jpg",
+          "alt": "Illustration of 연락하다 — to contact.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%B0%BE%EB%8B%A4",
+          "ko": "찾다",
+          "en": "to find",
+          "key": "v-a84cefdaea6aff",
+          "src": "assets/vocabulary/2a/u2/v-a84cefdaea6aff.jpg",
+          "alt": "Illustration of 찾다 — to find.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%A7%9B%EC%A7%91",
+          "ko": "맛집",
+          "en": "must-eat place",
+          "key": "v-674d88b0ac798d",
+          "src": "assets/vocabulary/2a/u2/v-674d88b0ac798d.jpg",
+          "alt": "Illustration of 맛집 — must-eat place.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%B8%94%EB%A1%9C%EA%B7%B8",
+          "ko": "블로그",
+          "en": "blog",
+          "key": "v-7e7f683c87c48c",
+          "src": "assets/vocabulary/2a/u2/v-7e7f683c87c48c.jpg",
+          "alt": "Illustration of 블로그 — blog.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%83%88%EB%A1%AD%EB%8B%A4",
+          "ko": "새롭다",
+          "en": "to be new",
+          "key": "v-d0843d9acac65c",
+          "src": "assets/vocabulary/2a/u2/v-d0843d9acac65c.jpg",
+          "alt": "Illustration of 새롭다 — to be new.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
+          "ko": "홈페이지",
+          "en": "homepage",
+          "key": "v-95df758cb69af3",
+          "src": "assets/vocabulary/2a/u2/v-95df758cb69af3.jpg",
+          "alt": "Illustration of 홈페이지 — homepage.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%AC%B8%EC%9E%90",
+          "ko": "문자",
+          "en": "text",
+          "key": "v-f1219521b86d23",
+          "src": "assets/vocabulary/2a/u2/v-f1219521b86d23.jpg",
+          "alt": "Illustration of 문자 — text.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%95%8C%EB%A6%AC%EB%8B%A4",
+          "ko": "알리다",
+          "en": "to inform",
+          "key": "v-eba211ee50f7c5",
+          "src": "assets/vocabulary/2a/u2/v-eba211ee50f7c5.jpg",
+          "alt": "Illustration of 알리다 — to inform.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%A0%95%EB%B3%B4",
+          "ko": "정보",
+          "en": "information",
+          "key": "v-7ffe24680daaa9",
+          "src": "assets/vocabulary/2a/u2/v-7ffe24680daaa9.jpg",
+          "alt": "Illustration of 정보 — information.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EB%AC%B8%EC%9D%98",
+          "ko": "문의",
+          "en": "inquiry",
+          "key": "v-7bfbf97bffb031",
+          "src": "assets/vocabulary/2a/u2/v-7bfbf97bffb031.jpg",
+          "alt": "Illustration of 문의 — inquiry.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%ED%99%9C%EB%8F%99",
+          "ko": "활동",
+          "en": "activity",
+          "key": "v-f3df20a250709b",
+          "src": "assets/vocabulary/2a/u2/v-f3df20a250709b.jpg",
+          "alt": "Illustration of 활동 — activity.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%EC%8B%AB%EC%96%B4%ED%95%98%EB%8B%A4",
+          "ko": "싫어하다",
+          "en": "to dislike",
+          "key": "v-f11cf7fc033295",
+          "src": "assets/vocabulary/2a/u2/v-f11cf7fc033295.jpg",
+          "alt": "Illustration of 싫어하다 — to dislike.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%ED%95%9C%EC%9E%90",
+          "ko": "한자",
+          "en": "Chinese character(s)",
+          "key": "v-d06e361697c8a7",
+          "src": "assets/vocabulary/2a/u2/v-d06e361697c8a7.jpg",
+          "alt": "Illustration of 한자 — Chinese character(s).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%ED%95%9C%EA%B8%80",
+          "ko": "한글",
+          "en": "Korean alphabet",
+          "key": "v-c5afe31fda8f7c",
+          "src": "assets/vocabulary/2a/u2/v-c5afe31fda8f7c.jpg",
+          "alt": "Illustration of 한글 — Korean alphabet.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u2-hard-%ED%9B%84",
+          "ko": "후",
+          "en": "after",
+          "key": "v-5f19ab3b427c29",
+          "src": "assets/vocabulary/2a/u2/v-5f19ab3b427c29.jpg",
+          "alt": "Illustration of 후 — after.",
+          "status": "ready",
+          "generator": "built-in image_gen"
         }
       ]
     },
