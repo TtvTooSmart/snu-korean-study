@@ -156,6 +156,7 @@ rows.push(
 );
 rows.push(
  ['Multiple-choice answers','Câu trả lời trắc nghiệm','选择题作答方式','Ответы с выбором варианта'],
+ ['Show image','Hiện hình ảnh','显示图片','Показать картинку'],['Hide image','Ẩn hình ảnh','隐藏图片','Скрыть картинку'],['Vocabulary pictures','Hình ảnh từ vựng','词汇图片','Картинки к словам'],['Show pictures','Hiện hình ảnh','显示图片','Показывать картинки'],['Hide until I tap Show image','Ẩn cho đến khi tôi chạm Hiện hình ảnh','隐藏，直到我点“显示图片”','Скрывать, пока не нажму «Показать картинку»'],
  ['Check as soon as I tap a choice','Chấm ngay khi tôi chạm vào một lựa chọn','点选后立即判分','Проверять сразу после выбора варианта'],
  ['Wait for the Check answer button','Chờ tôi bấm nút Kiểm tra đáp án','等我按下“检查答案”按钮','Ждать нажатия кнопки проверки']
 );

@@ -31,3 +31,9 @@ body[data-study-screen] .learn-word:has(>.vocab-illustration:not([hidden])) .lea
 @media(max-width:760px){
  body[data-study-screen] .learn-word>.vocab-illustration {width:min(224px,100%);max-width:224px;margin:0 auto 6px}
 }
+
+/* Fold-away pictures: a quiet text button, like the grammar hint. */
+.vocab-image-toggle {display:block;width:fit-content;min-height:0;margin:0 auto 8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--soft);color:var(--accent);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.vocab-image-toggle[hidden] {display:none!important}
+.vocab-image-toggle:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+.vocab-question>.vocab-image-toggle {margin:0 auto}
