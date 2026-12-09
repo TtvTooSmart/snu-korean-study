@@ -7,17 +7,462 @@
       "book": "2a",
       "unit": 1,
       "title": "소개",
+      "scope": "Reviewed vocabulary illustrations",
+      "style": "Text-free editorial illustrations",
       "cards": [
+        {
+          "id": "2a-u1-standard-%EC%84%B1%EB%AA%85",
+          "ko": "성명",
+          "en": "full name",
+          "key": "v-7bb1d888a1d409",
+          "src": "assets/vocabulary/2a/u1/v-7bb1d888a1d409.jpg",
+          "alt": "Illustration of 성명 — full name.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EA%B5%AD%EC%A0%81",
+          "ko": "국적",
+          "en": "nationality",
+          "key": "v-7722faf62ae407",
+          "src": "assets/vocabulary/2a/u1/v-7722faf62ae407.jpg",
+          "alt": "Illustration of 국적 — nationality.",
+          "status": "ready",
+          "reuseFrom": "4a-u6-hard-%EA%B5%AD%EC%A0%81",
+          "sourceAsset": "assets/vocabulary/4a/u6/v-7722faf62ae407.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EC%83%9D%EB%85%84%EC%9B%94%EC%9D%BC",
+          "ko": "생년월일",
+          "en": "date of birth",
+          "key": "v-f8df4492ce9cf7",
+          "src": "assets/vocabulary/2a/u1/v-f8df4492ce9cf7.jpg",
+          "alt": "Illustration of 생년월일 — date of birth.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EC%84%B1%EB%B3%84",
+          "ko": "성별",
+          "en": "gender",
+          "key": "v-5e4be960334518",
+          "src": "assets/vocabulary/2a/u1/v-5e4be960334518.jpg",
+          "alt": "Illustration of 성별 — gender.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EC%97%B0%EB%9D%BD%EC%B2%98",
+          "ko": "연락처",
+          "en": "contact information",
+          "key": "v-c8b698ddb4457c",
+          "src": "assets/vocabulary/2a/u1/v-c8b698ddb4457c.jpg",
+          "alt": "Illustration of 연락처 — contact information.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EC%9D%B4%EB%A9%94%EC%9D%BC",
+          "ko": "이메일",
+          "en": "email",
+          "key": "v-f606cf0335fd56",
+          "src": "assets/vocabulary/2a/u1/v-f606cf0335fd56.jpg",
+          "alt": "Illustration of 이메일 — email.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EB%AA%A9%EC%A0%81",
+          "ko": "목적",
+          "en": "purpose",
+          "key": "v-36af69a1df9c05",
+          "src": "assets/vocabulary/2a/u1/v-36af69a1df9c05.jpg",
+          "alt": "Illustration of 목적 — purpose.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%9E%85%ED%95%99%ED%95%98%EB%8B%A4",
+          "ko": "입학하다",
+          "en": "to be admitted to school",
+          "key": "v-43f71a1dfa7da1",
+          "src": "assets/vocabulary/2a/u1/v-43f71a1dfa7da1.jpg",
+          "alt": "Illustration of 입학하다 — to be admitted to school.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%B7%A8%EC%A7%81%ED%95%98%EB%8B%A4",
+          "ko": "취직하다",
+          "en": "to get a job",
+          "key": "v-00ada61332e5e6",
+          "src": "assets/vocabulary/2a/u1/v-00ada61332e5e6.jpg",
+          "alt": "Illustration of 취직하다 — to get a job.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%82%AC%EC%97%85%ED%95%98%EB%8B%A4",
+          "ko": "사업하다",
+          "en": "to do business",
+          "key": "v-8f4d856fa96707",
+          "src": "assets/vocabulary/2a/u1/v-8f4d856fa96707.jpg",
+          "alt": "Illustration of 사업하다 — to do business.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%B7%A8%EB%AF%B8",
+          "ko": "취미",
+          "en": "hobby",
+          "key": "v-6769a1358752fd",
+          "src": "assets/vocabulary/2a/u1/v-6769a1358752fd.jpg",
+          "alt": "Illustration of 취미 — hobby.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%B6%80%EB%A5%B4%EB%8B%A4",
+          "ko": "부르다",
+          "en": "to call",
+          "key": "v-76e36855169f71",
+          "src": "assets/vocabulary/2a/u1/v-76e36855169f71.jpg",
+          "alt": "Illustration of 부르다 — to call.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%ED%95%9C%EA%B5%AD%ED%95%99",
+          "ko": "한국학",
+          "en": "Korean Studies",
+          "key": "v-2c3956dd63f306",
+          "src": "assets/vocabulary/2a/u1/v-2c3956dd63f306.jpg",
+          "alt": "Illustration of 한국학 — Korean Studies.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%B5%99%EB%8B%A4",
+          "ko": "뵙다",
+          "en": "to meet/see (humble expression)",
+          "key": "v-5bb080247217ae",
+          "src": "assets/vocabulary/2a/u1/v-5bb080247217ae.jpg",
+          "alt": "Illustration of 뵙다 — to meet/see (humble expression).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EB%8F%99%EC%AA%BD",
+          "ko": "동쪽",
+          "en": "east",
+          "key": "v-4261706d6b3625",
+          "src": "assets/vocabulary/2a/u1/v-4261706d6b3625.jpg",
+          "alt": "Illustration of 동쪽 — east.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EC%84%9C%EC%AA%BD",
+          "ko": "서쪽",
+          "en": "west",
+          "key": "v-237ade88777c50",
+          "src": "assets/vocabulary/2a/u1/v-237ade88777c50.jpg",
+          "alt": "Illustration of 서쪽 — west.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EB%82%A8%EC%AA%BD",
+          "ko": "남쪽",
+          "en": "south",
+          "key": "v-f18e4ca0520c06",
+          "src": "assets/vocabulary/2a/u1/v-f18e4ca0520c06.jpg",
+          "alt": "Illustration of 남쪽 — south.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EB%B6%81%EC%AA%BD",
+          "ko": "북쪽",
+          "en": "north",
+          "key": "v-a022e3f977852f",
+          "src": "assets/vocabulary/2a/u1/v-a022e3f977852f.jpg",
+          "alt": "Illustration of 북쪽 — north.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EA%B0%95",
+          "ko": "강",
+          "en": "river",
+          "key": "v-2ff54d01b34177",
+          "src": "assets/vocabulary/2a/u1/v-2ff54d01b34177.jpg",
+          "alt": "Illustration of 강 — river.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%ED%98%B8%EC%88%98",
+          "ko": "호수",
+          "en": "lake",
+          "key": "v-f8109e61f2fe15",
+          "src": "assets/vocabulary/2a/u1/v-f8109e61f2fe15.jpg",
+          "alt": "Illustration of 호수 — lake.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EB%8F%84%EC%8B%9C",
+          "ko": "도시",
+          "en": "city",
+          "key": "v-ba0e3f5ba79fa6",
+          "src": "assets/vocabulary/2a/u1/v-ba0e3f5ba79fa6-v2.jpg",
+          "alt": "Illustration of 도시 — city.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EC%8B%9C%EA%B3%A8",
+          "ko": "시골",
+          "en": "countryside",
+          "key": "v-217d8283bb8760",
+          "src": "assets/vocabulary/2a/u1/v-217d8283bb8760.jpg",
+          "alt": "Illustration of 시골 — countryside.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-standard-%EC%84%AC",
+          "ko": "섬",
+          "en": "island",
+          "key": "v-9ec4345ae26f85",
+          "src": "assets/vocabulary/2a/u1/v-9ec4345ae26f85.jpg",
+          "alt": "Illustration of 섬 — island.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
         {
           "id": "2a-u1-hard-%EC%95%84%EC%A3%BC",
           "ko": "아주",
           "en": "very",
-          "status": "ready",
-          "src": "assets/vocabulary/2a/u1/from-1a-u5-v-4ffc185a3aea0d.jpg",
+          "key": "v-4ffc185a3aea0d",
+          "src": "assets/vocabulary/2a/u1/v-4ffc185a3aea0d.jpg",
           "alt": "Illustration of 아주 — very.",
-          "generator": "reused reviewed 1A image",
-          "sourceCardId": "1a-u5-hard-%EC%95%84%EC%A3%BC",
-          "sourceAsset": "assets/vocabulary/1a/u5/v-4ffc185a3aea0d.jpg"
+          "status": "ready",
+          "reuseFrom": "1a-u5-hard-%EC%95%84%EC%A3%BC",
+          "sourceAsset": "assets/vocabulary/1a/u5/v-4ffc185a3aea0d.jpg",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%B3%84%EB%A1%9C",
+          "ko": "별로",
+          "en": "not many/much",
+          "key": "v-16fe812b6956c6",
+          "src": "assets/vocabulary/2a/u1/v-16fe812b6956c6.jpg",
+          "alt": "Illustration of 별로 — not many/much.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%A0%84%ED%98%80",
+          "ko": "전혀",
+          "en": "not at all",
+          "key": "v-72084b5b727bef",
+          "src": "assets/vocabulary/2a/u1/v-72084b5b727bef.jpg",
+          "alt": "Illustration of 전혀 — not at all.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%B2%9A%EA%BD%83",
+          "ko": "벚꽃",
+          "en": "cherry blossom(s)",
+          "key": "v-51e2e5c4c7e69e",
+          "src": "assets/vocabulary/2a/u1/v-51e2e5c4c7e69e.jpg",
+          "alt": "Illustration of 벚꽃 — cherry blossom(s).",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%82%A8%EC%9D%B4%EC%84%AC",
+          "ko": "남이섬",
+          "en": "Namiseom Island",
+          "key": "v-c047b14903f1d4",
+          "src": "assets/vocabulary/2a/u1/v-c047b14903f1d4.jpg",
+          "alt": "Illustration of 남이섬 — Namiseom Island.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%86%8C%EA%B0%9C%ED%95%98%EB%8B%A4",
+          "ko": "소개하다",
+          "en": "to introduce",
+          "key": "v-fcf01fd3671ba4",
+          "src": "assets/vocabulary/2a/u1/v-fcf01fd3671ba4.jpg",
+          "alt": "Illustration of 소개하다 — to introduce.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%ED%8C%8C%EB%A6%AC",
+          "ko": "파리",
+          "en": "Paris",
+          "key": "v-290222fccc2451",
+          "src": "assets/vocabulary/2a/u1/v-290222fccc2451.jpg",
+          "alt": "Illustration of 파리 — Paris.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%97%90%ED%8E%A0%20%ED%83%91",
+          "ko": "에펠 탑",
+          "en": "Eiffel Tower",
+          "key": "v-6645f8b0dbb72a",
+          "src": "assets/vocabulary/2a/u1/v-6645f8b0dbb72a.jpg",
+          "alt": "Illustration of 에펠 탑 — Eiffel Tower.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%9C%84%EC%B9%98",
+          "ko": "위치",
+          "en": "location",
+          "key": "v-76a1d5c2640b8e",
+          "src": "assets/vocabulary/2a/u1/v-76a1d5c2640b8e.jpg",
+          "alt": "Illustration of 위치 — location.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%B0%A9%EB%B2%95",
+          "ko": "방법",
+          "en": "way",
+          "key": "v-64cb3994646c0b",
+          "src": "assets/vocabulary/2a/u1/v-64cb3994646c0b.jpg",
+          "alt": "Illustration of 방법 — way.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%8F%99%EB%AC%BC",
+          "ko": "동물",
+          "en": "animal",
+          "key": "v-4d615d3d105617",
+          "src": "assets/vocabulary/2a/u1/v-4d615d3d105617.jpg",
+          "alt": "Illustration of 동물 — animal.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%97%90%20%EB%8C%80%ED%95%B4%EC%84%9C",
+          "ko": "에 대해서",
+          "en": "about",
+          "key": "v-4f5a3c17247822",
+          "src": "assets/vocabulary/2a/u1/v-4f5a3c17247822.jpg",
+          "alt": "Illustration of 에 대해서 — about.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%83%88",
+          "ko": "새",
+          "en": "new",
+          "key": "v-fb6f180162a024",
+          "src": "assets/vocabulary/2a/u1/v-fb6f180162a024.jpg",
+          "alt": "Illustration of 새 — new.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C",
+          "ko": "자기소개",
+          "en": "self-introduction",
+          "key": "v-032ab7540d2080",
+          "src": "assets/vocabulary/2a/u1/v-032ab7540d2080.jpg",
+          "alt": "Illustration of 자기소개 — self-introduction.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%9D%B4%EC%96%B4%ED%8F%B0%EC%9D%84%20%EB%81%BC%EB%8B%A4",
+          "ko": "이어폰을 끼다",
+          "en": "to wear earphones",
+          "key": "v-f706ef49e21b4f",
+          "src": "assets/vocabulary/2a/u1/v-f706ef49e21b4f.jpg",
+          "alt": "Illustration of 이어폰을 끼다 — to wear earphones.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EA%BD%83",
+          "ko": "꽃",
+          "en": "flower",
+          "key": "v-bee6390480610d",
+          "src": "assets/vocabulary/2a/u1/v-bee6390480610d.jpg",
+          "alt": "Illustration of 꽃 — flower.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EB%A7%90",
+          "ko": "말",
+          "en": "horse",
+          "key": "v-f66c607833e71f",
+          "src": "assets/vocabulary/2a/u1/v-f66c607833e71f.jpg",
+          "alt": "Illustration of 말 — horse.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%9A%94%EA%B8%88",
+          "ko": "요금",
+          "en": "fare",
+          "key": "v-d16abde0911017",
+          "src": "assets/vocabulary/2a/u1/v-d16abde0911017.jpg",
+          "alt": "Illustration of 요금 — fare.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%B0%B8%EC%99%B8",
+          "ko": "참외",
+          "en": "Korean melon",
+          "key": "v-f2eeafec9c858e",
+          "src": "assets/vocabulary/2a/u1/v-f2eeafec9c858e.jpg",
+          "alt": "Illustration of 참외 — Korean melon.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%8B%9C%EB%81%84%EB%9F%BD%EB%8B%A4",
+          "ko": "시끄럽다",
+          "en": "to be noisy",
+          "key": "v-b18dd7dd38f54e",
+          "src": "assets/vocabulary/2a/u1/v-b18dd7dd38f54e.jpg",
+          "alt": "Illustration of 시끄럽다 — to be noisy.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EA%B1%B0%EC%9D%98",
+          "ko": "거의",
+          "en": "nearly",
+          "key": "v-ce5ccc8dd4cc2c",
+          "src": "assets/vocabulary/2a/u1/v-ce5ccc8dd4cc2c.jpg",
+          "alt": "Illustration of 거의 — nearly.",
+          "status": "ready",
+          "generator": "built-in image_gen"
+        },
+        {
+          "id": "2a-u1-hard-%EC%86%8C%EC%8B%9D",
+          "ko": "소식",
+          "en": "news",
+          "key": "v-07583fdb94da17",
+          "src": "assets/vocabulary/2a/u1/v-07583fdb94da17.jpg",
+          "alt": "Illustration of 소식 — news.",
+          "status": "ready",
+          "generator": "built-in image_gen"
         }
       ]
     },
