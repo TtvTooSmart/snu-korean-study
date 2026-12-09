@@ -1,12 +1,36 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {savedVocabulary,reviewView} from '../js/review-view.js';
+import {savedVocabulary,reviewSelection,reviewView} from '../js/review-view.js';
 const cards=[
  {id:'2b-one',book:'2b',unit:10,ko:'아침',en:'morning',translations:{vi:'buổi sáng'}},
  {id:'3b-two',book:'3b',unit:11,ko:'점심',en:'lunch',difficulty:'hard'},
  {id:'3b-three',book:'3b',unit:12,ko:'저녁',en:'evening'}
 ];
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+test('saved and practise-again review decks never include another book',()=>{
+ const stats=Object.fromEntries(cards.map(c=>[c.id,{flagged:true}]));
+ assert.deepEqual(reviewSelection(cards,stats,'2b').cards.map(c=>c.id),['2b-one']);
+ assert.deepEqual(reviewSelection(cards,stats,'3b').cards.map(c=>c.id),['3b-two','3b-three']);
+ const html=reviewView(cards,stats,esc,'en','2b');
+ assert.ok(html.includes('2B (1)'));
+ assert.ok(html.includes('3B (2)'));
+ assert.ok(!html.includes('data-remove-review="3b-two"'));
+});
+
+test('removing the last word keeps an empty book selected instead of mixing another level',()=>{
+ const stats={'3b-two':{flagged:true}};
+ assert.deepEqual(reviewSelection(cards,stats,'2b').cards,[]);
+ const html=reviewView(cards,stats,esc,'en','2b');
+ assert.ok(html.includes('id="practice-review" type="button" disabled'));
+ assert.ok(!html.includes('data-remove-review='));
+});
+
+test('A and B books within a level also have separate saved-word decks',()=>{
+ const other={...cards[0],id:'2a-one',book:'2a'};
+ const stats={'2b-one':{flagged:true},'2a-one':{flagged:true}};
+ assert.deepEqual(reviewSelection([...cards,other],stats,'2a').cards,[other]);
+});
 
 test('existing flags populate one folder across books and difficulties without mutation',()=>{
  const stats={'2b-one':{flagged:true,seen:0},'3b-two':{flagged:true,seen:3},'3b-three':{flagged:false,missed:4}};

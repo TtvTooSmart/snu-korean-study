@@ -117,6 +117,7 @@ rows.push(
  ["Chapter learning progress", "Tiến độ học chương", "章节学习进度", "Прогресс изучения главы"]
 );
 // Saved vocabulary review folder.
+rows.push(['Saved and practise-again words are separated by book.','Từ đã lưu và từ cần luyện lại được phân chia theo sách.','已保存和需要再次练习的单词按教材分开。','Сохранённые слова и слова для повторной практики разделены по учебникам.']);
 rows.push(
  ["saved words","từ đã lưu","个已保存词汇","сохранённых слов"],
  ["Your saved words also remain in normal vocabulary practice.","Các từ đã lưu vẫn xuất hiện trong phần luyện tập từ vựng thông thường.","已保存的词汇也会继续出现在普通词汇练习中。","Сохранённые слова также остаются в обычной тренировке словаря."],
@@ -138,7 +139,7 @@ rows.push(
  ['Sign in or sign up','Đăng nhập hoặc đăng ký','登录或注册','Вход или регистрация'],
  ['Enter your email and we will send you a sign-in link. No password is needed, and the same link creates your account if you are new.','Nhập email và chúng tôi sẽ gửi liên kết đăng nhập. Không cần mật khẩu; nếu bạn là người mới, liên kết này cũng tạo tài khoản cho bạn.','输入邮箱，我们会向你发送登录链接。无需密码；如果你是新用户，该链接也会为你创建账户。','Введите адрес почты, и мы отправим ссылку для входа. Пароль не нужен; если вы здесь впервые, эта же ссылка создаст аккаунт.'],
  ['Review due words','Ôn từ đến hạn','复习到期词汇','Повторить слова к сроку'],
- ['Review due words: words you have answered before that are scheduled for review today, from every book, up to 30 at a time.','Ôn từ đến hạn: những từ bạn đã trả lời trước đây và đến lịch ôn hôm nay, từ mọi cuốn sách, tối đa 30 từ mỗi lần.','复习到期词汇：你之前答过、今天该复习的词，来自所有教材，每次最多 30 个。','Слова к сроку: слова, на которые вы уже отвечали и которые пора повторить сегодня, из всех учебников, не более 30 за раз.'],
+ ['Review due words: words scheduled for today from your selected books and chapters, up to 30 at a time.','Ôn từ đến hạn: các từ cần ôn hôm nay trong sách và chương đã chọn, tối đa 30 từ mỗi lần.','复习到期单词：所选教材和章节中今天需要复习的单词，每次最多30个。','Повторение: слова на сегодня из выбранных учебников и глав, до 30 за раз.'],
  ['Due for review','Đến hạn ôn tập','到期复习','Пора повторить'],
  ['Combining progress from your other device…','Đang gộp tiến độ từ thiết bị khác của bạn…','正在合并你另一台设备上的进度…','Объединяем прогресс с другого устройства…']
 );

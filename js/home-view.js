@@ -48,5 +48,5 @@ export function homeView({data, selected, units, bookLevel, stats, dueCount = 0,
     <label><span>Grammar length</span><select id="length"><option>10</option><option>20</option><option value="all">All</option></select></label>
     <label class="pattern-field"><span>Grammar pattern</span><select id="pattern"><option value="">All patterns</option>${[...new Map(grammar.filter(c=>selected.has(c.book)&&(!units.size||units.has(`${c.book}:${c.unit}`))).map(c=>[c.patternId,c])).values()].map(c=>`<option value="${esc(c.patternId)}">${esc(c.pattern)}</option>`).join('')}</select></label>
   </div></details>
-  <small>Weak words: previously missed or flagged cards, ordered by lifetime miss rate. Flagged words also appear in your next vocabulary round.</small><br><small>Review due words: words you have answered before that are scheduled for review today, from every book, up to 30 at a time.</small></section>`;
+  <small>Weak words: previously missed or flagged cards, ordered by lifetime miss rate. Flagged words also appear in your next vocabulary round.</small><br><small>Review due words: words scheduled for today from your selected books and chapters, up to 30 at a time.</small></section>`;
 }

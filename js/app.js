@@ -11,7 +11,7 @@ import {homeView} from './home-view.js';
 import {createLearnSession,localizeLearnQuestion,refreshLearnContent} from './learn-session.js';
 import {learnPickerView} from './learn-view.js';
 import {mountLearnSession} from './learn-controller.js';
-import {savedVocabulary,reviewView} from './review-view.js';
+import {reviewSelection,reviewView} from './review-view.js';
 import {studyProgress} from './progress.js';
 import {inSelectedUnits} from './vocab-sources.js';
 import {sourceNote} from './vocab-sources.js';
@@ -76,6 +76,10 @@ function loadSelection(){
  vocabLevel=s.vocabLevel==='hard'?'hard':'standard';
  const levels=data.registry.map(b=>levelOf(b.id));
  bookLevel=levels.includes(s.bookLevel)?s.bookLevel:levelOf(books[0]);
+ selected=new Set(books.filter(id=>levelOf(id)===bookLevel));
+ if(!selected.size)selected=new Set([books[0]]);
+ bookLevel=levelOf([...selected][0]);
+ units=new Set([...units].filter(key=>selected.has(key.split(':')[0])));
 }
 function saveSelection(){
  if(!isSignedIn())return;
@@ -93,7 +97,7 @@ function home(chaptersOpen=false){
  const choices=Object.fromEntries(['direction','mode','length','pattern'].map(id=>[id,$('#'+id)?.value]));
  const optionsOpen=!!$('.practice-options')?.open;
  const stats=get().stats;
- const due=dueCards(vocab(),stats,Date.now(),Infinity);
+ const due=dueCards(vocab().filter(eligible),stats,Date.now(),Infinity);
  app.innerHTML=homeView({data,selected,units,bookLevel,stats,dueCount:due.length,streak:get().settings.streak,vocab:vocab(),grammar:grammar(),session,banner:banner(),chaptersOpen,optionsOpen,esc});
  app.querySelectorAll('[data-level]').forEach(x=>x.onclick=()=>{if(x.dataset.level===bookLevel)return;bookLevel=x.dataset.level;focusLevel=true;
   // Choosing a level means studying it: if nothing from it is selected yet, start with its first book.
@@ -128,23 +132,30 @@ function home(chaptersOpen=false){
   begin(type,deck,{direction:$('#direction').value,mode:$('#mode').value,level:vocabLevel,books:[...books],units:[...scope]},!weak);
  };
  $('#learn').onclick=()=>{location.hash='learn';};$('#review').onclick=()=>{location.hash='review';};$('#vocab').onclick=()=>start('vocab');$('#weak').onclick=()=>start('vocab',true);$('#grammar').onclick=()=>start('grammar');
- // Due words come from every book and keep each card's own difficulty.
- const reviewDue=()=>{const cards=dueCards(vocab(),get().stats);begin('vocab',cards,{review:true,due:true,direction:$('#direction').value,mode:$('#mode').value,level:'standard',books:[...new Set(cards.map(card=>card.book))],units:[]});};
+ // Due review stays within the selected books and chapters.
+ const reviewDue=()=>{const cards=dueCards(vocab().filter(eligible),get().stats);begin('vocab',cards,{review:true,due:true,direction:$('#direction').value,mode:$('#mode').value,level:'standard',books:[...new Set(cards.map(card=>card.book))],units:[]});};
  $('#due').onclick=reviewDue;if($('#due-primary'))$('#due-primary').onclick=reviewDue;if($('#learn-primary'))$('#learn-primary').onclick=()=>{location.hash='learn';};
  app.querySelectorAll('[data-chapter]').forEach(x=>x.onclick=()=>x.dataset.practice==='learn'?startLearning(x.dataset.chapter):start(x.dataset.practice,false,x.dataset.chapter));
  updateLevelCount();renderProgress();
  if(focusedUnit)[...app.querySelectorAll('[data-unit]')].find(x=>x.dataset.unit===focusedUnit)?.focus();
 }
 // Learn is chapter-scoped and reuses account statistics without recording views.
-function reviewFolder(){
+function reviewFolder(preferred=''){
  activeKey=null;const ownerState=get();
- app.innerHTML=reviewView(vocab(),get().stats,esc,currentLanguage());
+ const scope=reviewSelection(vocab(),get().stats,preferred||[...selected][0]);
+ app.innerHTML=reviewView(vocab(),get().stats,esc,currentLanguage(),scope.book);
+ if($('#review-book'))$('#review-book').onchange=()=>{reviewFolder($('#review-book').value);$('#review-book')?.focus();};
  app.querySelectorAll('[data-remove-review]').forEach(button=>button.onclick=()=>{
   if(!isSignedIn()||get()!==ownerState)return;
   if(get().stats[button.dataset.removeReview]?.flagged)flag(button.dataset.removeReview);
-  reviewFolder();
+  reviewFolder(scope.book);
  });
- $('#practice-review').onclick=()=>{if(!isSignedIn()||get()!==ownerState)return;const cards=savedVocabulary(vocab(),get().stats);if(!cards.length){reviewFolder();return;}begin('vocab',cards,{review:true,direction:get().settings.direction,mode:get().settings.mode,level:'standard',books:[...new Set(cards.map(card=>card.book))],units:[]});};
+ $('#practice-review').onclick=()=>{
+  if(!isSignedIn()||get()!==ownerState)return;
+  const cards=reviewSelection(vocab(),get().stats,scope.book).cards;
+  if(!cards.length){reviewFolder(scope.book);return;}
+  begin('vocab',cards,{review:true,direction:get().settings.direction,mode:get().settings.mode,level:'standard',books:[scope.book],units:[]});
+ };
 }
 function chapterLearnDeck(key){
  const [book,unit]=key.split(':');
@@ -242,7 +253,7 @@ initLanguage();
 initMobileMenu();
 // Only repaint quiz content: preserve the question, order, grading and unsent input.
 document.addEventListener('study-language-change',()=>{
- if(location.hash==='#review'){reviewFolder();return;}
+ if(location.hash==='#review'){reviewFolder($('#review-book')?.value);return;}
  if(location.hash!=='#quiz'||!session)return;
  const draft=$('#answer')?.value,chosen=$('input[name=choice]:checked,input[name=learn-choice]:checked')?.value;
  if(session.type==='learn'){session=localizeLearnQuestion(session,currentLanguage());persist();}
@@ -252,4 +263,4 @@ document.addEventListener('study-language-change',()=>{
 });
 // A new screen starts at its top; re-renders of the same screen keep their place.
 window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0);});window.addEventListener('keydown',e=>{if(e.target.closest('[data-vocab-image],[data-image-toggle],.vocab-image-dialog')||document.querySelector('.vocab-image-dialog[open]'))return;activeKey?.(e);});
-try{const library=await loadRegistry();packaged=library.packaged;data={registry:library.registry,books:{}};await initAccounts((profileChanged=true)=>{if(profileChanged){session=get().session;loadSelection();route();}else{renderProgress();if(location.hash==='#review')reviewFolder();}});if(session?.type==='vocab'&&!session.options.level){session=null;persist();}route();}catch(e){app.innerHTML=`<h1>Could not load your books</h1><p class="error">${esc(e.message)}</p><p>Serve this folder using <code>python -m http.server 8000</code>, then visit localhost:8000.</p>`;}
+try{const library=await loadRegistry();packaged=library.packaged;data={registry:library.registry,books:{}};await initAccounts((profileChanged=true)=>{if(profileChanged){session=get().session;if(session?.options?.review&&new Set(session.deck.map(card=>card.book)).size>1){session=null;persist();}loadSelection();route();}else{renderProgress();if(location.hash==='#review')reviewFolder($('#review-book')?.value);}});if(session?.type==='vocab'&&(!session.options.level||(session.options.review&&new Set(session.deck.map(card=>card.book)).size>1))){session=null;persist();}route();}catch(e){app.innerHTML=`<h1>Could not load your books</h1><p class="error">${esc(e.message)}</p><p>Serve this folder using <code>python -m http.server 8000</code>, then visit localhost:8000.</p>`;}
